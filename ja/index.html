@@ -992,7 +992,7 @@
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">プライバシーはどう管理していますか？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">AI チャットの会話は 24 時間後に自動的に削除され、お客様が記録した食事および症状の記録は、履歴として残るようアカウントに保存されます &ndash; アプリ内でいつでも削除できます。分析のために撮影した写真は、AI が分析する間だけ一時的に当社で保存され、1 時間以内に自動的に削除されます。スキャン履歴に保存されることはありません。テキストと画像は、お客様の明示的な同意に基づき、Google の Gemini と Anthropic の Claude という AI モデルによって処理されます。当社がお客様のデータを販売したり、ターゲティング広告に使用したりすることは一切ありません。</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">iOSとAndroidの両方で利用できますか？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">はい、FODMAPPはiPhoneとAndroidの両方で利用できます。</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AIはどの程度正確ですか？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPPは、確立された研究に基づいてFODMAP含有量を評価する高度なAIを使用しています。AIは間違えることがあるため、専門家のアドバイスの代わりではなく、併せてご利用ください。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">アプリは無料ですか？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">新規のお客様はすべて、全機能をご利用いただける 14 日間の無料トライアルを利用できます。トライアル終了後、AI 機能を継続してご利用いただくには FODMAPP Plus のサブスクリプション（月額または年額）が必要です。適用価格はご購入前に常にアプリ内に表示されます。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">アプリは無料ですか？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">新規のお客様はすべて、全機能をご利用いただける 14 日間の無料トライアルを利用できます。トライアル終了後、全機能を継続してご利用いただくには FODMAPP Plus のサブスクリプション（月額または年額）が必要です。適用価格はご購入前に常にアプリ内に表示されます。</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">どの言語がサポートされていますか？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPPは日本語、英語、ノルウェー語、スウェーデン語、デンマーク語、フィンランド語、ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語、オランダ語、ポーランド語、ロシア語、トルコ語、韓国語、中国語、ヒンディー語、インドネシア語、リトアニア語、タイ語、アラビア語を含む23以上の言語で利用できます。</p></div></div>
     </div>
   </div></section>
@@ -1152,7 +1152,7 @@
     // språk uten egen komplett mappe bruker reservemappa. Erstatter runde 80-skriptet (r80:appbilder).
     // Del 2: demoanimasjonen (figure[data-demo], r82:demo) kan også åpnes i fullskjerm; da tegner
     // animasjonen i kopien (window.fodmappDemo.vis/skjul).
-    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="nb";
+    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="en";
     function settAppBilder(lang){var k=APP_BILDE_SPRAAK.indexOf(lang)>=0?lang:APP_BILDE_RESERVE;var t=(typeof T==='object'&&T[lang])||{};
       document.querySelectorAll('img[data-app-bilde]').forEach(function(img){var b='../images/app/'+k+'/'+img.getAttribute('data-app-bilde');
         if(img.hasAttribute('data-stor')){var ss=b+'.webp 600w, '+b+'_860.webp 860w';if(img.getAttribute('srcset')!==ss)img.setAttribute('srcset',ss)}

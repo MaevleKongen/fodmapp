@@ -992,7 +992,7 @@
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">개인정보는 어떻게 처리하나요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">귀하의 AI 채팅 대화는 24시간 후 자동으로 삭제되며, 귀하가 작성한 음식 및 증상 기록은 기록이 남도록 귀하의 계정에 저장됩니다 &ndash; 앱에서 언제든지 삭제할 수 있습니다. 분석을 위해 촬영한 사진은 AI가 분석하는 동안에만 당사에 일시적으로 저장되며, 1시간 이내에 자동으로 삭제됩니다. 스캔 기록에는 저장되지 않습니다. 텍스트와 이미지는 귀하의 명시적 동의에 근거하여 Google의 Gemini와 Anthropic의 Claude라는 AI 모델이 처리합니다. 당사는 귀하의 정보를 절대 판매하지 않으며 맞춤형 광고에 절대 사용하지 않습니다.</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">iOS와 Android 모두에서 사용할 수 있나요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">네, FODMAPP은 iPhone과 Android 모두에서 이용 가능합니다.</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AI는 얼마나 정확한가요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP은 확립된 연구를 바탕으로 FODMAP 함량을 평가하는 고급 AI를 사용합니다. AI는 틀릴 수 있으므로 전문가의 조언을 대신하는 것이 아니라 함께 사용해야 합니다.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">앱은 무료인가요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">모든 신규 이용자는 모든 기능을 이용할 수 있는 14일 무료 체험 기간을 받습니다. 체험 기간이 끝나면 AI 기능을 계속 이용하기 위해 월간 또는 연간으로 제공되는 FODMAPP Plus 구독이 필요합니다. 적용 가격은 구매 전에 항상 앱에 표시됩니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">앱은 무료인가요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">모든 신규 이용자는 모든 기능을 이용할 수 있는 14일 무료 체험 기간을 받습니다. 체험 기간이 끝나면 모든 기능을 계속 이용하기 위해 월간 또는 연간으로 제공되는 FODMAPP Plus 구독이 필요합니다. 적용 가격은 구매 전에 항상 앱에 표시됩니다.</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">어떤 언어가 지원되나요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP은 한국어, 영어, 노르웨이어, 스웨덴어, 덴마크어, 핀란드어, 독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어, 네덜란드어, 폴란드어, 러시아어, 터키어, 일본어, 중국어, 힌디어, 인도네시아어, 리투아니아어, 태국어, 아랍어를 포함하여 23개 이상의 언어로 이용 가능합니다.</p></div></div>
     </div>
   </div></section>
@@ -1152,7 +1152,7 @@
     // språk uten egen komplett mappe bruker reservemappa. Erstatter runde 80-skriptet (r80:appbilder).
     // Del 2: demoanimasjonen (figure[data-demo], r82:demo) kan også åpnes i fullskjerm; da tegner
     // animasjonen i kopien (window.fodmappDemo.vis/skjul).
-    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="nb";
+    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="en";
     function settAppBilder(lang){var k=APP_BILDE_SPRAAK.indexOf(lang)>=0?lang:APP_BILDE_RESERVE;var t=(typeof T==='object'&&T[lang])||{};
       document.querySelectorAll('img[data-app-bilde]').forEach(function(img){var b='../images/app/'+k+'/'+img.getAttribute('data-app-bilde');
         if(img.hasAttribute('data-stor')){var ss=b+'.webp 600w, '+b+'_860.webp 860w';if(img.getAttribute('srcset')!==ss)img.setAttribute('srcset',ss)}

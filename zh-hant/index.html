@@ -992,7 +992,7 @@
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">你們如何處理隱私？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">您的 AI 聊天對話會在 24 小時後自動刪除，您記錄的飲食與症狀項目會保存在您的帳號中，以便您查看歷史紀錄 &ndash; 您可隨時於應用程式中刪除。您為分析而拍攝的照片僅於 AI 分析期間暫時保存在我們這裡，並於一小時內自動刪除。這些照片不會保存在您的掃描紀錄中。文字與影像由 Google 的 Gemini 與 Anthropic 的 Claude 這兩種 AI 模型依您的明示同意進行處理。我們絕不出售您的資料，亦絕不將其用於精準投放廣告。</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">該應用在iOS和Android上都可用嗎？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">是的，FODMAPP可在iPhone和Android上使用。</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AI有多準確？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP使用先進的AI，依據已確立的研究評估FODMAP含量。AI可能會出錯，應與專業建議搭配使用，而非取代專業建議。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">應用免費嗎？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">所有新使用者均可獲得 14 天免費試用，期間可完整使用全部功能。試用結束後，若欲繼續使用 AI 功能，須訂閱 FODMAPP Plus，可選擇按月或按年訂閱。適用價格於您購買前始終會在應用程式內顯示。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">應用免費嗎？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">所有新使用者均可獲得 14 天免費試用，期間可完整使用全部功能。試用結束後，若欲繼續使用全部功能，須訂閱 FODMAPP Plus，可選擇按月或按年訂閱。適用價格於您購買前始終會在應用程式內顯示。</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">支持哪些語言？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP支持23+種語言，包括中文、英語、挪威語、瑞典語、丹麥語、芬蘭語、德語、法語、西班牙語、義大利語、葡萄牙語、荷蘭語、波蘭語、俄語、土耳其語、日語、韓語、印地語、印尼語、立陶宛語、泰語和阿拉伯語。</p></div></div>
     </div>
   </div></section>
@@ -1152,7 +1152,7 @@
     // språk uten egen komplett mappe bruker reservemappa. Erstatter runde 80-skriptet (r80:appbilder).
     // Del 2: demoanimasjonen (figure[data-demo], r82:demo) kan også åpnes i fullskjerm; da tegner
     // animasjonen i kopien (window.fodmappDemo.vis/skjul).
-    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="nb";
+    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="en";
     function settAppBilder(lang){var k=APP_BILDE_SPRAAK.indexOf(lang)>=0?lang:APP_BILDE_RESERVE;var t=(typeof T==='object'&&T[lang])||{};
       document.querySelectorAll('img[data-app-bilde]').forEach(function(img){var b='../images/app/'+k+'/'+img.getAttribute('data-app-bilde');
         if(img.hasAttribute('data-stor')){var ss=b+'.webp 600w, '+b+'_860.webp 860w';if(img.getAttribute('srcset')!==ss)img.setAttribute('srcset',ss)}

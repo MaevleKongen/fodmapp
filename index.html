@@ -7,13 +7,13 @@
   <title>FODMAPP – AI App for Low-FODMAP Diet & IBS</title>
   <link rel="icon" type="image/png" href="images/logo.png">
   <meta name="keywords" content="FODMAP app, low FODMAP diet, IBS app, IBS diet, FODMAP AI assistant, barcode FODMAP, low FODMAP food scanner, iOS Android FODMAP">
-  <meta name="description" content="FODMAPP helps you follow a low-FODMAP diet with AI chat, camera food analysis, and barcode scanning of 4.4M+ products. Free low-FODMAP diet app for iOS & Android in 23 languages.">
+  <meta name="description" content="FODMAPP helps you follow a low-FODMAP diet with AI chat, camera food analysis, and barcode scanning of 4.4M+ products. Free 14-day trial, then FODMAPP Plus keeps every feature open. For iOS & Android in 23 languages.">
   <meta property="og:title" content="FODMAPP – AI App for Low-FODMAP Diet & IBS">
   <meta property="og:description" content="Follow a low-FODMAP diet with AI chat, camera food analysis, and barcode scanning of 4.4M+ products. Available in 23 languages on iOS & Android.">
   <meta property="og:image" content="https://fodmapp.com/images/og-fodmapp.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="FODMAPP: forsiden og mønsteroversikten i appen">
+  <meta property="og:image:alt" content="FODMAPP: the home screen and the pattern overview in the app">
   <meta property="og:url" content="https://fodmapp.com">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
@@ -994,7 +994,7 @@
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">How do you handle privacy?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">Your AI chat conversations are deleted automatically after 24 hours, and the food and symptom entries you record are stored on your account so that you have a history &ndash; you can delete them in the app at any time. Photos you take for analysis are stored only temporarily with us while the AI analyses them, and are deleted automatically within one hour. They are not saved in your scan history. Text and images are processed by the AI models Gemini from Google and Claude from Anthropic on the basis of your explicit consent. We never sell your data and never use it to target advertising.</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">Is the app available on iOS and Android?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">Yes, FODMAPP is available for both iPhone and Android phones.</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">How accurate is the AI?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP uses advanced AI that assesses FODMAP content based on established research. AI can make mistakes and should be used alongside professional advice, not instead of it.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">Is the app free?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">Every new user gets a free 14-day trial with full access to all features. After the trial, continued access to the AI features requires a FODMAPP Plus subscription, available as a monthly or yearly plan. Current prices are always shown in the app before you buy.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">Is the app free?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">Every new user gets a free 14-day trial with full access to all features. After the trial, continued access to all features requires a FODMAPP Plus subscription, available as a monthly or yearly plan. Current prices are always shown in the app before you buy.</p></div></div>
       <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">What languages does the app support?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP is available in 23 languages including English, Norwegian, Swedish, Danish, Finnish, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean, Chinese, Hindi, Indonesian, Lithuanian, Thai, and Arabic.</p></div></div>
     </div>
   </div></section>
@@ -1154,7 +1154,7 @@
     // språk uten egen komplett mappe bruker reservemappa. Erstatter runde 80-skriptet (r80:appbilder).
     // Del 2: demoanimasjonen (figure[data-demo], r82:demo) kan også åpnes i fullskjerm; da tegner
     // animasjonen i kopien (window.fodmappDemo.vis/skjul).
-    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="nb";
+    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="en";
     function settAppBilder(lang){var k=APP_BILDE_SPRAAK.indexOf(lang)>=0?lang:APP_BILDE_RESERVE;var t=(typeof T==='object'&&T[lang])||{};
       document.querySelectorAll('img[data-app-bilde]').forEach(function(img){var b='images/app/'+k+'/'+img.getAttribute('data-app-bilde');
         if(img.hasAttribute('data-stor')){var ss=b+'.webp 600w, '+b+'_860.webp 860w';if(img.getAttribute('srcset')!==ss)img.setAttribute('srcset',ss)}

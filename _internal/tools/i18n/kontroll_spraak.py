@@ -431,6 +431,34 @@ if 'AUTO_SPRAAK = False' in (les('_internal/tools/i18n/bygg_spraak.py') or ''):
             if re.search(r'navigator\.(languages?|userAgent)', les(fil(k, s)) or ''):
                 F(f'{fil(k, s)}: leser nettleserspråk eller user-agent, men AUTO_SPRAAK er av')
 
+# rNett212 (5. nov 2026): vakter for F38, F39, F42 og F43 i code review 2.1.2 (dsl/REVIEW_2-1-2_FUNN.md).
+# F43: de gamle reklamebildene («AVOID», «Eat without fear») er slettet og skal ikke tilbake, heller ikke som lenke.
+for navn in ('images/screenshot.jpg', 'images/app-mockup.png'):
+    if (ROT / navn).exists():
+        F(f'{navn}: det gamle reklamebildet skal ikke publiseres (slettet i rNett212)')
+    for k in KODER:
+        for s_ in SIDER:
+            if navn in (les(fil(k, s_)) or ''):
+                F(f'{fil(k, s_)}: viser til {navn}')
+# F42: et språk uten egen mappe med skjermbilder viser de engelske (ikke de norske), og den engelske forsiden har
+# engelsk bildetekst til delingsbildet.
+for k in KODER:
+    egen = k != 'en' and (ROT / 'images' / 'app' / k).is_dir() and k in [d.name for d in (ROT / 'images' / 'app').iterdir()]
+    brukt = set(re.findall(r'images/app/([A-Za-z-]+)/', les(fil(k, 'index.html')) or ''))
+    if brukt != ({k} if egen else {'en'}):
+        F(f'{fil(k, "index.html")}: skjermbildene kommer fra {sorted(brukt)}, ventet {[k] if egen else ["en"]}')
+if re.search(r'og:image:alt" content="[^"]*[æøåÆØÅ]', les('index.html') or ''):
+    F('index.html: og:image:alt er norsk på den engelske forsiden')
+# F38: forsiden skal ikke kalle appen gratis (prøveperioden er gratis i 14 dager, deretter holder Plus alt åpent).
+if 'Free low-FODMAP diet app' in (les('index.html') or ''):
+    F('index.html: beskrivelsen sier «Free low-FODMAP diet app»')
+# F39: aldersgrensen i personvernerklæringen er 18 år på alle språk (ingen andre tall, og ikke «seksten» med ord på ar).
+for k in KODER:
+    v = re.sub(r'<[^>]+>', ' ', T[k].get('pp_s13p', ''))
+    tall = set(re.findall(r'\d+', v))
+    if tall != {'18'} or 'السادسة عشرة' in v:
+        F(f'{k} pp_s13p: aldersgrensen i avsnittet om barn er ikke bare 18 år (tall {sorted(tall)})')
+
 # Gamle lenker (fra fodmapp-kode, appen, butikkene, e-postene, annonsene)
 if LENKEFIL:
     for u in pathlib.Path(LENKEFIL).read_text(encoding='utf-8').split():
