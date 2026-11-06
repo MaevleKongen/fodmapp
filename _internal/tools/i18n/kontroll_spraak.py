@@ -459,6 +459,42 @@ for k in KODER:
     if tall != {'18'} or 'السادسة عشرة' in v:
         F(f'{k} pp_s13p: aldersgrensen i avsnittet om barn er ikke bare 18 år (tall {sorted(tall)})')
 
+# r28 (6. nov 2026): MDR-revisjonen av nettsidetekstene (dsl/r28_data/README.md). De gamle tekstene skal ikke tilbake:
+# hashene er sha1[:10] av de gamle verdiene på alle språk (språkuavhengig), pluss de norske og engelske ordene.
+R28_GAMLE = {
+    'cta_title': '1bf42bafc2 1ca4e58578 1ed49aacff 20a2894081 2592c4fbb9 3de1bd9b78 54b8f57280 5c007f3a89 6433d6d3a5 730ec3c455 77408c201d 79b82f1d97 79cc1ed079 7d0f9fcc75 7d518fc921 7d8b11b3a0 91184ccc48 b026faab12 b632f4813e bd8d31029e d966886071 e36be96418 e66ecd2661',
+    'web_f80_ch8h': '034dfb906f 323a58c4ba 410510f14a 5450d7a7e4 5944ff2623 6504c5ee38 65890d8f7d 6e8fb86f7a 6f917e86a4 7d09dc552c 82d28e2b33 884b8be627 8fe5f58347 94b26a2a2d 976152bde2 9b4ff1048c 9d7fe0f017 a27c0a03cc a7de2e4414 d6c3a545ee d8fc72416e d9d4327cb2 ff0586728d',
+    'web_f80_ch8p': '0b7e9de0a3 193f0249eb 1e24168db8 2c4d9e84af 32cb6111d1 4477e93616 485d67728b 72e732639d 7cd818f18c 825076f625 932fc9cd5d 98be465462 a197c6c125 a3c671632c b4523fe044 b8e3b2310d bad4e465e3 cc04699275 ce118c4a69 d5847521ba d95d6c57b6 da24bb56f9 fe3f2b9d35',
+    'hero_p': '003905ca74 0674b6598e 13c54355b4 1990de362e 1d0de97cf3 29a557c64e 2b6ba53c4f 2c784b3797 36773a038d 3a7bec442c 5142bf64e0 610fb10f33 75e1cf822b 977b9d71c6 9dce5d895e a8a3718877 aeb66ada48 b8217881c6 cd754744a2 d1da496774 e4f5ad3953 e87654908b eaee9f8ef0',
+    'chat_sub': '02ceb44e0e 057d41ac5e 064fb0c2e4 14032eeb48 1aa6b55b59 1d905e73f6 2058ec8540 33f879e959 367c96c701 39fca93acb 3bd4fa1eaf 424163fa39 57b100ac33 65f200cda5 66be276422 86afdd6255 8a2b342a50 9820461e6e 9b3b0f16fc b834568c1e d7a1513c83 e2c814fe6b f9578acf57',
+    'q1a': '09cb3229c7 10a650616f 1879b02d19 19ee37caec 1bca251506 262efb41bf 3404de1fd3 36b5d403ed 3998f1b476 39cb6f2cc0 455b2473c7 64004cdc37 7d1e9d67d0 858161fd25 8b589668a0 a9ff19741a b457a961ba c3fb06d962 cce8c877d1 ce1a2d1d90 ce6bb02c6c dad90a93f2 f9006be8ca',
+    'web_f80_monster_h': '02940c8182 04a59dd833 06282b4996 12c292b28b 1cc5cdee96 1cd25c63f9 24e3b532cb 2ece4a19c4 31b6cee2e0 33c613b6c3 61bed36298 6de3f20c9f 7999772927 81dbad80ca 857c6cb96c a8576963c8 b6f383aa24 d1ca0453d0 d77c78dbfd dc86710266 e7c33d5553 f06a207ee0 f6f63d667a',
+    'web_f80_dag_title': '040f2b2e24 195fa684b0 2136a53a12 30f4df9b82 319927c2c5 4ed223e28d 5fe68d5d56 6256a02031 72aab51c5f 7d4d37c40a 7ede08cb79 7f3d7ca434 92e427c8bf 9900ead7ea 9d7737efa8 b4560aa649 c2fae5982e ca969e2679 dd89890da0 e12d6abc53 f441506254 f8de421fb2 fe7777115b',
+    'man210_gaar_p': '1db5ff2f14 31759f31c9 329143d136 505657a859 64f93fc69c 7fc2e418da 811e19ce3d 85cd4100ba 942dcdd46c 994a24c9d8 a556a784cb a6de67006b ab9f72db9d aedf9757d5 b9162d6913 c63d597203 ca9ce82b46 dc4cee7475 eba2696487 edec9dd24c ef8485a590 f4d9e9d818 f99431c03c',
+    'man210_sporchat_p': '043f8d85c0 173ac491c5 1b4f2b39c6 1c02b2c80d 3ea51cbb11 400fcb63e6 4876c975eb 5714c25c8f 5a2704bfe1 67ed932acd 6f27688e0b 784860508e 8323d40203 89e4cf82fc 9350f0108c a2c8bc67c6 a61409349b c9cdf6df86 e33ede3642 e62d408a8c ee4cb271cb f30a713885 fb72c1d4a7',
+    'ch6h': '06ee03d8f7 08461ba291 0ba2b84594 1877da0f16 1ea8f34b77 28807cf75e 2c32352f2f 373227dd19 62264bfa58 6f55b0cc45 83732c54d0 901f183024 9150c0a064 988e355d94 a0d25b96ef aa127f2e01 adea2a9d77 b5be968b07 b83cb62c46 bc31ed4c28 de6fa39525 e07c972979 e5e237cc8e',
+    'ch6p': '13904a6166 2da5dd850c 2eb8a470a5 376834032e 3d4e58dc9f 4053e6c9f7 4457a4c102 4a526d6f0d 4d45872484 577106ff79 5847651cb7 5a035fcfbb 6f1093b0ce 7a809d694b 7be3ce802c 86e433db69 9225f85b15 943724c283 98e78cc3a8 b007de72d6 b2615dbaa9 ebb21b7924 fd61bc995c',
+    'ab_hist_p1': '0e790c0b17 15a924fb31 1a69ce41e0 1bfb1e34c1 2069f97266 2bc1085ad5 2c16fdd075 3ef3e9e700 5138772253 55fe1f2237 5691c8ad4b 5cc9124f9f 619dc45e31 62585884e5 7635b2fec8 7ef9638c56 900d4305c9 9dbf331133 b3323c5b5c b5defbf795 d90330222c d93db708ce e7076ced72',
+}
+import hashlib as _r28h
+for k in KODER:
+    for n, hs in R28_GAMLE.items():
+        v = T[k].get(n)
+        if v is not None and _r28h.sha1(v.encode('utf-8')).hexdigest()[:10] in hs.split():
+            F(f'{k} {n}: den gamle teksten fra før r28 (MDR) er tilbake')
+    for n in ['stat_ai', 'cam_tag', 'cam_title', 'c1h', 'c1p', 'c2h', 'c3h', 'c3p', 'c4h', 'c5h', 'c5p', 'c6h', 'c6p', 'chat_tag', 'chat_title', 'a1h', 'a1p', 'a2h', 'a2p', 'a3h', 'a3p', 'a4h', 'a4p', 'a6h', 'a6p', 'web_f210_rev_q3']:
+        if n in T[k]:
+            F(f'{k} {n}: nøkkelen ble fjernet i r28 og skal ikke tilbake')
+R28_ORD = ['Slutt å leve rundt magen', 'Kjenner deg fra start', 'pinlige øyeblikk', 'Beste appen for ibs', 'tilpasset deg',
+           'Stop living around your gut', 'Knows you from the start', 'embarrassing moments', 'best app for IBS',
+           'IBS sufferers', 'people with IBS', 'tailored to you', 'Stress management', 'web_f210_rev_q3', 'Bruksanvisning']
+for k in KODER:
+    for s_ in SIDER:
+        h = les(fil(k, s_)) or ''
+        for o in R28_ORD:
+            if o.lower() in h.lower():
+                F(f'{fil(k, s_)}: «{o}» (gammel tekst fra før r28, MDR)')
+
 # Gamle lenker (fra fodmapp-kode, appen, butikkene, e-postene, annonsene)
 if LENKEFIL:
     for u in pathlib.Path(LENKEFIL).read_text(encoding='utf-8').split():

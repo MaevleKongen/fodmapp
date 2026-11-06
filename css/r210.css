@@ -46,8 +46,9 @@
 .review-ovs{display:block;margin-top:-.8rem;margin-bottom:1rem;font-size:.74rem;color:var(--slate,#5F6B7A);font-style:normal}
 .review-ovs[hidden]{display:none}
 .reviews-score .snitt-tekst{font-weight:600}
-@media (min-width:761px){.reviews-grid.r210{grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px}}
-@media (min-width:1100px){.reviews-grid.r210{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1180px}}
+/* r28 (6. nov 2026): sju anmeldelser, så radene sentreres (rutenettet ga en skjev siste rad). */
+@media (min-width:761px){.reviews-grid.r210{display:flex;flex-wrap:wrap;justify-content:center;max-width:980px}.reviews-grid.r210>.review-card{flex:0 0 calc((100% - 1.6rem)/2);min-width:0}}
+@media (min-width:1100px){.reviews-grid.r210{max-width:1180px}.reviews-grid.r210>.review-card{flex-basis:calc((100% - 4.8rem)/4)}}
 .reviews-grid.r210 .review-card{padding:1.6rem 1.5rem;display:flex;flex-direction:column}
 .reviews-grid.r210 .review-quote{font-size:.98rem;flex:1}
 
