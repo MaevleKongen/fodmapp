@@ -470,11 +470,17 @@ R28_GAMLE = {
     'q1a': '09cb3229c7 10a650616f 1879b02d19 19ee37caec 1bca251506 262efb41bf 3404de1fd3 36b5d403ed 3998f1b476 39cb6f2cc0 455b2473c7 64004cdc37 7d1e9d67d0 858161fd25 8b589668a0 a9ff19741a b457a961ba c3fb06d962 cce8c877d1 ce1a2d1d90 ce6bb02c6c dad90a93f2 f9006be8ca',
     'web_f80_monster_h': '02940c8182 04a59dd833 06282b4996 12c292b28b 1cc5cdee96 1cd25c63f9 24e3b532cb 2ece4a19c4 31b6cee2e0 33c613b6c3 61bed36298 6de3f20c9f 7999772927 81dbad80ca 857c6cb96c a8576963c8 b6f383aa24 d1ca0453d0 d77c78dbfd dc86710266 e7c33d5553 f06a207ee0 f6f63d667a',
     'web_f80_dag_title': '040f2b2e24 195fa684b0 2136a53a12 30f4df9b82 319927c2c5 4ed223e28d 5fe68d5d56 6256a02031 72aab51c5f 7d4d37c40a 7ede08cb79 7f3d7ca434 92e427c8bf 9900ead7ea 9d7737efa8 b4560aa649 c2fae5982e ca969e2679 dd89890da0 e12d6abc53 f441506254 f8de421fb2 fe7777115b',
-    'man210_gaar_p': '1db5ff2f14 31759f31c9 329143d136 505657a859 64f93fc69c 7fc2e418da 811e19ce3d 85cd4100ba 942dcdd46c 994a24c9d8 a556a784cb a6de67006b ab9f72db9d aedf9757d5 b9162d6913 c63d597203 ca9ce82b46 dc4cee7475 eba2696487 edec9dd24c ef8485a590 f4d9e9d818 f99431c03c',
+    'man210_gaar_p': '0206f8e5cd 0e03cddb97 1c86c1aec3 1db5ff2f14 31759f31c9 329143d136 364ac01b74 370e58373a 505657a859 64f93fc69c 69c388273b 72bcd1e045 7fc2e418da 811e19ce3d 85cd4100ba 93888c680e 942dcdd46c 965b427eed 994a24c9d8 a556a784cb a6de67006b aa5db5fba4 ab9f72db9d ae7d0c0255 aedf9757d5 af5d317437 b07bc413dc b1a8bc89fd b9162d6913 c19848a174 c63d597203 c6c72b33be ca9ce82b46 dc4cee7475 ddef601cd5 de4946b348 e4686b7f6b eba2696487 ed27f946cf edec9dd24c ef8485a590 f4d9e9d818 f99431c03c fbaa09bdc4 fbe6303718 fe2a5542d9',
     'man210_sporchat_p': '043f8d85c0 173ac491c5 1b4f2b39c6 1c02b2c80d 3ea51cbb11 400fcb63e6 4876c975eb 5714c25c8f 5a2704bfe1 67ed932acd 6f27688e0b 784860508e 8323d40203 89e4cf82fc 9350f0108c a2c8bc67c6 a61409349b c9cdf6df86 e33ede3642 e62d408a8c ee4cb271cb f30a713885 fb72c1d4a7',
     'ch6h': '06ee03d8f7 08461ba291 0ba2b84594 1877da0f16 1ea8f34b77 28807cf75e 2c32352f2f 373227dd19 62264bfa58 6f55b0cc45 83732c54d0 901f183024 9150c0a064 988e355d94 a0d25b96ef aa127f2e01 adea2a9d77 b5be968b07 b83cb62c46 bc31ed4c28 de6fa39525 e07c972979 e5e237cc8e',
     'ch6p': '13904a6166 2da5dd850c 2eb8a470a5 376834032e 3d4e58dc9f 4053e6c9f7 4457a4c102 4a526d6f0d 4d45872484 577106ff79 5847651cb7 5a035fcfbb 6f1093b0ce 7a809d694b 7be3ce802c 86e433db69 9225f85b15 943724c283 98e78cc3a8 b007de72d6 b2615dbaa9 ebb21b7924 fd61bc995c',
     'ab_hist_p1': '0e790c0b17 15a924fb31 1a69ce41e0 1bfb1e34c1 2069f97266 2bc1085ad5 2c16fdd075 3ef3e9e700 5138772253 55fe1f2237 5691c8ad4b 5cc9124f9f 619dc45e31 62585884e5 7635b2fec8 7ef9638c56 900d4305c9 9dbf331133 b3323c5b5c b5defbf795 d90330222c d93db708ce e7076ced72',
+    'f3p': '0268cb82e6 1da88c5040 360038c516 3bb922c2cf 3e6b9d19ba 4541216d0d 477b272e86 48257cbc89 5ec2d93658 84c5b177b5 8ea210dac0 8f12913dc1 a298ff2124 a42ac2c626 a95260aeee b16c47dfe9 b947e0ebd5 bb85b35048 c10cef345f c195bcad7d cdd4f7b0ed e35e4a0a26 fdf140ef0a',
+    'bc3p': '04d373792d 09a70bc641 0abc4cdade 0fa7939878 2f2cb674a6 3b26a06341 3d96e5a28f 44ad1b42d7 53ec12a5a1 60dc5b6389 613f9642c0 67cc8e3d25 71ed65923e 738b74631f 75af0c7492 76b08b8ca0 907569c57c 9956564fab d04f042a7e d1be9435c0 d200a0e51a d5e443a60a e9008a74c5',
+    'man_bc_sub': '1fa658e7e1 33f1ce2b89 44d32095ff 5a3c219eed 5ae8a02e3f 5cb1357ab8 650d3cd0b1 7e886f2f1e 83edb405ab 89a6ed0924 8ff30c1676 9e6f4f25d2 a4bb2083ec b5ba25dd83 bba2a5824d c9cc2d8dd7 d1395a7399 dad357aaac deafa0c927 e01e79b93e f067ab9161 f32fe2a3a6 f6f9853fd3',
+    'ch3p': '14d196f448 14facb3779 18785d9fec 22666ab07d 343e16e5e9 3b1cfa231b 3dd22c7ee8 45df08d055 4c68ac42eb 7622574b52 795b205c5b 98d008e1c6 9b5cc99a53 a2b23f38ec a87f306a12 af55892972 c45f420bf2 c71a1a55a6 c8edf15035 d82d265830 e2c8615d48 e3aa9da335 f39fc8e813',
+    's4h': '016c97f1ae 0727dfda7a 1d518169e8 1ed81ac5a0 266aec41f4 49afc216aa 6c1302294c 7083cf4e95 79041e3e42 7a61daa5f9 855547b389 9c0de0d2b7 aeb2f356a5 bbf6f9b26e c46a7ba7dc c7bd27392f cd72742e88 ce244ca183 d2336f4a1c e2b4eb0052 e72630a545 ebe8532976 fa4b05b8d7',
+    'man_h1': '7a1b20a8f2',
 }
 import hashlib as _r28h
 for k in KODER:
@@ -487,7 +493,8 @@ for k in KODER:
             F(f'{k} {n}: nøkkelen ble fjernet i r28 og skal ikke tilbake')
 R28_ORD = ['Slutt å leve rundt magen', 'Kjenner deg fra start', 'pinlige øyeblikk', 'Beste appen for ibs', 'tilpasset deg',
            'Stop living around your gut', 'Knows you from the start', 'embarrassing moments', 'best app for IBS',
-           'IBS sufferers', 'people with IBS', 'tailored to you', 'Stress management', 'web_f210_rev_q3', 'Bruksanvisning']
+           'IBS sufferers', 'people with IBS', 'tailored to you', 'Stress management', 'web_f210_rev_q3', 'Bruksanvisning',
+           'pattern overview', 'Tallene sier ikke noe om årsak', "The counts don't show causes", 'any product', 'any country']
 for k in KODER:
     for s_ in SIDER:
         h = les(fil(k, s_)) or ''
