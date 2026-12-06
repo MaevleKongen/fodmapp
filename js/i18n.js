@@ -29,6 +29,11 @@ const LANGS=[
 
 const T = {
   "nb": {
+    "web_insta_ikon": "FODMAPP på Instagram",
+    "web_insta_aria": "Siste innlegg fra @fodmapp.ai på Instagram",
+    "web_insta_folg": "Følg @fodmapp.ai",
+    "web_insta_sub": "Matfakta og hverdagstips for lavFODMAP-dietten.",
+    "web_insta_tittel": "Følg oss på Instagram",
     "web_212_logg_l4": "Endring og sletting av det du har logget, med «Angre»",
     "web_212_lagret_p": "Favorittene dine og det du har logget oftest de siste 30 dagene står klare i «Logg måltid» og under «Logg igjen» på Hjem.",
     "web_212_lagret_h": "⭐ Lagrede matvarer",
@@ -469,6 +474,11 @@ const T = {
     "rev_q2": "Jeg liker denne appen veldig godt! Lett å navigere."
   },
   "da": {
+    "web_insta_ikon": "FODMAPP på Instagram",
+    "web_insta_aria": "Seneste opslag fra @fodmapp.ai på Instagram",
+    "web_insta_folg": "Følg @fodmapp.ai",
+    "web_insta_sub": "Madfakta og hverdagstips til low FODMAP-diæten.",
+    "web_insta_tittel": "Følg os på Instagram",
     "web_212_logg_l4": "Ændring og sletning af det, du har logget, med »Fortryd«",
     "web_212_lagret_p": "Dine favoritter og det, du har logget oftest de seneste 30 dage, ligger klar i »Log måltid« og under »Log igen« på Hjem.",
     "web_212_lagret_h": "⭐ Gemte fødevarer",
@@ -909,6 +919,11 @@ const T = {
     "rev_q2": "Jeg kan rigtig godt lide denne app! Nem at navigere i."
   },
   "sv": {
+    "web_insta_ikon": "FODMAPP på Instagram",
+    "web_insta_aria": "Senaste inläggen från @fodmapp.ai på Instagram",
+    "web_insta_folg": "Följ @fodmapp.ai",
+    "web_insta_sub": "Matfakta och vardagstips för low FODMAP-dieten.",
+    "web_insta_tittel": "Följ oss på Instagram",
     "web_212_logg_l4": "Ändring och radering av det du har loggat, med ”Ångra”",
     "web_212_lagret_p": "Dina favoriter och det du har loggat oftast de senaste 30 dagarna ligger redo i ”Logga måltid” och under ”Logga igen” på Hem.",
     "web_212_lagret_h": "⭐ Sparade livsmedel",
@@ -1349,6 +1364,11 @@ const T = {
     "rev_q2": "Jag gillar verkligen den här appen! Lätt att navigera."
   },
   "fi": {
+    "web_insta_ikon": "FODMAPP Instagramissa",
+    "web_insta_aria": "Tilin @fodmapp.ai uusimmat julkaisut Instagramissa",
+    "web_insta_folg": "Seuraa @fodmapp.ai",
+    "web_insta_sub": "Ruokafaktoja ja arjen vinkkejä low FODMAP -ruokavalioon.",
+    "web_insta_tittel": "Seuraa meitä Instagramissa",
     "web_212_logg_l4": "Kirjausten muokkaus ja poisto ”Kumoa”-toiminnolla",
     "web_212_lagret_p": "Suosikkisi ja viimeisen 30 päivän useimmin kirjatut ovat valmiina kohdassa ”Kirjaa ateria” ja kohdan ”Kirjaa uudelleen” alla Koti-näkymässä.",
     "web_212_lagret_h": "⭐ Tallennetut ruoat",
@@ -1789,6 +1809,11 @@ const T = {
     "rev_q2": "Pidän tästä sovelluksesta todella paljon! Helppo navigoida."
   },
   "de": {
+    "web_insta_ikon": "FODMAPP auf Instagram",
+    "web_insta_aria": "Neueste Beiträge von @fodmapp.ai auf Instagram",
+    "web_insta_folg": "@fodmapp.ai folgen",
+    "web_insta_sub": "Wissenswertes über Lebensmittel und Alltagstipps für die Low-FODMAP-Diät.",
+    "web_insta_tittel": "Folgen Sie uns auf Instagram",
     "web_212_logg_l4": "Ändern und Löschen deiner Einträge, mit „Rückgängig“",
     "web_212_lagret_p": "Deine Favoriten und deine häufigsten Einträge der letzten 30 Tage stehen in „Mahlzeit eintragen“ und unter „Erneut eintragen“ auf der Startseite bereit.",
     "web_212_lagret_h": "⭐ Gespeicherte Lebensmittel",
@@ -2229,6 +2254,11 @@ const T = {
     "rev_q2": "Diese App gefällt mir richtig gut! Leicht zu navigieren."
   },
   "fr": {
+    "web_insta_ikon": "FODMAPP sur Instagram",
+    "web_insta_aria": "Dernières publications de @fodmapp.ai sur Instagram",
+    "web_insta_folg": "Suivre @fodmapp.ai",
+    "web_insta_sub": "Infos sur les aliments et astuces du quotidien pour le régime pauvre en FODMAP.",
+    "web_insta_tittel": "Suivez-nous sur Instagram",
     "web_212_logg_l4": "Modification et suppression de ce que vous avez noté, avec « Annuler »",
     "web_212_lagret_p": "Vos favoris et ce que vous avez le plus noté ces 30 derniers jours sont prêts dans « Noter un repas » et sous « Enregistrer à nouveau » sur l’Accueil.",
     "web_212_lagret_h": "⭐ Aliments enregistrés",
@@ -2669,6 +2699,11 @@ const T = {
     "rev_q2": "J’aime beaucoup cette appli ! Facile à naviguer."
   },
   "es": {
+    "web_insta_ikon": "FODMAPP en Instagram",
+    "web_insta_aria": "Últimas publicaciones de @fodmapp.ai en Instagram",
+    "web_insta_folg": "Seguir a @fodmapp.ai",
+    "web_insta_sub": "Datos sobre alimentos y consejos para el día a día con la dieta baja en FODMAP.",
+    "web_insta_tittel": "Síguenos en Instagram",
     "web_212_logg_l4": "Edición y eliminación de lo que has registrado, con «Deshacer»",
     "web_212_lagret_p": "Tus favoritos y lo que más has registrado en los últimos 30 días te esperan en «Anotar comida» y en «Registrar de nuevo», en Inicio.",
     "web_212_lagret_h": "⭐ Alimentos guardados",
@@ -3109,6 +3144,11 @@ const T = {
     "rev_q2": "¡Me gusta mucho esta app! Fácil de navegar."
   },
   "it": {
+    "web_insta_ikon": "FODMAPP su Instagram",
+    "web_insta_aria": "Ultimi post di @fodmapp.ai su Instagram",
+    "web_insta_folg": "Segui @fodmapp.ai",
+    "web_insta_sub": "Curiosità sugli alimenti e consigli quotidiani per la dieta low FODMAP.",
+    "web_insta_tittel": "Seguici su Instagram",
     "web_212_logg_l4": "Modifica ed eliminazione di ciò che hai registrato, con «Annulla»",
     "web_212_lagret_p": "I tuoi preferiti e ciò che hai registrato più spesso negli ultimi 30 giorni sono pronti in «Registra pasto» e sotto «Registra di nuovo» nella Home.",
     "web_212_lagret_h": "⭐ Alimenti salvati",
@@ -3549,6 +3589,11 @@ const T = {
     "rev_q2": "Questa app mi piace davvero tanto! Facile da navigare."
   },
   "pt": {
+    "web_insta_ikon": "FODMAPP no Instagram",
+    "web_insta_aria": "Publicações mais recentes de @fodmapp.ai no Instagram",
+    "web_insta_folg": "Seguir @fodmapp.ai",
+    "web_insta_sub": "Informações sobre alimentos e dicas para o dia a dia na dieta low FODMAP.",
+    "web_insta_tittel": "Siga-nos no Instagram",
     "web_212_logg_l4": "Edição e exclusão do que você registrou, com “Desfazer”",
     "web_212_lagret_p": "Seus favoritos e o que você mais registrou nos últimos 30 dias ficam prontos em “Registrar refeição” e em “Registrar de novo”, no Início.",
     "web_212_lagret_h": "⭐ Alimentos salvos",
@@ -3989,6 +4034,11 @@ const T = {
     "rev_q2": "Gosto muito deste app! Fácil de navegar."
   },
   "nl": {
+    "web_insta_ikon": "FODMAPP op Instagram",
+    "web_insta_aria": "Nieuwste berichten van @fodmapp.ai op Instagram",
+    "web_insta_folg": "Volg @fodmapp.ai",
+    "web_insta_sub": "Voedingsfeitjes en tips voor elke dag met het low FODMAP-dieet.",
+    "web_insta_tittel": "Volg ons op Instagram",
     "web_212_logg_l4": "Wijzigen en verwijderen van wat je hebt gelogd, met ‘Herstel’",
     "web_212_lagret_p": "Je favorieten en wat je de afgelopen 30 dagen het vaakst hebt gelogd, staan klaar in ‘Maaltijd loggen’ en onder ‘Opnieuw loggen’ op Home.",
     "web_212_lagret_h": "⭐ Opgeslagen voeding",
@@ -4429,6 +4479,11 @@ const T = {
     "rev_q2": "Ik vind deze app echt heel fijn! Makkelijk te navigeren."
   },
   "pl": {
+    "web_insta_ikon": "FODMAPP na Instagramie",
+    "web_insta_aria": "Najnowsze posty @fodmapp.ai na Instagramie",
+    "web_insta_folg": "Obserwuj @fodmapp.ai",
+    "web_insta_sub": "Ciekawostki o jedzeniu i codzienne wskazówki do diety low FODMAP.",
+    "web_insta_tittel": "Obserwuj nas na Instagramie",
     "web_212_logg_l4": "Zmiana i usuwanie wpisów, z opcją „Cofnij”",
     "web_212_lagret_p": "Twoje ulubione i najczęściej zapisywane produkty z ostatnich 30 dni czekają w oknie „Zapisz posiłek” i w sekcji „Zapisz ponownie” na ekranie Główna.",
     "web_212_lagret_h": "⭐ Zapisane produkty",
@@ -4869,6 +4924,11 @@ const T = {
     "rev_q2": "Bardzo podoba mi się ta aplikacja! Łatwa w nawigacji."
   },
   "ru": {
+    "web_insta_ikon": "FODMAPP в Instagram",
+    "web_insta_aria": "Последние публикации @fodmapp.ai в Instagram",
+    "web_insta_folg": "Подписаться на @fodmapp.ai",
+    "web_insta_sub": "Факты о продуктах и советы на каждый день для диеты low FODMAP.",
+    "web_insta_tittel": "Подписывайтесь на нас в Instagram",
     "web_212_logg_l4": "Изменение и удаление записей с кнопкой «Отменить»",
     "web_212_lagret_p": "Избранное и то, что вы чаще всего записывали за последние 30 дней, уже ждут вас в «Записать приём пищи» и в разделе «Записать снова» на «Главной».",
     "web_212_lagret_h": "⭐ Сохранённые продукты",
@@ -5309,6 +5369,11 @@ const T = {
     "rev_q2": "Мне очень нравится это приложение! Легко ориентироваться."
   },
   "tr": {
+    "web_insta_ikon": "Instagram'da FODMAPP",
+    "web_insta_aria": "Instagram'daki son gönderiler: @fodmapp.ai",
+    "web_insta_folg": "Takip et: @fodmapp.ai",
+    "web_insta_sub": "Low FODMAP diyeti için besin bilgileri ve günlük ipuçları.",
+    "web_insta_tittel": "Bizi Instagram'da takip edin",
     "web_212_logg_l4": "Kaydettiklerinizi düzenleme ve silme, “Geri al” ile",
     "web_212_lagret_p": "Favorileriniz ve son 30 günde en sık kaydettikleriniz “Öğün kaydet”te ve Ana sayfa'daki “Tekrar kaydet” bölümünde hazır bekler.",
     "web_212_lagret_h": "⭐ Kaydedilen yiyecekler",
@@ -5749,6 +5814,11 @@ const T = {
     "rev_q2": "Bu uygulamayı çok beğeniyorum! Gezinmesi kolay."
   },
   "ja": {
+    "web_insta_ikon": "InstagramのFODMAPP",
+    "web_insta_aria": "Instagramの@fodmapp.aiの最新投稿",
+    "web_insta_folg": "@fodmapp.ai をフォロー",
+    "web_insta_sub": "低FODMAP食に役立つ食品の豆知識と毎日のヒント。",
+    "web_insta_tittel": "Instagramでフォローしてください",
     "web_212_logg_l4": "記録した内容の変更と削除（「元に戻す」つき）",
     "web_212_lagret_p": "お気に入りと、過去30日間によく記録したものが、「食事を記録」とホームの「もう一度記録」にすぐ選べるように並んでいます。",
     "web_212_lagret_h": "⭐ 保存した食品",
@@ -6189,6 +6259,11 @@ const T = {
     "rev_q2": "このアプリがとても気に入っています！操作もわかりやすいです。"
   },
   "ko": {
+    "web_insta_ikon": "인스타그램의 FODMAPP",
+    "web_insta_aria": "인스타그램 @fodmapp.ai의 최신 게시물",
+    "web_insta_folg": "@fodmapp.ai 팔로우",
+    "web_insta_sub": "저FODMAP 식단을 위한 식품 정보와 일상 팁.",
+    "web_insta_tittel": "인스타그램에서 팔로우하세요",
     "web_212_logg_l4": "기록한 내용 변경 또는 삭제, ‘실행 취소’ 가능",
     "web_212_lagret_p": "즐겨찾기와 최근 30일 동안 가장 자주 기록한 항목이 ‘식사 기록’과 홈의 ‘다시 기록’에 바로 준비되어 있어요.",
     "web_212_lagret_h": "⭐ 저장한 음식",
@@ -6629,6 +6704,11 @@ const T = {
     "rev_q2": "이 앱 정말 마음에 들어요! 탐색하기 쉬워요."
   },
   "zh-Hans": {
+    "web_insta_ikon": "FODMAPP 的 Instagram",
+    "web_insta_aria": "@fodmapp.ai 在 Instagram 上的最新帖子",
+    "web_insta_folg": "关注 @fodmapp.ai",
+    "web_insta_sub": "低FODMAP饮食的食物小知识和日常小贴士。",
+    "web_insta_tittel": "在 Instagram 上关注我们",
     "web_212_logg_l4": "更改或删除已记录的内容，还能“撤销”",
     "web_212_lagret_p": "你的收藏和最近 30 天最常记录的内容，已在“记录餐食”和首页的“再次记录”中为你准备好。",
     "web_212_lagret_h": "⭐ 已保存的食物",
@@ -7069,6 +7149,11 @@ const T = {
     "rev_q2": "我非常喜欢这款应用！操作很简单。"
   },
   "zh-Hant": {
+    "web_insta_ikon": "FODMAPP 的 Instagram",
+    "web_insta_aria": "@fodmapp.ai 在 Instagram 上的最新貼文",
+    "web_insta_folg": "追蹤 @fodmapp.ai",
+    "web_insta_sub": "低FODMAP飲食的食物小知識和日常小提示。",
+    "web_insta_tittel": "在 Instagram 上追蹤我們",
     "web_212_logg_l4": "更改或刪除已記錄的內容，還能「復原」",
     "web_212_lagret_p": "你的收藏和最近 30 天最常記錄的內容，已在「記錄餐食」和首頁的「再次記錄」中為你準備好。",
     "web_212_lagret_h": "⭐ 已儲存的食物",
@@ -7509,6 +7594,11 @@ const T = {
     "rev_q2": "我非常喜歡這個 App！操作很簡單。"
   },
   "hi": {
+    "web_insta_ikon": "Instagram पर FODMAPP",
+    "web_insta_aria": "Instagram पर @fodmapp.ai की नई पोस्ट",
+    "web_insta_folg": "@fodmapp.ai को फ़ॉलो करें",
+    "web_insta_sub": "लो FODMAP डाइट के लिए खाने से जुड़ी जानकारी और रोज़मर्रा के सुझाव।",
+    "web_insta_tittel": "Instagram पर हमें फ़ॉलो करें",
     "web_212_logg_l4": "जो लॉग किया है उसे बदलना या हटाना, “पूर्ववत करें” के साथ",
     "web_212_lagret_p": "आपके पसंदीदा और पिछले 30 दिनों में सबसे ज़्यादा लॉग की गई चीज़ें “भोजन दर्ज करें” में और होम पर “फिर से दर्ज करें” के नीचे तैयार रहती हैं।",
     "web_212_lagret_h": "⭐ सहेजे गए खाद्य पदार्थ",
@@ -7949,6 +8039,11 @@ const T = {
     "rev_q2": "मुझे यह ऐप बहुत पसंद है! चलाना आसान है।"
   },
   "id": {
+    "web_insta_ikon": "FODMAPP di Instagram",
+    "web_insta_aria": "Postingan terbaru dari @fodmapp.ai di Instagram",
+    "web_insta_folg": "Ikuti @fodmapp.ai",
+    "web_insta_sub": "Fakta makanan dan tips sehari-hari untuk diet rendah FODMAP.",
+    "web_insta_tittel": "Ikuti kami di Instagram",
     "web_212_logg_l4": "Ubah atau hapus yang sudah kamu catat, dengan “Urungkan”",
     "web_212_lagret_p": "Favoritmu dan yang paling sering kamu catat dalam 30 hari terakhir sudah siap di “Catat makanan” dan di bagian “Catat lagi” pada Beranda.",
     "web_212_lagret_h": "⭐ Makanan tersimpan",
@@ -8389,6 +8484,11 @@ const T = {
     "rev_q2": "Saya sangat suka aplikasi ini! Mudah dinavigasi."
   },
   "lt": {
+    "web_insta_ikon": "FODMAPP „Instagrame“",
+    "web_insta_aria": "Naujausi @fodmapp.ai įrašai „Instagrame“",
+    "web_insta_folg": "Sekti @fodmapp.ai",
+    "web_insta_sub": "Faktai apie maistą ir kasdieniai patarimai mažo FODMAP dietai.",
+    "web_insta_tittel": "Sekite mus „Instagrame“",
     "web_212_logg_l4": "Įrašų keitimas ir trynimas su mygtuku „Atšaukti“",
     "web_212_lagret_p": "Mėgstamiausi ir per paskutines 30 dienų dažniausiai registruoti produktai laukia lange „Registruoti valgį“ ir skiltyje „Registruoti dar kartą“ pradžios ekrane.",
     "web_212_lagret_h": "⭐ Išsaugoti produktai",
@@ -8829,6 +8929,11 @@ const T = {
     "rev_q2": "Man labai patinka ši programėlė! Lengva naršyti."
   },
   "th": {
+    "web_insta_ikon": "FODMAPP บน Instagram",
+    "web_insta_aria": "โพสต์ล่าสุดของ @fodmapp.ai บน Instagram",
+    "web_insta_folg": "ติดตาม @fodmapp.ai",
+    "web_insta_sub": "ข้อมูลอาหารและเคล็ดลับในชีวิตประจำวันสำหรับการกินแบบ low FODMAP",
+    "web_insta_tittel": "ติดตามเราบน Instagram",
     "web_212_logg_l4": "แก้ไขหรือลบสิ่งที่บันทึกไว้ พร้อม “เลิกทำ”",
     "web_212_lagret_p": "รายการโปรดและสิ่งที่คุณบันทึกบ่อยที่สุดในช่วง 30 วันที่ผ่านมาพร้อมให้เลือกใน “บันทึกมื้ออาหาร” และใน “บันทึกอีกครั้ง” ที่หน้าแรก",
     "web_212_lagret_h": "⭐ อาหารที่บันทึกไว้",
@@ -9269,6 +9374,11 @@ const T = {
     "rev_q2": "ฉันชอบแอปนี้มาก! ใช้งานง่าย"
   },
   "ar": {
+    "web_insta_ikon": "FODMAPP على إنستغرام",
+    "web_insta_aria": "أحدث منشورات ⁦@fodmapp.ai⁩ على إنستغرام",
+    "web_insta_folg": "تابع ⁦@fodmapp.ai⁩",
+    "web_insta_sub": "معلومات عن الأطعمة ونصائح يومية لحمية low FODMAP.",
+    "web_insta_tittel": "تابعنا على إنستغرام",
     "web_212_logg_l4": "تعديل ما سجّلته أو حذفه، مع «تراجع»",
     "web_212_lagret_p": "مفضلتك وما سجّلته أكثر من غيره في آخر 30 يومًا جاهزة في «سجّل وجبة» وتحت «سجّل مرة أخرى» في «الرئيسية».",
     "web_212_lagret_h": "⭐ الأطعمة المحفوظة",
@@ -9709,6 +9819,11 @@ const T = {
     "rev_q2": "يعجبني هذا التطبيق كثيرًا! سهل التنقل."
   },
   "en": {
+    "web_insta_ikon": "FODMAPP on Instagram",
+    "web_insta_aria": "Latest posts from @fodmapp.ai on Instagram",
+    "web_insta_folg": "Follow @fodmapp.ai",
+    "web_insta_sub": "Food facts and everyday tips for the low-FODMAP diet.",
+    "web_insta_tittel": "Follow us on Instagram",
     "web_212_logg_l4": "Editing and deleting what you’ve logged, with “Undo”",
     "web_212_lagret_p": "Your favorites and what you've logged most often in the last 30 days are ready in “Log meal” and under “Log again” on Home.",
     "web_212_lagret_h": "⭐ Saved foods",

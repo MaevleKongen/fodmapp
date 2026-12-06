@@ -28,7 +28,7 @@ VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'met
 # Lik engelsk med vilje: navn og ord som er like på språket. Hver linje er en vurdering, ikke et unntak for hele språket.
 LIK_OK_ALLE = {
     # merkenavn, firma, adresse, personer og enheter i anmeldelsene
-    'FODMAPP', 'FODMAP', 'FODMAPP logo', 'FODMAPP Plus', '⭐ FODMAPP Plus', 'App Store', 'Google Play', 'iOS', 'Android',
+    'FODMAPP', 'FODMAP', 'FODMAPP logo', '📸 Instagram', 'FODMAPP Plus', '⭐ FODMAPP Plus', 'App Store', 'Google Play', 'iOS', 'Android',
     'iOS & Android', 'AI', 'AI · 24/7', 'OpenStreetMap', 'OpenStreetMap / Overpass', 'Open Food Facts', '© 2026 FODMAPP · Telemark Software Solutions AS',
     'Telemark Software Solutions AS', 'post@fodmapp.com', 'www.fodmapp.com', 'www.datatilsynet.no', 'Østli 15, 3718 Skien', 'Gemini', 'Claude',
     'Anthropic', 'Google', 'Google Firebase', 'Google Maps', 'Google (Google Cloud Vertex AI)', 'RevenueCat', 'Resend', 'Christoffer S.', 'Gouled Y.',
@@ -133,8 +133,9 @@ class Side(HTMLParser):
                 self.lenker.append(d[n])
         if d.get('srcset'):
             self.lenker += [x.strip().split(' ')[0] for x in d['srcset'].split(',')]
+        # rInsta: et element merket lang="en" er engelsk med vilje (overskriften som står på Instagram-bildet)
         for n in ('alt', 'title', 'aria-label', 'placeholder'):
-            if d.get(n):
+            if d.get(n) and d.get('lang') != 'en':
                 self.attrs.append((n, d[n]))
         if tag not in VOID:
             e = {'tag': tag, 'k': d.get('data-i18n'), 'tekst': []}
@@ -501,6 +502,30 @@ for k in KODER:
         for o in R28_ORD:
             if o.lower() in h.lower():
                 F(f'{fil(k, s_)}: «{o}» (gammel tekst fra før r28, MDR)')
+
+# rInsta (29. nov 2026): Instagram-ikonet i bunnteksten på alle sider og karusellen på forsiden (dsl/rInsta_data i
+# fodmapp-kode). Siden laster aldri noe fra Instagram/Meta (ingen skript, iframe eller bilder derfra), bildene ligger i
+# images/instagram/, og hvert kort lenker til innlegget med samme kode som bildet.
+INSTA_PROFIL = 'https://www.instagram.com/fodmapp.ai/'
+for k in KODER:
+    for s_ in SIDER:
+        h = les(fil(k, s_)) or ''
+        if re.search(r'(?:src|srcset|data-src|poster)="[^"]*(?:instagram\.com|cdninstagram\.com|fbcdn\.net|facebook\.(?:com|net))', h) \
+                or re.search(r'<iframe\b[^>]*instagram', h, re.I):
+            F(f'{fil(k, s_)}: laster noe fra Instagram/Meta')
+        fs = h.split('<div class="footer-sosial">')
+        if len(fs) != 2 or not fs[1].startswith(f'<a href="{INSTA_PROFIL}" target="_blank" rel="noopener"'):
+            F(f'{fil(k, s_)}: Instagram-ikonet i bunnteksten mangler')
+    h = les(fil(k, 'index.html')) or ''
+    kort = re.findall(r'<li class="insta-kort"><a href="https://www\.instagram\.com/p/([\w-]+)/" target="_blank" '
+                      r'rel="noopener"><img src="(?:\.\./)?images/instagram/([\w-]+)\.webp"', h)
+    if not 4 <= len(kort) <= 24 or any(a_ != b_ for a_, b_ in kort):
+        F(f'{fil(k, "index.html")}: Instagram-karusellen har {len(kort)} kort, eller et kort lenker til et annet innlegg enn bildet')
+    for _, b_ in kort:
+        if not (ROT / 'images' / 'instagram' / f'{b_}.webp').exists():
+            F(f'images/instagram/{b_}.webp mangler')
+    if h.count('id="instagram"') != 1 or 'js/insta.js' not in h:
+        F(f'{fil(k, "index.html")}: Instagram-seksjonen eller insta.js mangler')
 
 # Gamle lenker (fra fodmapp-kode, appen, butikkene, e-postene, annonsene)
 if LENKEFIL:
