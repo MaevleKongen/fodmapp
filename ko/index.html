@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light only">
+  <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FBF8F3">
   <title>FODMAPP – 저FODMAP 식단을 일상에서 더 쉽게 만들어 주는 AI 도우미</title>
-  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/logo-64.png"><link rel="apple-touch-icon" href="../images/logo-180.png">
   <meta name="description" content="음식을 스캔하고 물어보고, 장 상태를 기록하고, 일기를 한눈에 확인하세요. 모두 하나의 앱에서.">
   <meta property="og:title" content="FODMAPP – 저FODMAP 식단을 일상에서 더 쉽게 만들어 주는 AI 도우미">
   <meta property="og:description" content="음식을 스캔하고 물어보고, 장 상태를 기록하고, 일기를 한눈에 확인하세요. 모두 하나의 앱에서.">
@@ -674,11 +674,12 @@
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
   <link rel="stylesheet" href="../css/r210.css">
   <link rel="stylesheet" href="../css/insta.css">
+  <link rel="stylesheet" href="../css/puss.css">
 </head>
 <body>
   <header id="siteHeader">
     <div class="container nav-bar">
-      <a href="#" class="logo"><img src="../images/logo.png" alt="FODMAPP logo"> FODMAPP</a>
+      <a href="#" class="logo"><img src="../images/logo-128.webp" width="42" height="42" alt=""> FODMAPP</a>
       <nav>
         <a href="#features" data-i18n="nav_features">기능</a>
         <a href="#how" data-i18n="nav_how">사용 방법</a>
@@ -690,10 +691,10 @@
         <a href="manual.html" data-i18n="nav_manual">매뉴얼</a>
       </nav>
       <div class="nav-right">
-        <div class="lang-btn" onclick="openLangModal()" title="언어 선택">🌐</div>
-        <a href="#cta" class="btn-nav" data-i18n="nav_download">앱 다운로드 ↓</a>
-        <a href="#cta" class="btn-mobile-download" title="앱 다운로드"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4m14-6l-5 5-5-5m5-5v10"/></svg></a>
-        <div class="hamburger" onclick="toggleMobileNav()"><span></span><span></span><span></span></div>
+        <button type="button" class="lang-btn" onclick="openLangModal()" title="언어 선택" data-i18n-aria="lang_title" aria-label="언어 선택"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></button>
+        <a href="#cta" class="btn-nav"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="nav_download">앱 다운로드</span></a>
+        <a href="#cta" class="btn-mobile-download" data-i18n-aria="nav_download" aria-label="앱 다운로드"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="web_puss_last_ned">다운로드</span></a>
+        <button type="button" class="hamburger" onclick="toggleMobileNav()" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="web_puss_meny" aria-label="메뉴"><span></span><span></span><span></span></button>
       </div>
     </div>
     <div id="mobileNav" class="mobile-nav">
@@ -705,23 +706,23 @@
       <a href="#contact" onclick="closeMobileNav()" data-i18n="nav_contact">문의</a>
       <a href="about.html" data-i18n="nav_about">소개</a>
       <a href="manual.html" data-i18n="nav_manual">매뉴얼</a>
-    </div>
+    <button type="button" class="mobil-spraak" onclick="closeMobileNav();openLangModal()"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg><span data-i18n="lang_title">언어 선택</span></button></div>
   </header>
 
   <!-- ── Hero ── -->
   <div class="hero-wrap">
     <section class="container hero">
       <div class="hero-content reveal">
-        <div class="hero-badge" data-i18n="hero_badge">🌿 당신의 FODMAP AI 도우미</div>
+        <div class="hero-badge"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#leaf"/></svg><span data-i18n="hero_badge">당신의 FODMAP AI 도우미</span></div>
         <h1 data-i18n="hero_title">AI로 저FODMAP을 <em>쉽게</em></h1>
         <p data-i18n="hero_p">더 이상 구글 검색 없이. 식당에서의 주문도 더 쉽게. 사진을 찍거나, 스캔하거나, 물어보기만 하면 몇 초 만에 답을 받을 수 있습니다.</p>
         <div class="hero-buttons">
-          <a href="#cta" class="btn-primary" data-i18n="hero_btn1">무료 다운로드 ↓</a>
-          <a href="#demo" class="btn-secondary" data-i18n="hero_btn2">데모 보기 ▶</a>
+          <a href="#cta" class="btn-primary"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="hero_btn1">무료 다운로드</span></a>
+          <a href="#demo" class="btn-secondary"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#play"/></svg><span data-i18n="hero_btn2">데모 보기</span></a>
         </div>
         <div class="hero-proof">
           <span class="proof-pill"><span class="stars">★★★★★</span> <span data-i18n="web_f210_rev_snitt">노르웨이 App Store 평점 5.0/5</span></span>
-          <span class="proof-pill">🌍 <strong>23</strong>&nbsp;<span data-i18n="stat_lang">언어</span></span>
+          <span class="proof-pill proof-spraak"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#translate"/></svg><strong>23</strong><span data-i18n="stat_lang">언어</span></span>
         </div>
       </div>
       <div class="hero-visual reveal reveal-d2">
@@ -730,14 +731,14 @@
           <figure class="tlf stlf" data-tlf="analyse" data-start="0.373" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP의 AI 분석: 불편함 전에 가장 자주 나온 것"><img src="../images/app/ko/analyse_kropp.webp" srcset="../images/app/ko/analyse_kropp.webp 600w, ../images/app/ko/analyse_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="FODMAPP의 AI 분석: 불편함 전에 가장 자주 나온 것" width="600" height="3480" loading="eager" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
         </div>
         <div class="hero-chip chip-db" aria-hidden="true">
-          <div class="chip-icon">🏷️</div>
+          <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></div>
           <div class="chip-body">
-            <div class="chip-title">4.4M+</div>
+            <div class="chip-title" data-i18n="web_puss_prod_tall">4,400,000+</div>
             <div class="chip-sub" data-i18n="stat_products">데이터베이스의 제품</div>
           </div>
         </div>
         <div class="hero-chip chip-lang" aria-hidden="true">
-          <div class="chip-icon">🤖</div>
+          <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#sparkle"/></svg></div>
           <div class="chip-body">
             <div class="chip-title">AI · 24/7</div>
             <div class="chip-sub" data-i18n="stat_avail">항상 이용 가능</div>
@@ -763,13 +764,13 @@
   <div class="stats-bar"><div class="container"><div class="stats-grid">
     <div class="stat-item reveal"><div class="stat-number">23</div><div class="stat-label" data-i18n="stat_lang">언어</div></div>
     <div class="stat-item reveal reveal-d1"><div class="stat-number">iOS & Android</div><div class="stat-label" data-i18n="stat_plat">두 플랫폼 모두</div></div>
-    <div class="stat-item reveal reveal-d2"><div class="stat-number">4.4M+</div><div class="stat-label" data-i18n="stat_products">데이터베이스의 제품</div></div>
+    <div class="stat-item reveal reveal-d2"><div class="stat-number" data-i18n="web_puss_prod_tall">4,400,000+</div><div class="stat-label" data-i18n="stat_products">데이터베이스의 제품</div></div>
     <div class="stat-item reveal reveal-d3"><div class="stat-number">24/7</div><div class="stat-label" data-i18n="stat_avail">항상 이용 가능</div></div>
   </div></div></div>
 
   <!-- ── Features ── -->
   <section id="features" class="features-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="feat_tag">✦ 기능</span><h2 class="section-title" data-i18n="feat_title">필요한 모든 것이 주머니 속에</h2><p class="section-sub" data-i18n="feat_sub">음식을 스캔하고 물어보고, 장 상태를 기록하고, 일기를 한눈에 확인하세요. 모두 하나의 앱에서.</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#stack"/></svg><span data-i18n="feat_tag">기능</span></span><h2 class="section-title" data-i18n="feat_title">필요한 모든 것이 주머니 속에</h2><p class="section-sub" data-i18n="feat_sub">음식을 스캔하고 물어보고, 장 상태를 기록하고, 일기를 한눈에 확인하세요. 모두 하나의 앱에서.</p></div>
     <div class="features-grid f80 karusell">
       <div class="feature-card reveal reveal-d1">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
@@ -824,8 +825,8 @@
 
   <!-- ── How it works ── -->
   <section id="how" class="how-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="how_tag">✦ 사용 방법</span><h2 class="section-title" data-i18n="how_title">몇 초 만에 준비 완료</h2><p class="section-sub" data-i18n="how_sub">다운로드부터 더 쉬운 음식 선택까지, 간단한 네 단계.</p></div>
-    <div class="steps-grid karusell">
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#list-checks"/></svg><span data-i18n="how_tag">사용 방법</span></span><h2 class="section-title" data-i18n="how_title">몇 초 만에 준비 완료</h2><p class="section-sub" data-i18n="how_sub">다운로드부터 더 쉬운 음식 선택까지, 간단한 네 단계.</p></div>
+    <div class="steps-grid">
       <div class="step-card reveal reveal-d1"><div class="step-number">1</div><h3 data-i18n="s1h">앱 다운로드</h3><p data-i18n="s1p">App Store 또는 Google Play에서 FODMAPP 설치 – 바로 사용 가능.</p></div>
       <div class="step-card reveal reveal-d2"><div class="step-number">2</div><h3 data-i18n="s2h">카메라, 채팅 또는 바코드 사용</h3><p data-i18n="s2p">사진을 찍거나, 바코드를 스캔하거나, 질문하세요. 필요할 때 바로 도움을 받으세요.</p></div>
       <div class="step-card reveal reveal-d3"><div class="step-number">3</div><h3 data-i18n="s3h">명확한 가이드를 받으세요</h3><p data-i18n="s3p">앱이 내용을 평가하여 FODMAP이 낮은 것, 중간인 것, 높은 것을 명확하게 보여 줍니다.</p></div>
@@ -836,15 +837,15 @@
   <!-- ── Feature tabs ── -->
   <section id="features-detail" class="features-tab-section"><div class="container">
     <div class="text-center reveal">
-      <span class="section-tag" data-i18n="feat_tab_tag">✦ 기능 탐색</span>
+      <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#magic-wand"/></svg><span data-i18n="feat_tab_tag">기능 탐색</span></span>
       <h2 class="section-title" data-i18n="feat_tab_title">카메라, 바코드, 채팅</h2>
       <p class="section-sub" data-i18n="feat_tab_sub">기능을 선택하여 당신을 위해 무엇을 할 수 있는지 확인하세요.</p>
     </div>
     <div class="feature-tabs-wrap reveal">
       <div class="feature-tabs">
-        <button class="feature-tab active" data-fane="camera" onclick="switchTab('camera',this)"><span class="tab-icon">📸</span> <span data-i18n="f2h">AI 카메라</span></button>
-        <button class="feature-tab" data-fane="barcode" onclick="switchTab('barcode',this)"><span class="tab-icon">🏷️</span> <span data-i18n="f3h">바코드 스캐너</span></button>
-        <button class="feature-tab" data-fane="chat" onclick="switchTab('chat',this)"><span class="tab-icon">💬</span> <span data-i18n="f1h">AI 채팅</span></button>
+        <button type="button" class="feature-tab active" aria-pressed="true" data-fane="camera" onclick="switchTab('camera',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#camera"/></svg></span> <span data-i18n="f2h">AI 카메라</span></button>
+        <button type="button" class="feature-tab" aria-pressed="false" data-fane="barcode" onclick="switchTab('barcode',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></span> <span data-i18n="f3h">바코드 스캐너</span></button>
+        <button type="button" class="feature-tab" aria-pressed="false" data-fane="chat" onclick="switchTab('chat',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chat-circle"/></svg></span> <span data-i18n="f1h">AI 채팅</span></button>
       </div>
     </div>
     <div id="tab-chat" class="tab-panel">
@@ -852,15 +853,15 @@
       <div class="fane-oppsett">
         <div class="fane-scene"><figure class="tlf stlf" data-tlf="chat" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/ko/chat_topp.webp" srcset="../images/app/ko/chat_topp.webp 600w, ../images/app/ko/chat_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP의 AI 채팅: 음식과 FODMAP에 관한 대화"><img src="../images/app/ko/chat_kropp.webp" srcset="../images/app/ko/chat_kropp.webp 600w, ../images/app/ko/chat_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_kropp" data-stor data-alt="web_f80_alt_chat_forslag" alt="FODMAPP의 AI 채팅: 음식과 FODMAP에 관한 대화" width="600" height="1026" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/ko/chat_bunn.webp" srcset="../images/app/ko/chat_bunn.webp 600w, ../images/app/ko/chat_bunn_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_ch7h">💡 나를 위한 제안</h3><p data-i18n="web_f80_ch7p">채팅이 스캔과 식사 기록을 바탕으로 질문을 제안해요. 예를 들어 스캔한 음식의 저FODMAP 대안이나 먹은 음식의 레시피를 물어볼 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_f80_ch8h">🙋 같은 말을 반복할 필요 없어요</h3><p data-i18n="web_f80_ch8p">앱을 처음 시작할 때 한 답변이 채팅으로 이어져서 같은 말을 반복할 필요가 없어요. 채팅은 개인적인 조언이 아닌 일반적인 FODMAP 정보를 제공해요.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="ch1h">🥦 모든 음식 평가</h3><p data-i18n="ch1p">식품, 요리, 제품 이름을 입력하면 설명, 1회 제공량 조언, 저FODMAP 대안이 담긴 FODMAP 평가를 받을 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="ch2h">🍽️ 식당 요리 분석</h3><p data-i18n="ch2p">식당 요리를 설명하면 AI가 재료 하나하나를 평가하고 FODMAP 함량을 설명하며, 저FODMAP으로 주문하는 방법을 제안해요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="ch3h">📅 주간 식단</h3><p data-i18n="ch3p">아침, 점심, 저녁, 간식이 포함된 저FODMAP 주간 식단을 요청해 보세요. AI가 레시피와 함께 다양한 계획을 만들어 줘요.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="ch4h">🛒 장보기 목록</h3><p data-i18n="ch4p">식단을 짠 뒤 장보기 목록을 요청하세요. AI가 메뉴에 맞춰 목록을 만들어 주니 필요한 재료를 언제나 집에 갖춰 둘 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="ch5h">❓ FODMAP 질문</h3><p data-i18n="ch5p">FODMAP이 무엇인지, 어떤 종류가 있는지(프럭탄, 갈락탄, 폴리올, 과당, 유당), 이 식단이 어떻게 진행되는지 등 FODMAP에 관한 것은 무엇이든 물어보세요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="ch6h">🧘 휴식과 이완</h3><p data-i18n="ch6p">바쁜 일상을 위한 이완과 호흡 연습에 관한 일반적인 팁을 AI에게 물어보세요.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_ch9h">🕒 24시간 후 삭제</h3><p data-i18n="web_f80_ch9p">메시지는 채팅에 24시간 동안 남아 있다가 자동으로 삭제돼요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#lightbulb"/></svg></span><h3 data-i18n="web_f80_ch7h">나를 위한 제안</h3><p data-i18n="web_f80_ch7p">채팅이 스캔과 식사 기록을 바탕으로 질문을 제안해요. 예를 들어 스캔한 음식의 저FODMAP 대안이나 먹은 음식의 레시피를 물어볼 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#user"/></svg></span><h3 data-i18n="web_f80_ch8h">같은 말을 반복할 필요 없어요</h3><p data-i18n="web_f80_ch8p">앱을 처음 시작할 때 한 답변이 채팅으로 이어져서 같은 말을 반복할 필요가 없어요. 채팅은 개인적인 조언이 아닌 일반적인 FODMAP 정보를 제공해요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#carrot"/></svg></span><h3 data-i18n="ch1h">모든 음식 평가</h3><p data-i18n="ch1p">식품, 요리, 제품 이름을 입력하면 설명, 1회 제공량 조언, 저FODMAP 대안이 담긴 FODMAP 평가를 받을 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fork-knife"/></svg></span><h3 data-i18n="ch2h">식당 요리 분석</h3><p data-i18n="ch2p">식당 요리를 설명하면 AI가 재료 하나하나를 평가하고 FODMAP 함량을 설명하며, 저FODMAP으로 주문하는 방법을 제안해요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#calendar-check"/></svg></span><h3 data-i18n="ch3h">주간 식단</h3><p data-i18n="ch3p">아침, 점심, 저녁, 간식이 포함된 저FODMAP 주간 식단을 요청해 보세요. AI가 레시피와 함께 다양한 계획을 만들어 줘요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#shopping-cart"/></svg></span><h3 data-i18n="ch4h">장보기 목록</h3><p data-i18n="ch4p">식단을 짠 뒤 장보기 목록을 요청하세요. AI가 메뉴에 맞춰 목록을 만들어 주니 필요한 재료를 언제나 집에 갖춰 둘 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#question"/></svg></span><h3 data-i18n="ch5h">FODMAP 질문</h3><p data-i18n="ch5p">FODMAP이 무엇인지, 어떤 종류가 있는지(프럭탄, 갈락탄, 폴리올, 과당, 유당), 이 식단이 어떻게 진행되는지 등 FODMAP에 관한 것은 무엇이든 물어보세요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wind"/></svg></span><h3 data-i18n="ch6h">휴식과 이완</h3><p data-i18n="ch6p">바쁜 일상을 위한 이완과 호흡 연습에 관한 일반적인 팁을 AI에게 물어보세요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg></span><h3 data-i18n="web_f80_ch9h">24시간 후 삭제</h3><p data-i18n="web_f80_ch9p">메시지는 채팅에 24시간 동안 남아 있다가 자동으로 삭제돼요.</p></div>
       </div>
       </div>
     </div>
@@ -869,15 +870,15 @@
       <div class="fane-oppsett">
         <!-- r210:kamera --><div class="fane-venstre"><div class="kam-valg" role="group" data-i18n-aria="web_f210_kam_valg" aria-label="스캔 선택"><button type="button" data-vis="matrett" aria-pressed="true" data-i18n="web_f210_kam_matrett">요리</button><button type="button" data-vis="meny" aria-pressed="false" data-i18n="web_f210_kam_meny">메뉴</button><button type="button" data-vis="kjoleskap" aria-pressed="false" data-i18n="web_f210_kam_kjoleskap">냉장고</button></div><!-- /r210:kamera --><div class="fane-scene"><figure class="tlf stlf" data-tlf="matrett" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="AI 카메라로 본 요리의 FODMAP 평가"><img src="../images/app/ko/matrett_kropp.webp" srcset="../images/app/ko/matrett_kropp.webp 600w, ../images/app/ko/matrett_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_kropp" data-stor data-alt="web_f80_alt_matrett" alt="AI 카메라로 본 요리의 FODMAP 평가" width="600" height="3271" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- r210:kamera-tlf --><figure class="tlf stlf" data-tlf="meny" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 메뉴 분석: FODMAP 수준이 표시된 요리와 웨이터에게 보여 줄 메시지"><img src="../images/app/ko/meny_kropp.webp" srcset="../images/app/ko/meny_kropp.webp 600w, ../images/app/ko/meny_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_kropp" data-stor data-alt="web_f210_alt_meny" alt="FODMAPP 메뉴 분석: FODMAP 수준이 표시된 요리와 웨이터에게 보여 줄 메시지" width="600" height="5016" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf" data-tlf="kjoleskap" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 냉장고 분석: FODMAP 수준이 표시된 식재료와 레시피 제안"><img src="../images/app/ko/kjoleskap_kropp.webp" srcset="../images/app/ko/kjoleskap_kropp.webp 600w, ../images/app/ko/kjoleskap_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_kropp" data-stor data-alt="web_f210_alt_kjoleskap" alt="FODMAPP 냉장고 분석: FODMAP 수준이 표시된 식재료와 레시피 제안" width="600" height="5487" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- /r210:kamera-tlf --></div><!-- r210:kamera-slutt --></div><!-- /r210:kamera-slutt -->
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="cam1h">🍲 요리</h3><p data-i18n="cam1p">접시를 찍으세요. 음식 스캐너가 재료를 알아보고 양을 추정한 뒤, 어떤 재료가 FODMAP 낮음, 중간, 높음인지 보여 주고, FODMAP 수준을 낮출 수 있는 대체 재료도 제안해요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="cam3h">📋 식당 메뉴</h3><p data-i18n="cam3p">어떤 언어로 된 메뉴든 찍으세요. 요리가 FODMAP 수준과 함께 내 언어로 표시되고, ‘웨이터에게’에서는 메뉴 언어로 된 완성 문구를 받아 바로 보여 줄 수 있어요.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="cam4h">🧊 냉장고</h3><p data-i18n="cam4p">냉장고를 찍으세요. FODMAPP이 식재료를 찾아내고, AI가 놓친 것은 직접 추가할 수 있어요. 그러면 저FODMAP 재료만으로 만든 레시피를 인분 수에 맞춰 받을 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_212_ingr_h">📃 성분 목록</h3><p data-i18n="web_212_ingr_p">포장의 성분 목록을 사진으로 찍으면 재료마다 FODMAP 수준을 볼 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="web_212_opp_h">👩‍🍳 레시피 만들기</h3><p data-i18n="web_212_opp_p">홈의 ‘도구’에서: 가진 재료를 사진으로 찍거나 입력하고, 인분, 시간, 식사 종류를 고르세요. 낮음 수준의 재료만으로 만든 레시피를 최대 4개 받고, 저장하거나 공유하거나 기록할 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="cam6h">🔢 수준과 FODMAP 그룹</h3><p data-i18n="cam6p">스캔할 때마다 수준이 색과 세 개의 막대로 표시돼요: 낮음, 중간, 높음. 양과 그 수준을 만드는 FODMAP 그룹(예: 프럭탄)도 함께 볼 수 있어요.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_cam7h">🥗 뷔페와 찬 요리</h3><p data-i18n="web_f80_cam7p">뷔페 테이블 전체를 한 장만 찍으세요. AI가 요리를 찾아 FODMAP이 낮음, 중간, 높음인 요리를 보여 주니 금방 한눈에 파악할 수 있어요.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_f80_cam8h">🍽️ 먹은 음식 기록</h3><p data-i18n="web_f80_cam8p">스캔한 음식을 먹었다면 ‘먹은 것으로 기록’을 누르세요. 양은 나중에 고르면 되고, 식사는 바로 일기에 들어가요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="web_f80_cam9h">🗂️ 내 스캔</h3><p data-i18n="web_f80_cam9p">모든 스캔이 한곳에 모이고 검색도 할 수 있어요. 요리, 메뉴, 뷔페, 냉장고, 바코드로 필터링하고 이전 결과를 다시 열어 보세요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-food"/></svg></span><h3 data-i18n="cam1h">요리</h3><p data-i18n="cam1p">접시를 찍으세요. 음식 스캐너가 재료를 알아보고 양을 추정한 뒤, 어떤 재료가 FODMAP 낮음, 중간, 높음인지 보여 주고, FODMAP 수준을 낮출 수 있는 대체 재료도 제안해요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#book-open-text"/></svg></span><h3 data-i18n="cam3h">식당 메뉴</h3><p data-i18n="cam3p">어떤 언어로 된 메뉴든 찍으세요. 요리가 FODMAP 수준과 함께 내 언어로 표시되고, ‘웨이터에게’에서는 메뉴 언어로 된 완성 문구를 받아 바로 보여 줄 수 있어요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fridge"/></svg></span><h3 data-i18n="cam4h">냉장고</h3><p data-i18n="cam4p">냉장고를 찍으세요. FODMAPP이 식재료를 찾아내고, AI가 놓친 것은 직접 추가할 수 있어요. 그러면 저FODMAP 재료만으로 만든 레시피를 인분 수에 맞춰 받을 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#list-bullets"/></svg></span><h3 data-i18n="web_212_ingr_h">성분 목록</h3><p data-i18n="web_212_ingr_p">포장의 성분 목록을 사진으로 찍으면 재료마다 FODMAP 수준을 볼 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chef-hat"/></svg></span><h3 data-i18n="web_212_opp_h">레시피 만들기</h3><p data-i18n="web_212_opp_p">홈의 ‘도구’에서: 가진 재료를 사진으로 찍거나 입력하고, 인분, 시간, 식사 종류를 고르세요. 낮음 수준의 재료만으로 만든 레시피를 최대 4개 받고, 저장하거나 공유하거나 기록할 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#gauge"/></svg></span><h3 data-i18n="cam6h">수준과 FODMAP 그룹</h3><p data-i18n="cam6p">스캔할 때마다 수준이 색과 세 개의 막대로 표시돼요: 낮음, 중간, 높음. 양과 그 수준을 만드는 FODMAP 그룹(예: 프럭탄)도 함께 볼 수 있어요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-steam"/></svg></span><h3 data-i18n="web_f80_cam7h">뷔페와 찬 요리</h3><p data-i18n="web_f80_cam7p">뷔페 테이블 전체를 한 장만 찍으세요. AI가 요리를 찾아 FODMAP이 낮음, 중간, 높음인 요리를 보여 주니 금방 한눈에 파악할 수 있어요.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#check-circle"/></svg></span><h3 data-i18n="web_f80_cam8h">먹은 음식 기록</h3><p data-i18n="web_f80_cam8p">스캔한 음식을 먹었다면 ‘먹은 것으로 기록’을 누르세요. 양은 나중에 고르면 되고, 식사는 바로 일기에 들어가요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#images-square"/></svg></span><h3 data-i18n="web_f80_cam9h">내 스캔</h3><p data-i18n="web_f80_cam9p">모든 스캔이 한곳에 모이고 검색도 할 수 있어요. 요리, 메뉴, 뷔페, 냉장고, 바코드로 필터링하고 이전 결과를 다시 열어 보세요.</p></div>
       </div>
       </div>
     </div>
@@ -886,11 +887,11 @@
       <div class="fane-oppsett">
         <div class="fane-scene"><figure class="tlf stlf" data-tlf="strekkode" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="바코드 스캐너로 본 제품의 FODMAP 평가"><img src="../images/app/ko/strekkode_kropp.webp" srcset="../images/app/ko/strekkode_kropp.webp 600w, ../images/app/ko/strekkode_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_kropp" data-stor data-alt="web_f80_alt_strekkode" alt="바코드 스캐너로 본 제품의 FODMAP 평가" width="600" height="2714" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="bc1h">🌍 440만 개 이상의 제품</h3><p data-i18n="bc1p">바코드 스캐너는 Open Food Facts를 활용합니다 – 전 세계 국가에서 440만개 이상의 제품이 포함된 세계에서 가장 큰 개방형 식품 데이터베이스 중 하나입니다. 당신이 집에 있든 해외 여행 중이든 상관없이 이 제품이 이미 데이터베이스에 있을 가능성이 높습니다.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="bc2h">📊 AI 원재료 분석</h3><p data-i18n="bc2p">바코드를 스캔하면 앱이 포장의 원재료 목록을 가져와 재료마다 평가하고, 1회 제공량과 수준이 더 낮은 대안도 함께 보여 줘요.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="bc3h">✅ 더 쉬워진 장보기</h3><p data-i18n="bc3p">카트에 담기 전에 스캐너를 사용하세요. 여러 나라의 포장 제품에 사용할 수 있어 여행 중이나 해외 제품을 파는 매장에서 장을 볼 때 특히 좋아요.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_212_allerg_h">⚠️ 원재료와 알레르기 유발 성분</h3><p data-i18n="web_212_allerg_p">바코드를 스캔하면 Open Food Facts의 원재료와 알레르기 유발 성분을 볼 수 있어요. ‘제품의 FODMAP 평가’를 한 번 더 누르면 원재료마다 FODMAP 수준이 보여요.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_212_naer_h">🔥 칼로리와 영양</h3><p data-i18n="web_212_naer_p">설정의 ‘표시’에서 ‘칼로리 계산’을 켜면 제품의 칼로리, 단백질, 탄수화물, 지방, 식이섬유와 요리의 AI 추정치를 볼 수 있어요. 홈의 ‘영양 개요’에는 오늘과 최근 7일의 수치가 모여요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></span><h3 data-i18n="bc1h">440만 개 이상의 제품</h3><p data-i18n="bc1p">바코드 스캐너는 Open Food Facts를 활용합니다 – 전 세계 국가에서 440만개 이상의 제품이 포함된 세계에서 가장 큰 개방형 식품 데이터베이스 중 하나입니다. 당신이 집에 있든 해외 여행 중이든 상관없이 이 제품이 이미 데이터베이스에 있을 가능성이 높습니다.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chart-bar"/></svg></span><h3 data-i18n="bc2h">AI 원재료 분석</h3><p data-i18n="bc2p">바코드를 스캔하면 앱이 포장의 원재료 목록을 가져와 재료마다 평가하고, 1회 제공량과 수준이 더 낮은 대안도 함께 보여 줘요.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#shopping-cart"/></svg></span><h3 data-i18n="bc3h">더 쉬워진 장보기</h3><p data-i18n="bc3p">카트에 담기 전에 스캐너를 사용하세요. 여러 나라의 포장 제품에 사용할 수 있어 여행 중이나 해외 제품을 파는 매장에서 장을 볼 때 특히 좋아요.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#warning"/></svg></span><h3 data-i18n="web_212_allerg_h">원재료와 알레르기 유발 성분</h3><p data-i18n="web_212_allerg_p">바코드를 스캔하면 Open Food Facts의 원재료와 알레르기 유발 성분을 볼 수 있어요. ‘제품의 FODMAP 평가’를 한 번 더 누르면 원재료마다 FODMAP 수준이 보여요.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fire"/></svg></span><h3 data-i18n="web_212_naer_h">칼로리와 영양</h3><p data-i18n="web_212_naer_p">설정의 ‘표시’에서 ‘칼로리 계산’을 켜면 제품의 칼로리, 단백질, 탄수화물, 지방, 식이섬유와 요리의 AI 추정치를 볼 수 있어요. 홈의 ‘영양 개요’에는 오늘과 최근 7일의 수치가 모여요.</p></div>
       </div>
       </div>
     </div>
@@ -899,7 +900,7 @@
   <!-- ── Dagbok og oversikt (runde 80) ── -->
   <section id="dagbok" class="dagbok-section"><div class="container">
     <div class="text-center reveal">
-      <span class="section-tag" data-i18n="web_f80_dag_tag">✦ 일기와 한눈에 보기</span>
+      <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#notebook"/></svg><span data-i18n="web_f80_dag_tag">일기와 한눈에 보기</span></span>
       <h2 class="section-title" data-i18n="web_f80_dag_title">매일 기록하고, 나의 기록을 <em>한눈에</em> 확인하세요</h2>
       <p class="section-sub" data-i18n="web_f80_dag_sub">증상, 화장실, 식사를 일기로 기록하세요. FODMAPP이 기록한 내용을 그래프, 달력, 그리고 가장 자주 반복되는 것의 요약으로 정리해 줘요.</p>
     </div>
@@ -948,10 +949,10 @@
     </div>
     <div class="toalett-panel reveal" id="toalettkart">
       <div class="toalett-tekst">
-        <span class="section-tag" data-i18n="web_f80_toa_tag">✦ 화장실 지도</span>
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#map-pin"/></svg><span data-i18n="web_f80_toa_tag">화장실 지도</span></span>
         <h2 class="section-title" data-i18n="web_f80_toa_title"><em>가까운</em> 화장실 찾기</h2>
         <p data-i18n="web_f80_toa_p">화장실 지도는 내 주변 화장실을 지도와 거리순 목록으로 보여 줘요. 필요한 조건으로 필터링하고, 길찾기를 받고, 즐겨찾는 곳을 계정에 저장하세요.</p>
-        <ul class="toalett-filtre"><li><span aria-hidden="true">🆓</span> <span data-i18n="web_f80_toa_f1">무료</span></li><li><span aria-hidden="true">♿</span> <span data-i18n="web_f80_toa_f2">휠체어</span></li><li><span aria-hidden="true">🚼</span> <span data-i18n="web_f80_toa_f3">기저귀 교환대</span></li><li><span aria-hidden="true">🕒</span> <span data-i18n="web_f80_toa_f4">지금 이용 가능</span></li><li><span aria-hidden="true">★</span> <span data-i18n="web_f80_toa_f5">즐겨찾기</span></li></ul>
+        <ul class="toalett-filtre"><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#coins"/></svg><span data-i18n="web_f80_toa_f1">무료</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wheelchair"/></svg><span data-i18n="web_f80_toa_f2">휠체어</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#baby"/></svg><span data-i18n="web_f80_toa_f3">기저귀 교환대</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg><span data-i18n="web_f80_toa_f4">지금 이용 가능</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="web_f80_toa_f5">즐겨찾기</span></li></ul>
         <p class="toalett-kilde"><span data-i18n="web_f80_toa_kilde_html">화장실 데이터: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 기여자</span><span class="kilde-skille" aria-hidden="true"> · </span><span data-i18n="web_f82_kart_kilde">지도: Google</span></p>
       </div>
       <div class="toalett-scene"><figure class="tlf stlf" data-tlf="kart" data-start-bunn="0.2342" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/ko/kart_topp.webp" srcset="../images/app/ko/kart_topp.webp 600w, ../images/app/ko/kart_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="필터와 근처 화장실이 표시된 FODMAPP 화장실 지도"><img src="../images/app/ko/kart_kropp.webp" srcset="../images/app/ko/kart_kropp.webp 600w, ../images/app/ko/kart_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_kropp" data-stor data-alt="web_f80_alt_kart" alt="필터와 근처 화장실이 표시된 FODMAPP 화장실 지도" width="600" height="4267" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
@@ -962,7 +963,7 @@
   <section id="rapport" class="rapport-section"><div class="container">
     <div class="rapport-grid">
       <div class="rapport-tekst reveal">
-        <span class="section-tag" data-i18n="web_rap_tag">✦ 증상 및 식사 보고서</span>
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#file-pdf"/></svg><span data-i18n="web_rap_tag">증상 및 식사 보고서</span></span>
         <h2 class="section-title" data-i18n="web_rap_title">내 기록을 PDF로 공유하세요</h2>
         <p class="section-sub" data-i18n="web_rap_sub">기록한 증상, 배변, 식사, 약을 깔끔한 보고서로 만드세요. 공유하거나 인쇄하거나 저장할 수 있어요.</p>
         <ul class="rapport-liste">
@@ -970,7 +971,7 @@
           <li data-i18n="web_rap_p2">그래프, 달력, 일별 개요</li>
           <li data-i18n="web_rap_p3">기간과 언어를 선택하고 보고서를 PDF로 공유</li>
         </ul>
-        <div data-i18n="web_rap_knapp_html"><a class="btn-rapport" href="../rapport/fodmapp-eksempelrapport-ko.pdf" target="_blank" rel="noopener">예시 보고서 보기 (PDF) ↗</a></div>
+        <div data-i18n="web_rap_knapp_html"><a class="btn-rapport" href="../rapport/fodmapp-eksempelrapport-ko.pdf" target="_blank" rel="noopener">예시 보고서 보기 (PDF)</a></div>
         <p class="rapport-plus" data-i18n="web_rap_plus">FODMAPP Plus에 포함</p>
         <p class="rapport-note" data-i18n="web_rap_note">이 예시는 가상의 데이터로 만들었습니다. 보고서는 직접 기록한 내용을 모은 것이며, 진단이나 치료 조언을 제공하지 않습니다.</p>
       </div>
@@ -980,9 +981,9 @@
 
   <!-- ── Demo ── -->
   <section id="demo" class="demo-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="demo_tag">▶ 데모</span><h2 class="section-title" data-i18n="demo_title">FODMAPP 작동 모습 보기</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#device-mobile"/></svg><span data-i18n="demo_tag">데모</span></span><h2 class="section-title" data-i18n="demo_title">FODMAPP 작동 모습 보기</h2></div>
     <!-- r82:demo -->
-    <!-- Legg en ny video i videos/demo-ny.mp4, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
+    <!-- Legg en ny video i videos/demo-ny.mp4 og data-paa på .demo-valg, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
     <div class="demo-wrapper reveal reveal-d1">
       <div class="demo-scene"><figure class="tlf stlf demo-tlf" data-tlf="demo" data-demo style="--tlf-topp:#FBF8F3"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="demo-flate" role="img" data-i18n-aria="web_f82_demo_alt" aria-label="데모 수치로 보는 FODMAPP 애니메이션: 홈, 볶음 요리와 케첩 스캔, 통증 일기, AI 분석, 화장실 지도, AI 채팅"><div class="demo-lerret"><div class="demo-skjerm" data-s="hjem"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ko/hjem_kropp.webp" srcset="../images/app/ko/hjem_kropp.webp 600w, ../images/app/ko/hjem_kropp_860.webp 860w" sizes="280px" data-app-bilde="hjem_kropp" data-stor alt="" width="600" height="1965" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="matrett"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ko/matrett_kropp.webp" srcset="../images/app/ko/matrett_kropp.webp 600w, ../images/app/ko/matrett_kropp_860.webp 860w" sizes="280px" data-app-bilde="matrett_kropp" data-stor alt="" width="600" height="3271" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="strekkode"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ko/strekkode_kropp.webp" srcset="../images/app/ko/strekkode_kropp.webp 600w, ../images/app/ko/strekkode_kropp_860.webp 860w" sizes="280px" data-app-bilde="strekkode_kropp" data-stor alt="" width="600" height="2714" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="dagbok"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ko/dagbok_kropp.webp" srcset="../images/app/ko/dagbok_kropp.webp 600w, ../images/app/ko/dagbok_kropp_860.webp 860w" sizes="280px" data-app-bilde="dagbok_kropp" data-stor alt="" width="600" height="4288" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="analyse"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ko/analyse_kropp.webp" srcset="../images/app/ko/analyse_kropp.webp 600w, ../images/app/ko/analyse_kropp_860.webp 860w" sizes="280px" data-app-bilde="analyse_kropp" data-stor alt="" width="600" height="3480" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="kart"><div class="demo-topp"><img src="../images/app/ko/kart_topp.webp" srcset="../images/app/ko/kart_topp.webp 600w, ../images/app/ko/kart_topp_860.webp 860w" sizes="280px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:83px;height:795px"><img src="../images/app/ko/kart_kropp.webp" srcset="../images/app/ko/kart_kropp.webp 600w, ../images/app/ko/kart_kropp_860.webp 860w" sizes="280px" data-app-bilde="kart_kropp" data-stor alt="" width="600" height="4267" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="chat"><div class="demo-topp"><img src="../images/app/ko/chat_topp.webp" srcset="../images/app/ko/chat_topp.webp 600w, ../images/app/ko/chat_topp_860.webp 860w" sizes="280px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:91px;height:681px"><img src="../images/app/ko/chat_kropp.webp" srcset="../images/app/ko/chat_kropp.webp 600w, ../images/app/ko/chat_kropp_860.webp 860w" sizes="280px" data-app-bilde="chat_kropp" data-stor alt="" width="600" height="1026" loading="lazy" decoding="async"></div><div class="demo-bunn"><img src="../images/app/ko/chat_bunn.webp" srcset="../images/app/ko/chat_bunn.webp 600w, ../images/app/ko/chat_bunn_860.webp 860w" sizes="280px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-trykk"></div></div></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="전체 화면으로 보기"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf demo-video-tlf" hidden><div class="tlf-skjerm"><video muted playsinline controls loop preload="none" data-src="../videos/demo-ny.mp4"></video></div></figure></div>
       <div class="demo-kontroller"><button type="button" class="demo-knapp demo-pause" aria-pressed="false" data-tekst-pause="web_f82_demo_pause" data-tekst-spill="web_f82_demo_spill"><svg class="ikon-pause" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2.5" y="2" width="3.2" height="10" rx="1"/><rect x="8.3" y="2" width="3.2" height="10" rx="1"/></svg><svg class="ikon-spill" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" style="display:none"><path d="M3.5 1.8v10.4c0 .5.6.8 1 .5l8-5.2a.6.6 0 0 0 0-1L4.5 1.3c-.4-.3-1 0-1 .5z"/></svg><span>Pause</span></button><div class="demo-valg" role="group" hidden><button type="button" aria-pressed="true" data-demo-vis="anim" data-i18n="web_f82_demo_anim">애니메이션</button><button type="button" aria-pressed="false" data-demo-vis="video" data-i18n="web_f82_demo_video">동영상</button></div></div>
@@ -992,20 +993,20 @@
 
   <!-- ── FAQ ── -->
   <section id="faq" class="faq-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag">✦ FAQ</span><h2 class="section-title" data-i18n="faq_title">자주 묻는 질문</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#question"/></svg><span>FAQ</span></span><h2 class="section-title" data-i18n="faq_title">자주 묻는 질문</h2></div>
     <div class="faq-list">
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q1q">저FODMAP 식단이란?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q1a">소화가 잘 안 되는 특정 탄수화물을 제한하는 연구 기반 식이요법으로, 흔히 의료 전문가의 안내를 받으며 진행합니다.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">개인정보는 어떻게 처리하나요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">귀하의 AI 채팅 대화는 24시간 후 자동으로 삭제되며, 귀하가 작성한 음식 및 증상 기록은 기록이 남도록 귀하의 계정에 저장됩니다 &ndash; 앱에서 언제든지 삭제할 수 있습니다. 분석을 위해 촬영한 사진은 AI가 분석하는 동안에만 당사에 일시적으로 저장되며, 1시간 이내에 자동으로 삭제됩니다. 스캔 기록에는 저장되지 않습니다. 텍스트와 이미지는 귀하의 명시적 동의에 근거하여 Google의 Gemini와 Anthropic의 Claude라는 AI 모델이 처리합니다. 당사는 귀하의 정보를 절대 판매하지 않으며 맞춤형 광고에 절대 사용하지 않습니다.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">iOS와 Android 모두에서 사용할 수 있나요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">네, FODMAPP은 iPhone과 Android 모두에서 이용 가능합니다.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AI는 얼마나 정확한가요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP은 확립된 연구를 바탕으로 FODMAP 함량을 평가하는 고급 AI를 사용합니다. AI는 틀릴 수 있으므로 전문가의 조언을 대신하는 것이 아니라 함께 사용해야 합니다.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">앱은 무료인가요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">모든 신규 이용자는 모든 기능을 이용할 수 있는 14일 무료 체험 기간을 받습니다. 체험 기간이 끝나면 모든 기능을 계속 이용하기 위해 월간 또는 연간으로 제공되는 FODMAPP Plus 구독이 필요합니다. 적용 가격은 구매 전에 항상 앱에 표시됩니다.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">어떤 언어가 지원되나요?</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP은 한국어, 영어, 노르웨이어, 스웨덴어, 덴마크어, 핀란드어, 독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어, 네덜란드어, 폴란드어, 러시아어, 터키어, 일본어, 중국어, 힌디어, 인도네시아어, 리투아니아어, 태국어, 아랍어를 포함하여 23개 이상의 언어로 이용 가능합니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q1q">저FODMAP 식단이란?</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q1a">소화가 잘 안 되는 특정 탄수화물을 제한하는 연구 기반 식이요법으로, 흔히 의료 전문가의 안내를 받으며 진행합니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">개인정보는 어떻게 처리하나요?</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q2a">귀하의 AI 채팅 대화는 24시간 후 자동으로 삭제되며, 귀하가 작성한 음식 및 증상 기록은 기록이 남도록 귀하의 계정에 저장됩니다 &ndash; 앱에서 언제든지 삭제할 수 있습니다. 분석을 위해 촬영한 사진은 AI가 분석하는 동안에만 당사에 일시적으로 저장되며, 1시간 이내에 자동으로 삭제됩니다. 스캔 기록에는 저장되지 않습니다. 텍스트와 이미지는 귀하의 명시적 동의에 근거하여 Google의 Gemini와 Anthropic의 Claude라는 AI 모델이 처리합니다. 당사는 귀하의 정보를 절대 판매하지 않으며 맞춤형 광고에 절대 사용하지 않습니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">iOS와 Android 모두에서 사용할 수 있나요?</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q3a">네, FODMAPP은 iPhone과 Android 모두에서 이용 가능합니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AI는 얼마나 정확한가요?</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP은 확립된 연구를 바탕으로 FODMAP 함량을 평가하는 고급 AI를 사용합니다. AI는 틀릴 수 있으므로 전문가의 조언을 대신하는 것이 아니라 함께 사용해야 합니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">앱은 무료인가요?</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q5a">모든 신규 이용자는 모든 기능을 이용할 수 있는 14일 무료 체험 기간을 받습니다. 체험 기간이 끝나면 모든 기능을 계속 이용하기 위해 월간 또는 연간으로 제공되는 FODMAPP Plus 구독이 필요합니다. 적용 가격은 구매 전에 항상 앱에 표시됩니다.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">어떤 언어가 지원되나요?</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP은 한국어, 영어, 노르웨이어, 스웨덴어, 덴마크어, 핀란드어, 독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어, 네덜란드어, 폴란드어, 러시아어, 터키어, 일본어, 중국어, 힌디어, 인도네시아어, 리투아니아어, 태국어, 아랍어를 포함하여 23개 이상의 언어로 이용 가능합니다.</p></div></div>
     </div>
   </div></section>
 
   <!-- ── Reviews ── -->
   <section class="reviews-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="rev_tag">⭐ 리뷰</span><h2 class="section-title" data-i18n="rev_title">사용자 후기</h2><p class="section-sub" data-i18n="rev_sub">App Store와 Google Play의 실제 리뷰</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="rev_tag">리뷰</span></span><h2 class="section-title" data-i18n="rev_title">사용자 후기</h2><p class="section-sub" data-i18n="rev_sub">App Store와 Google Play의 실제 리뷰</p></div>
     <div class="reveal"><div class="reviews-score"><span class="big-stars">★★★★★</span><span class="snitt-tekst" data-i18n="web_f210_rev_snitt">노르웨이 App Store 평점 5.0/5</span></div></div>
     <div class="reviews-grid r210 karusell">
       <div class="review-card reveal reveal-d1" data-orig="nb">
@@ -1098,7 +1099,7 @@
   <!-- rInsta:seksjon -->
   <!-- ── Instagram (rInsta: dsl/rInsta_data i fodmapp-kode; bildene ligger i images/instagram/) ── -->
   <section id="instagram" class="insta-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag">📸 Instagram</span><h2 class="section-title" data-i18n="web_insta_tittel">인스타그램에서 팔로우하세요</h2><p class="section-sub" data-i18n="web_insta_sub">저FODMAP 식단을 위한 식품 정보와 일상 팁.</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#image"/></svg><span>Instagram</span></span><h2 class="section-title" data-i18n="web_insta_tittel">인스타그램에서 팔로우하세요</h2><p class="section-sub" data-i18n="web_insta_sub">저FODMAP 식단을 위한 식품 정보와 일상 팁.</p></div>
     <div class="insta-karusell reveal reveal-d1">
       <ul class="insta-spor" aria-label="인스타그램 @fodmapp.ai의 최신 게시물" data-i18n-aria="web_insta_aria">
         <li class="insta-kort"><a href="https://www.instagram.com/p/DgUj6k0kff8/" target="_blank" rel="noopener"><img src="../images/instagram/DgUj6k0kff8.webp" width="480" height="640" loading="lazy" decoding="async" lang="en" alt="Passion fruit is low FODMAP"></a></li>
@@ -1121,25 +1122,25 @@
 
   <!-- ── CTA ── -->
   <div class="cta-outer"><div class="container">
-    <section id="cta" class="cta-section reveal" style="padding-left:2rem;padding-right:2rem">
+    <section id="cta" class="cta-section reveal">
       <h2 data-i18n="cta_title">음식을 짐작으로 고르는 건 이제 그만두세요.</h2>
       <p data-i18n="cta_p">무료 다운로드. iOS 및 Android, 23개 언어.</p>
       <div class="store-buttons">
-        <a href="https://apps.apple.com/kr/app/id6761849984"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" loading="lazy"></a>
-        <a href="https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&amp;hl=ko&amp;gl=KR"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" loading="lazy"></a>
+        <a href="https://apps.apple.com/kr/app/id6761849984"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store" loading="lazy"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&amp;hl=ko&amp;gl=KR"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/ko_badge_web_generic.png" alt="Google Play" loading="lazy"></a>
       </div>
     </section>
   </div></div>
 
   <!-- ── Contact ── -->
   <section id="contact" class="contact-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="contact_tag">✉ 문의</span><h2 class="section-title" data-i18n="contact_title">문의하기</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#envelope-simple"/></svg><span data-i18n="contact_tag">문의</span></span><h2 class="section-title" data-i18n="contact_title">문의하기</h2></div>
     <div class="contact-card reveal reveal-d1">
       <form class="contact-form" id="contactForm" onsubmit="sendContactEmail(event)">
-        <input type="text" name="name" id="cf-name" data-i18n-ph="ph_name" placeholder="이름" required>
-        <input type="email" name="email" id="cf-email" data-i18n-ph="ph_email" placeholder="이메일" required>
-        <textarea name="message" rows="5" id="cf-msg" data-i18n-ph="ph_msg" placeholder="메시지…" required></textarea>
-        <button type="submit" data-i18n="form_btn">메시지 보내기 →</button>
+        <input type="text" name="name" id="cf-name" autocomplete="name" data-i18n-ph="ph_name" data-i18n-aria="ph_name" aria-label="이름" placeholder="이름" required>
+        <input type="email" name="email" id="cf-email" autocomplete="email" data-i18n-ph="ph_email" data-i18n-aria="ph_email" aria-label="이메일" placeholder="이메일" required>
+        <textarea name="message" rows="5" id="cf-msg" data-i18n-ph="ph_msg" data-i18n-aria="ph_msg" aria-label="메시지…" placeholder="메시지…" required></textarea>
+        <button type="submit"><span data-i18n="form_btn">메시지 보내기</span><svg class="ik ik-snu" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#paper-plane-right"/></svg></button>
       </form>
     </div>
   </div></section>
@@ -1149,18 +1150,12 @@
   <div class="lang-overlay" id="langOverlay" onclick="closeLangModal(event)"><div class="lang-modal" onclick="event.stopPropagation()"><button class="lang-modal-close" onclick="closeLangModalForce()">✕</button><h3 data-i18n="lang_title">언어 선택</h3><div class="lang-grid" id="langGrid"><a class="lang-option" href="../id/" hreflang="id" lang="id" data-kode="id"><span class="lang-flag">🇮🇩</span>Bahasa Indonesia</a><a class="lang-option" href="../da/" hreflang="da" lang="da" data-kode="da"><span class="lang-flag">🇩🇰</span>Dansk</a><a class="lang-option" href="../de/" hreflang="de" lang="de" data-kode="de"><span class="lang-flag">🇩🇪</span>Deutsch</a><a class="lang-option" href="../" hreflang="en" lang="en" data-kode="en"><span class="lang-flag">🇬🇧</span>English</a><a class="lang-option" href="../es/" hreflang="es" lang="es" data-kode="es"><span class="lang-flag">🇪🇸</span>Español</a><a class="lang-option" href="../fr/" hreflang="fr" lang="fr" data-kode="fr"><span class="lang-flag">🇫🇷</span>Français</a><a class="lang-option" href="../it/" hreflang="it" lang="it" data-kode="it"><span class="lang-flag">🇮🇹</span>Italiano</a><a class="lang-option" href="../lt/" hreflang="lt" lang="lt" data-kode="lt"><span class="lang-flag">🇱🇹</span>Lietuvių kalba</a><a class="lang-option" href="../nl/" hreflang="nl" lang="nl" data-kode="nl"><span class="lang-flag">🇳🇱</span>Nederlands</a><a class="lang-option" href="../no/" hreflang="nb" lang="nb" data-kode="nb"><span class="lang-flag">🇳🇴</span>Norsk bokmål</a><a class="lang-option" href="../pl/" hreflang="pl" lang="pl" data-kode="pl"><span class="lang-flag">🇵🇱</span>Polski</a><a class="lang-option" href="../pt/" hreflang="pt" lang="pt" data-kode="pt"><span class="lang-flag">🇵🇹</span>Português</a><a class="lang-option" href="../fi/" hreflang="fi" lang="fi" data-kode="fi"><span class="lang-flag">🇫🇮</span>Suomi</a><a class="lang-option" href="../sv/" hreflang="sv" lang="sv" data-kode="sv"><span class="lang-flag">🇸🇪</span>Svenska</a><a class="lang-option" href="../tr/" hreflang="tr" lang="tr" data-kode="tr"><span class="lang-flag">🇹🇷</span>Türkçe</a><a class="lang-option" href="../ru/" hreflang="ru" lang="ru" data-kode="ru"><span class="lang-flag">🇷🇺</span>Русский</a><a class="lang-option" href="../ar/" hreflang="ar" lang="ar" data-kode="ar"><span class="lang-flag">🇸🇦</span>العربية</a><a class="lang-option" href="../hi/" hreflang="hi" lang="hi" data-kode="hi"><span class="lang-flag">🇮🇳</span>हिन्दी</a><a class="lang-option" href="../th/" hreflang="th" lang="th" data-kode="th"><span class="lang-flag">🇹🇭</span>ไทย</a><a class="lang-option" href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-kode="zh-Hans"><span class="lang-flag">🇨🇳</span>中文 (简体)</a><a class="lang-option" href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-kode="zh-Hant"><span class="lang-flag">🇹🇼</span>中文 (繁體)</a><a class="lang-option" href="../ja/" hreflang="ja" lang="ja" data-kode="ja"><span class="lang-flag">🇯🇵</span>日本語</a><a class="lang-option active" href="../ko/" hreflang="ko" lang="ko" data-kode="ko"><span class="lang-flag">🇰🇷</span>한국어</a></div></div></div>
   <footer>
     <div class="footer-grid">
-      <div class="footer-brand"><div class="logo-footer"><img src="../images/logo.png" alt="FODMAPP"> FODMAPP</div><p data-i18n="ft_desc">저FODMAP 식단을 일상에서 더 쉽게 만들어 주는 AI 도우미.</p><div class="footer-sosial"><a href="https://www.instagram.com/fodmapp.ai/" target="_blank" rel="noopener" aria-label="인스타그램의 FODMAPP" data-i18n-aria="web_insta_ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
+      <div class="footer-brand"><div class="logo-footer"><img src="../images/logo-128.webp" width="36" height="36" alt=""> FODMAPP</div><p data-i18n="ft_desc">저FODMAP 식단을 일상에서 더 쉽게 만들어 주는 AI 도우미.</p><div class="footer-sosial"><a href="https://www.instagram.com/fodmapp.ai/" target="_blank" rel="noopener" aria-label="인스타그램의 FODMAPP" data-i18n-aria="web_insta_ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
       <div class="footer-col"><h4 data-i18n="ft_pages">페이지</h4><a href="about.html" data-i18n="nav_about">소개</a><a href="manual.html" data-i18n="nav_manual">매뉴얼</a><a href="#faq">FAQ</a><a href="#contact" data-i18n="nav_contact">문의</a></div>
       <div class="footer-col"><h4 data-i18n="ft_legal">법적 정보</h4><a href="privacypolicy.html" data-i18n="ft_priv">개인정보 처리방침</a><a href="termsandconditions.html" data-i18n="ft_terms">이용약관</a><a href="delete.html" data-i18n="ft_del">계정 삭제</a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 FODMAPP · Telemark Software Solutions AS</span><a href="mailto:post@fodmapp.com">post@fodmapp.com</a></div>
   </footer>
-
-  <div id="mobileCta" class="mobile-cta-bar">
-    <div class="mobile-cta-inner">
-      <a href="#cta" class="mobile-cta-btn" data-i18n="hero_btn1">무료 다운로드 ↓</a>
-    </div>
-  </div>
 
   <!-- rSpraak:kjoretid --><script>var currentLang="ko",T={"ko":{"web_f82_rull_hint":"스크롤해서 더 보기","web_f82_demo_pause":"일시정지","web_f82_demo_spill":"재생","web_f210_karusell_kort":"카드","web_f210_karusell_neste":"다음","web_f210_karusell_forrige":"이전"}};</script><script src="../js/spraak.js"></script><!-- /rSpraak:kjoretid -->
   <script>/* r82:tlf */
@@ -1222,7 +1217,7 @@
         full.setAttribute('aria-label',etikett);full.hidden=false;document.documentElement.classList.add('tlf-full-aapen');aapen=f;
         if(erDemo){if(window.fodmappDemo)window.fodmappDemo.vis(klon);var lk=full.querySelector('.tlf-full-lukk');if(lk)lk.focus({preventScroll:true})}
         else{var k1=kropp(klon);k1.style.removeProperty('--tlf-skjult');k1.style.flex='';var i1=bilde(klon);rullUten(k1,urort?startY(klon,k1,null):andel*(i1?i1.offsetHeight:0));k1.focus({preventScroll:true})}
-        try{history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
+        try{history.scrollRestoration='manual';history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
       function lukk(fraTilbake){if(!aapen)return;var f=aapen;aapen=null;
         if(klon&&klon.hasAttribute('data-demo')&&window.fodmappDemo)window.fodmappDemo.skjul(klon);
         full.hidden=true;document.documentElement.classList.remove('tlf-full-aapen');full.querySelector('.tlf-full-plass').innerHTML='';klon=null;
@@ -1237,7 +1232,7 @@
         if(e.key==='Tab'){var l=fokuserbare();if(!l.length)return;var i=l.indexOf(document.activeElement);e.preventDefault();
           l[e.shiftKey?(i<=0?l.length-1:i-1):(i<0||i>=l.length-1?0:i+1)].focus()}});
       document.addEventListener('focusin',function(e){if(aapen&&full&&!full.contains(e.target)){var l=fokuserbare();if(l.length)l[0].focus()}});
-      window.addEventListener('popstate',function(){if(aapen){iHistorikk=false;lukk(true)}});
+      window.addEventListener('popstate',function(){setTimeout(function(){try{history.scrollRestoration='auto'}catch(e){}},50);if(aapen){iHistorikk=false;lukk(true)}});
       // Musehjul: når en liten telefon er rullet til enden (eller toppen), går hjulet videre til siden med
       // en gang, også midt i en bevegelse (nettleseren holder ellers bevegelsen låst til telefonen).
       // Ikke i fullskjerm (der stopper telefonen ved enden).
@@ -1371,7 +1366,7 @@
       if('IntersectionObserver' in window){new IntersectionObserver(function(e){synlig=e[e.length-1].isIntersecting;oppdater()},{threshold:.2}).observe(fig)}else{synlig=true;oppdater()}
       // Ny video (valgfri): bryteren vises bare hvis videos/demo-ny.mp4 finnes
       var valg=document.querySelector('.demo-valg'),vt=document.querySelector('.demo-video-tlf'),ve=vt&&vt.querySelector('video'),sjekket=false;
-      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch)return;sjekket=true;
+      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch||!valg.hasAttribute('data-paa'))return;sjekket=true;
         fetch(KONF.video,{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)valg.hidden=false}).catch(function(){})}
       function velg(v){video=v==='video';valg.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-demo-vis')===v?'true':'false')});
         fig.hidden=video;vt.hidden=!video;if(knapp)knapp.hidden=video;
@@ -1390,7 +1385,7 @@
     })();
   </script>
   <script>
-    function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active')}
+    function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active');document.querySelectorAll('.feature-tab').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))}
     // Lightbox
     function openFullscreen(img){document.getElementById('lightbox-img').src=img.src;document.getElementById('lightbox').style.display='flex'}
     function closeFullscreen(){document.getElementById('lightbox').style.display='none'}
@@ -1415,12 +1410,11 @@
     // Header scroll state
     (function(){const h=document.getElementById('siteHeader');window.addEventListener('scroll',()=>h.classList.toggle('scrolled',window.scrollY>10),{passive:true})})();
     // Mobile nav
-    function toggleMobileNav(){const n=document.getElementById('mobileNav');n.style.display=n.style.display==='flex'?'none':'flex'}
-    function closeMobileNav(){document.getElementById('mobileNav').style.display='none'}
+    function toggleMobileNav(p){const n=document.getElementById('mobileNav'),h=document.querySelector('.hamburger'),a=typeof p==='boolean'?p:!n.classList.contains('apen');n.classList.toggle('apen',a);h.setAttribute('aria-expanded',String(a))}
+    function closeMobileNav(){toggleMobileNav(false)}
     // Contact form mailto
     function sendContactEmail(e){e.preventDefault();const name=document.getElementById('cf-name').value;const email=document.getElementById('cf-email').value;const msg=document.getElementById('cf-msg').value;const subject=encodeURIComponent('FODMAPP contact: '+name);const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+msg);window.location.href='mailto:post@fodmapp.com?subject='+subject+'&body='+body}
     // Sticky mobile CTA
-    (function(){const b=document.getElementById('mobileCta');if(!b)return;window.addEventListener('scroll',()=>b.classList.toggle('visible',window.scrollY>380),{passive:true})})();
   </script>
 
   <!-- Cookie banner -->
@@ -1454,5 +1448,6 @@
   </script>
   <script src="../js/r210.js"></script>
   <script src="../js/insta.js"></script>
+<script src="../js/puss.js"></script>
 </body>
 </html>

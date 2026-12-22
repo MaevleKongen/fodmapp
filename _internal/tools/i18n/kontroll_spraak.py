@@ -28,7 +28,7 @@ VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'met
 # Lik engelsk med vilje: navn og ord som er like på språket. Hver linje er en vurdering, ikke et unntak for hele språket.
 LIK_OK_ALLE = {
     # merkenavn, firma, adresse, personer og enheter i anmeldelsene
-    'FODMAPP', 'FODMAP', 'FODMAPP logo', '📸 Instagram', 'FODMAPP Plus', '⭐ FODMAPP Plus', 'App Store', 'Google Play', 'iOS', 'Android',
+    'FODMAPP', 'FODMAP', 'FODMAPP logo', 'Instagram', 'FODMAPP Plus', '⭐ FODMAPP Plus', 'App Store', 'Google Play', 'iOS', 'Android',
     'iOS & Android', 'AI', 'AI · 24/7', 'OpenStreetMap', 'OpenStreetMap / Overpass', 'Open Food Facts', '© 2026 FODMAPP · Telemark Software Solutions AS',
     'Telemark Software Solutions AS', 'post@fodmapp.com', 'www.fodmapp.com', 'www.datatilsynet.no', 'Østli 15, 3718 Skien', 'Gemini', 'Claude',
     'Anthropic', 'Google', 'Google Firebase', 'Google Maps', 'Google (Google Cloud Vertex AI)', 'RevenueCat', 'Resend', 'Christoffer S.', 'Gouled Y.',
@@ -37,7 +37,7 @@ LIK_OK_ALLE = {
     'Norsk', 'Lietuvių', 'English',
     # ord som er like på språket (vurdert ett og ett; alle har en oversettelse i i18n.js som tilfeldigvis er lik)
     'FAQ', '✦ FAQ', 'Pause', 'Video', 'Menu', 'Tips', '✦ Tips', 'Demo', '▶ Demo', 'Logging', '📝 Logging', 'Filters', '🎛️ Filters', 'Contact', '✉ Contact',
-    'Barcode', 'Scan', 'Animation', '💬 Feedback', '17. Force majeure', '17. Contact', 'Manual', 'Legal', 'Pages', 'Name', 'EU', 'Marketing.',
+    'Barcode', 'Scan', 'Animation', 'Download', 'Feedback', '17. Force majeure', '17. Contact', 'Manual', 'Legal', 'Pages', 'Name', 'EU', 'Marketing.',
     'Version 2.1', 'Version 2.2', 'Version 2.3', 'Version 2.4', 'Website:', 'Email:', 'Email', 'd) Images', 'AI Chat', '💬 AI Chat', 'E-mail',
 }
 

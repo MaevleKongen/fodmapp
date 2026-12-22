@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light only">
+  <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FBF8F3">
   <title>FODMAPP – 讓低FODMAP飲食在日常生活中更輕鬆的 AI 助手</title>
-  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/logo-64.png"><link rel="apple-touch-icon" href="../images/logo-180.png">
   <meta name="description" content="掃描食物、提出問題、記錄腸胃狀況，並一覽你的日記。一個 App 全部搞定。">
   <meta property="og:title" content="FODMAPP – 讓低FODMAP飲食在日常生活中更輕鬆的 AI 助手">
   <meta property="og:description" content="掃描食物、提出問題、記錄腸胃狀況，並一覽你的日記。一個 App 全部搞定。">
@@ -674,11 +674,12 @@
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
   <link rel="stylesheet" href="../css/r210.css">
   <link rel="stylesheet" href="../css/insta.css">
+  <link rel="stylesheet" href="../css/puss.css">
 </head>
 <body>
   <header id="siteHeader">
     <div class="container nav-bar">
-      <a href="#" class="logo"><img src="../images/logo.png" alt="FODMAPP logo"> FODMAPP</a>
+      <a href="#" class="logo"><img src="../images/logo-128.webp" width="42" height="42" alt=""> FODMAPP</a>
       <nav>
         <a href="#features" data-i18n="nav_features">功能</a>
         <a href="#how" data-i18n="nav_how">使用方法</a>
@@ -690,10 +691,10 @@
         <a href="manual.html" data-i18n="nav_manual">使用指南</a>
       </nav>
       <div class="nav-right">
-        <div class="lang-btn" onclick="openLangModal()" title="選擇語言">🌐</div>
-        <a href="#cta" class="btn-nav" data-i18n="nav_download">下載應用 ↓</a>
-        <a href="#cta" class="btn-mobile-download" title="下載應用"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4m14-6l-5 5-5-5m5-5v10"/></svg></a>
-        <div class="hamburger" onclick="toggleMobileNav()"><span></span><span></span><span></span></div>
+        <button type="button" class="lang-btn" onclick="openLangModal()" title="選擇語言" data-i18n-aria="lang_title" aria-label="選擇語言"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></button>
+        <a href="#cta" class="btn-nav"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="nav_download">下載應用</span></a>
+        <a href="#cta" class="btn-mobile-download" data-i18n-aria="nav_download" aria-label="下載應用"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="web_puss_last_ned">下載</span></a>
+        <button type="button" class="hamburger" onclick="toggleMobileNav()" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="web_puss_meny" aria-label="選單"><span></span><span></span><span></span></button>
       </div>
     </div>
     <div id="mobileNav" class="mobile-nav">
@@ -705,23 +706,23 @@
       <a href="#contact" onclick="closeMobileNav()" data-i18n="nav_contact">聯絡我們</a>
       <a href="about.html" data-i18n="nav_about">關於我們</a>
       <a href="manual.html" data-i18n="nav_manual">使用指南</a>
-    </div>
+    <button type="button" class="mobil-spraak" onclick="closeMobileNav();openLangModal()"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg><span data-i18n="lang_title">選擇語言</span></button></div>
   </header>
 
   <!-- ── Hero ── -->
   <div class="hero-wrap">
     <section class="container hero">
       <div class="hero-content reveal">
-        <div class="hero-badge" data-i18n="hero_badge">🌿 您的FODMAP AI助手</div>
+        <div class="hero-badge"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#leaf"/></svg><span data-i18n="hero_badge">您的FODMAP AI助手</span></div>
         <h1 data-i18n="hero_title">AI讓低FODMAP變得<em>簡單</em></h1>
         <p data-i18n="hero_p">不再需要Google搜尋。在餐廳點餐更輕鬆。只需拍照、掃描或詢問，幾秒鐘即可獲得答案。</p>
         <div class="hero-buttons">
-          <a href="#cta" class="btn-primary" data-i18n="hero_btn1">免費下載 ↓</a>
-          <a href="#demo" class="btn-secondary" data-i18n="hero_btn2">觀看示範 ▶</a>
+          <a href="#cta" class="btn-primary"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="hero_btn1">免費下載</span></a>
+          <a href="#demo" class="btn-secondary"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#play"/></svg><span data-i18n="hero_btn2">觀看示範</span></a>
         </div>
         <div class="hero-proof">
           <span class="proof-pill"><span class="stars">★★★★★</span> <span data-i18n="web_f210_rev_snitt">App Store 挪威區評分 5.0（滿分 5）</span></span>
-          <span class="proof-pill">🌍 <strong>23</strong>&nbsp;<span data-i18n="stat_lang">種語言</span></span>
+          <span class="proof-pill proof-spraak"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#translate"/></svg><strong>23</strong><span data-i18n="stat_lang">種語言</span></span>
         </div>
       </div>
       <div class="hero-visual reveal reveal-d2">
@@ -730,14 +731,14 @@
           <figure class="tlf stlf" data-tlf="analyse" data-start="0.373" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 的人工智慧分析：不適出現前最常反覆出現的內容"><img src="../images/app/zh-Hant/analyse_kropp.webp" srcset="../images/app/zh-Hant/analyse_kropp.webp 600w, ../images/app/zh-Hant/analyse_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="FODMAPP 的人工智慧分析：不適出現前最常反覆出現的內容" width="600" height="3480" loading="eager" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
         </div>
         <div class="hero-chip chip-db" aria-hidden="true">
-          <div class="chip-icon">🏷️</div>
+          <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></div>
           <div class="chip-body">
-            <div class="chip-title">4.4M+</div>
+            <div class="chip-title" data-i18n="web_puss_prod_tall">4,400,000+</div>
             <div class="chip-sub" data-i18n="stat_products">數據庫中的產品</div>
           </div>
         </div>
         <div class="hero-chip chip-lang" aria-hidden="true">
-          <div class="chip-icon">🤖</div>
+          <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#sparkle"/></svg></div>
           <div class="chip-body">
             <div class="chip-title">AI · 24/7</div>
             <div class="chip-sub" data-i18n="stat_avail">全天候可用</div>
@@ -763,13 +764,13 @@
   <div class="stats-bar"><div class="container"><div class="stats-grid">
     <div class="stat-item reveal"><div class="stat-number">23</div><div class="stat-label" data-i18n="stat_lang">種語言</div></div>
     <div class="stat-item reveal reveal-d1"><div class="stat-number">iOS & Android</div><div class="stat-label" data-i18n="stat_plat">雙平台</div></div>
-    <div class="stat-item reveal reveal-d2"><div class="stat-number">4.4M+</div><div class="stat-label" data-i18n="stat_products">數據庫中的產品</div></div>
+    <div class="stat-item reveal reveal-d2"><div class="stat-number" data-i18n="web_puss_prod_tall">4,400,000+</div><div class="stat-label" data-i18n="stat_products">數據庫中的產品</div></div>
     <div class="stat-item reveal reveal-d3"><div class="stat-number">24/7</div><div class="stat-label" data-i18n="stat_avail">全天候可用</div></div>
   </div></div></div>
 
   <!-- ── Features ── -->
   <section id="features" class="features-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="feat_tag">✦ 功能</span><h2 class="section-title" data-i18n="feat_title">您所需的一切，盡在口袋</h2><p class="section-sub" data-i18n="feat_sub">掃描食物、提出問題、記錄腸胃狀況，並一覽你的日記。一個 App 全部搞定。</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#stack"/></svg><span data-i18n="feat_tag">功能</span></span><h2 class="section-title" data-i18n="feat_title">您所需的一切，盡在口袋</h2><p class="section-sub" data-i18n="feat_sub">掃描食物、提出問題、記錄腸胃狀況，並一覽你的日記。一個 App 全部搞定。</p></div>
     <div class="features-grid f80 karusell">
       <div class="feature-card reveal reveal-d1">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
@@ -824,8 +825,8 @@
 
   <!-- ── How it works ── -->
   <section id="how" class="how-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="how_tag">✦ 使用方法</span><h2 class="section-title" data-i18n="how_title">幾秒鐘即可就緒</h2><p class="section-sub" data-i18n="how_sub">從下載到更輕鬆地選擇食物，只要四個簡單步驟。</p></div>
-    <div class="steps-grid karusell">
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#list-checks"/></svg><span data-i18n="how_tag">使用方法</span></span><h2 class="section-title" data-i18n="how_title">幾秒鐘即可就緒</h2><p class="section-sub" data-i18n="how_sub">從下載到更輕鬆地選擇食物，只要四個簡單步驟。</p></div>
+    <div class="steps-grid">
       <div class="step-card reveal reveal-d1"><div class="step-number">1</div><h3 data-i18n="s1h">下載應用</h3><p data-i18n="s1p">從App Store或Google Play安裝FODMAPP——即刻可用。</p></div>
       <div class="step-card reveal reveal-d2"><div class="step-number">2</div><h3 data-i18n="s2h">使用相機、聊天或條碼</h3><p data-i18n="s2p">拍照、掃描條碼或提問。在您需要時獲得幫助。</p></div>
       <div class="step-card reveal reveal-d3"><div class="step-number">3</div><h3 data-i18n="s3h">獲取清晰指導</h3><p data-i18n="s3p">應用程式會評估內容，並清楚顯示哪些是低、中、高FODMAP。</p></div>
@@ -836,15 +837,15 @@
   <!-- ── Feature tabs ── -->
   <section id="features-detail" class="features-tab-section"><div class="container">
     <div class="text-center reveal">
-      <span class="section-tag" data-i18n="feat_tab_tag">✦ 探索功能</span>
+      <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#magic-wand"/></svg><span data-i18n="feat_tab_tag">探索功能</span></span>
       <h2 class="section-title" data-i18n="feat_tab_title">相機、條碼和聊天</h2>
       <p class="section-sub" data-i18n="feat_tab_sub">選擇一個功能，看看它能為您做什麼。</p>
     </div>
     <div class="feature-tabs-wrap reveal">
       <div class="feature-tabs">
-        <button class="feature-tab active" data-fane="camera" onclick="switchTab('camera',this)"><span class="tab-icon">📸</span> <span data-i18n="f2h">AI相機</span></button>
-        <button class="feature-tab" data-fane="barcode" onclick="switchTab('barcode',this)"><span class="tab-icon">🏷️</span> <span data-i18n="f3h">條碼掃描</span></button>
-        <button class="feature-tab" data-fane="chat" onclick="switchTab('chat',this)"><span class="tab-icon">💬</span> <span data-i18n="f1h">AI聊天</span></button>
+        <button type="button" class="feature-tab active" aria-pressed="true" data-fane="camera" onclick="switchTab('camera',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#camera"/></svg></span> <span data-i18n="f2h">AI相機</span></button>
+        <button type="button" class="feature-tab" aria-pressed="false" data-fane="barcode" onclick="switchTab('barcode',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></span> <span data-i18n="f3h">條碼掃描</span></button>
+        <button type="button" class="feature-tab" aria-pressed="false" data-fane="chat" onclick="switchTab('chat',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chat-circle"/></svg></span> <span data-i18n="f1h">AI聊天</span></button>
       </div>
     </div>
     <div id="tab-chat" class="tab-panel">
@@ -852,15 +853,15 @@
       <div class="fane-oppsett">
         <div class="fane-scene"><figure class="tlf stlf" data-tlf="chat" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/zh-Hant/chat_topp.webp" srcset="../images/app/zh-Hant/chat_topp.webp 600w, ../images/app/zh-Hant/chat_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 的 AI 聊天：一段關於食物和 FODMAP 的對話"><img src="../images/app/zh-Hant/chat_kropp.webp" srcset="../images/app/zh-Hant/chat_kropp.webp 600w, ../images/app/zh-Hant/chat_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_kropp" data-stor data-alt="web_f80_alt_chat_forslag" alt="FODMAPP 的 AI 聊天：一段關於食物和 FODMAP 的對話" width="600" height="1026" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/zh-Hant/chat_bunn.webp" srcset="../images/app/zh-Hant/chat_bunn.webp 600w, ../images/app/zh-Hant/chat_bunn_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_ch7h">💡 為你推薦</h3><p data-i18n="web_f80_ch7p">聊天會根據你的掃描和餐食推薦問題，例如為你掃描過的東西找低FODMAP替代選擇，或為你吃過的東西找一份食譜。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_f80_ch8h">🙋 不必重複說明</h3><p data-i18n="web_f80_ch8p">你開始使用 App 時的回答會帶入聊天，你不必一再重複。聊天提供的是一般的 FODMAP 資訊，而非個人建議。</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="ch1h">🥦 評估任何食物</h3><p data-i18n="ch1p">輸入一種食物、一道菜或一個產品名稱，就能取得 FODMAP 評估，附上說明、份量建議和低FODMAP替代選擇。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="ch2h">🍽️ 分析餐廳菜餚</h3><p data-i18n="ch2p">描述一道餐廳菜餚，AI 會評估每項成分，說明其中的 FODMAP 含量，並建議你如何點一份低FODMAP版本。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="ch3h">📅 每週餐食計畫</h3><p data-i18n="ch3p">請 AI 提供完整的一週低FODMAP菜單，包含早餐、午餐、晚餐和點心。AI 會製作多樣化的計畫，並附上食譜。</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="ch4h">🛒 購物清單</h3><p data-i18n="ch4p">有了餐食計畫後，就可以要求一份購物清單。AI 會依照菜單製作清單，讓你家中隨時備有合適的食材。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="ch5h">❓ FODMAP 問題</h3><p data-i18n="ch5p">可以問什麼是 FODMAP、有哪些類型（果聚糖、半乳聚糖、多元醇、果糖、乳糖）、這種飲食如何進行，或任何與 FODMAP 相關的問題。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="ch6h">🧘 放鬆</h3><p data-i18n="ch6p">向 AI 詢問適合忙碌日常的一般放鬆建議和呼吸練習。</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_ch9h">🕒 24 小時後刪除</h3><p data-i18n="web_f80_ch9p">訊息會在聊天中保留 24 小時，之後自動刪除。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#lightbulb"/></svg></span><h3 data-i18n="web_f80_ch7h">為你推薦</h3><p data-i18n="web_f80_ch7p">聊天會根據你的掃描和餐食推薦問題，例如為你掃描過的東西找低FODMAP替代選擇，或為你吃過的東西找一份食譜。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#user"/></svg></span><h3 data-i18n="web_f80_ch8h">不必重複說明</h3><p data-i18n="web_f80_ch8p">你開始使用 App 時的回答會帶入聊天，你不必一再重複。聊天提供的是一般的 FODMAP 資訊，而非個人建議。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#carrot"/></svg></span><h3 data-i18n="ch1h">評估任何食物</h3><p data-i18n="ch1p">輸入一種食物、一道菜或一個產品名稱，就能取得 FODMAP 評估，附上說明、份量建議和低FODMAP替代選擇。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fork-knife"/></svg></span><h3 data-i18n="ch2h">分析餐廳菜餚</h3><p data-i18n="ch2p">描述一道餐廳菜餚，AI 會評估每項成分，說明其中的 FODMAP 含量，並建議你如何點一份低FODMAP版本。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#calendar-check"/></svg></span><h3 data-i18n="ch3h">每週餐食計畫</h3><p data-i18n="ch3p">請 AI 提供完整的一週低FODMAP菜單，包含早餐、午餐、晚餐和點心。AI 會製作多樣化的計畫，並附上食譜。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#shopping-cart"/></svg></span><h3 data-i18n="ch4h">購物清單</h3><p data-i18n="ch4p">有了餐食計畫後，就可以要求一份購物清單。AI 會依照菜單製作清單，讓你家中隨時備有合適的食材。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#question"/></svg></span><h3 data-i18n="ch5h">FODMAP 問題</h3><p data-i18n="ch5p">可以問什麼是 FODMAP、有哪些類型（果聚糖、半乳聚糖、多元醇、果糖、乳糖）、這種飲食如何進行，或任何與 FODMAP 相關的問題。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wind"/></svg></span><h3 data-i18n="ch6h">放鬆</h3><p data-i18n="ch6p">向 AI 詢問適合忙碌日常的一般放鬆建議和呼吸練習。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg></span><h3 data-i18n="web_f80_ch9h">24 小時後刪除</h3><p data-i18n="web_f80_ch9p">訊息會在聊天中保留 24 小時，之後自動刪除。</p></div>
       </div>
       </div>
     </div>
@@ -869,15 +870,15 @@
       <div class="fane-oppsett">
         <!-- r210:kamera --><div class="fane-venstre"><div class="kam-valg" role="group" data-i18n-aria="web_f210_kam_valg" aria-label="選擇掃描類型"><button type="button" data-vis="matrett" aria-pressed="true" data-i18n="web_f210_kam_matrett">菜餚</button><button type="button" data-vis="meny" aria-pressed="false" data-i18n="web_f210_kam_meny">菜單</button><button type="button" data-vis="kjoleskap" aria-pressed="false" data-i18n="web_f210_kam_kjoleskap">冰箱</button></div><!-- /r210:kamera --><div class="fane-scene"><figure class="tlf stlf" data-tlf="matrett" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="AI 相機對一道菜餚的 FODMAP 評估"><img src="../images/app/zh-Hant/matrett_kropp.webp" srcset="../images/app/zh-Hant/matrett_kropp.webp 600w, ../images/app/zh-Hant/matrett_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_kropp" data-stor data-alt="web_f80_alt_matrett" alt="AI 相機對一道菜餚的 FODMAP 評估" width="600" height="3271" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- r210:kamera-tlf --><figure class="tlf stlf" data-tlf="meny" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 的菜單分析：標示 FODMAP 等級的菜餚和給服務生看的文字"><img src="../images/app/zh-Hant/meny_kropp.webp" srcset="../images/app/zh-Hant/meny_kropp.webp 600w, ../images/app/zh-Hant/meny_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_kropp" data-stor data-alt="web_f210_alt_meny" alt="FODMAPP 的菜單分析：標示 FODMAP 等級的菜餚和給服務生看的文字" width="600" height="5016" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf" data-tlf="kjoleskap" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 的冰箱分析：標示 FODMAP 等級的食材和食譜建議"><img src="../images/app/zh-Hant/kjoleskap_kropp.webp" srcset="../images/app/zh-Hant/kjoleskap_kropp.webp 600w, ../images/app/zh-Hant/kjoleskap_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_kropp" data-stor data-alt="web_f210_alt_kjoleskap" alt="FODMAPP 的冰箱分析：標示 FODMAP 等級的食材和食譜建議" width="600" height="5487" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- /r210:kamera-tlf --></div><!-- r210:kamera-slutt --></div><!-- /r210:kamera-slutt -->
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="cam1h">🍲 菜餚</h3><p data-i18n="cam1p">拍下餐盤。食物掃描器會辨識成分、估算份量，標出哪些是低、中、高 FODMAP，並提供能降低 FODMAP 等級的替換建議。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="cam3h">📋 餐廳菜單</h3><p data-i18n="cam3p">拍下任何語言的菜單。菜餚會以你的語言顯示並標示 FODMAP 等級。在「給服務生」部分，你還會拿到一段用菜單語言寫好的文字，可以直接拿給對方看。</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="cam4h">🧊 冰箱</h3><p data-i18n="cam4p">拍下冰箱。FODMAPP 會找出裡面的食材，你也可以補上 AI 沒看到的。接著你會拿到只用低FODMAP食材做的食譜，並依份數調整。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_212_ingr_h">📃 成分表</h3><p data-i18n="web_212_ingr_p">拍下包裝上的成分表，就能看到每項成分的 FODMAP 等級。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="web_212_opp_h">👩‍🍳 生成食譜</h3><p data-i18n="web_212_opp_p">在首頁的「工具」中：拍下或輸入你手邊的食材，再選擇份數、時間和餐別。你會得到最多 4 份只用其中 FODMAP 等級為低的食材做的食譜，可以儲存、分享或記錄。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="cam6h">🔢 等級和 FODMAP 類別</h3><p data-i18n="cam6p">每次掃描都會用顏色和三條橫槓顯示等級：低、中或高。你也能看到份量，以及是哪一類 FODMAP 決定了這個等級，例如果聚醣。</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_cam7h">🥗 自助餐和冷盤</h3><p data-i18n="web_f80_cam7p">替整個自助餐檯拍一張照片。AI 會找出各道菜，標出哪些是低、中、高 FODMAP，讓你很快心裡有數。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_f80_cam8h">🍽️ 記錄你吃了什麼</h3><p data-i18n="web_f80_cam8p">吃完掃描過的食物後，輕點「記為已吃」。份量之後再選，這一餐就會直接進入你的日記。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="web_f80_cam9h">🗂️ 我的掃描結果</h3><p data-i18n="web_f80_cam9p">你所有的掃描結果都集中在同一個地方，可以搜尋。可依菜餚、菜單、自助餐、冰箱或條碼篩選，也能重新打開以前的結果。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-food"/></svg></span><h3 data-i18n="cam1h">菜餚</h3><p data-i18n="cam1p">拍下餐盤。食物掃描器會辨識成分、估算份量，標出哪些是低、中、高 FODMAP，並提供能降低 FODMAP 等級的替換建議。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#book-open-text"/></svg></span><h3 data-i18n="cam3h">餐廳菜單</h3><p data-i18n="cam3p">拍下任何語言的菜單。菜餚會以你的語言顯示並標示 FODMAP 等級。在「給服務生」部分，你還會拿到一段用菜單語言寫好的文字，可以直接拿給對方看。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fridge"/></svg></span><h3 data-i18n="cam4h">冰箱</h3><p data-i18n="cam4p">拍下冰箱。FODMAPP 會找出裡面的食材，你也可以補上 AI 沒看到的。接著你會拿到只用低FODMAP食材做的食譜，並依份數調整。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#list-bullets"/></svg></span><h3 data-i18n="web_212_ingr_h">成分表</h3><p data-i18n="web_212_ingr_p">拍下包裝上的成分表，就能看到每項成分的 FODMAP 等級。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chef-hat"/></svg></span><h3 data-i18n="web_212_opp_h">生成食譜</h3><p data-i18n="web_212_opp_p">在首頁的「工具」中：拍下或輸入你手邊的食材，再選擇份數、時間和餐別。你會得到最多 4 份只用其中 FODMAP 等級為低的食材做的食譜，可以儲存、分享或記錄。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#gauge"/></svg></span><h3 data-i18n="cam6h">等級和 FODMAP 類別</h3><p data-i18n="cam6p">每次掃描都會用顏色和三條橫槓顯示等級：低、中或高。你也能看到份量，以及是哪一類 FODMAP 決定了這個等級，例如果聚醣。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-steam"/></svg></span><h3 data-i18n="web_f80_cam7h">自助餐和冷盤</h3><p data-i18n="web_f80_cam7p">替整個自助餐檯拍一張照片。AI 會找出各道菜，標出哪些是低、中、高 FODMAP，讓你很快心裡有數。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#check-circle"/></svg></span><h3 data-i18n="web_f80_cam8h">記錄你吃了什麼</h3><p data-i18n="web_f80_cam8p">吃完掃描過的食物後，輕點「記為已吃」。份量之後再選，這一餐就會直接進入你的日記。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#images-square"/></svg></span><h3 data-i18n="web_f80_cam9h">我的掃描結果</h3><p data-i18n="web_f80_cam9p">你所有的掃描結果都集中在同一個地方，可以搜尋。可依菜餚、菜單、自助餐、冰箱或條碼篩選，也能重新打開以前的結果。</p></div>
       </div>
       </div>
     </div>
@@ -886,11 +887,11 @@
       <div class="fane-oppsett">
         <div class="fane-scene"><figure class="tlf stlf" data-tlf="strekkode" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="條碼掃描器對一件商品的 FODMAP 評估"><img src="../images/app/zh-Hant/strekkode_kropp.webp" srcset="../images/app/zh-Hant/strekkode_kropp.webp 600w, ../images/app/zh-Hant/strekkode_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_kropp" data-stor data-alt="web_f80_alt_strekkode" alt="條碼掃描器對一件商品的 FODMAP 評估" width="600" height="2714" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="bc1h">🌍 超過 440 萬種產品</h3><p data-i18n="bc1p">條形碼掃描儀利用 Open Food Facts – 全球最大的開放食品數據庫之一，包含來自全球各國的超過 440 萬種產品。無論您是在家還是出國旅行，該產品很可能已經在數據庫中。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="bc2h">📊 AI 成分分析</h3><p data-i18n="bc2p">掃描條碼時，App 會取得包裝上的成分表並逐一評估每項成分，提供建議份量和 FODMAP 等級更低的替代選擇。</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="bc3h">✅ 購物更輕鬆</h3><p data-i18n="bc3p">把商品放進購物車前先掃描。它適用於許多國家的包裝產品，旅行或在國際商店購物時特別方便。</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_212_allerg_h">⚠️ 成分和過敏原</h3><p data-i18n="web_212_allerg_p">掃描條碼，就能看到來自 Open Food Facts 的成分和過敏原。再點一下「評估商品中的 FODMAP」，即可查看每項成分的 FODMAP 等級。</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_212_naer_h">🔥 卡路里和營養</h3><p data-i18n="web_212_naer_p">在「設定」的「顯示」中開啟「卡路里計算」，就能看到商品的卡路里、蛋白質、碳水化合物、脂肪和膳食纖維，以及 AI 對菜餚的估算。首頁的「營養概覽」彙整今天和最近 7 天的數據。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></span><h3 data-i18n="bc1h">超過 440 萬種產品</h3><p data-i18n="bc1p">條形碼掃描儀利用 Open Food Facts – 全球最大的開放食品數據庫之一，包含來自全球各國的超過 440 萬種產品。無論您是在家還是出國旅行，該產品很可能已經在數據庫中。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chart-bar"/></svg></span><h3 data-i18n="bc2h">AI 成分分析</h3><p data-i18n="bc2p">掃描條碼時，App 會取得包裝上的成分表並逐一評估每項成分，提供建議份量和 FODMAP 等級更低的替代選擇。</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#shopping-cart"/></svg></span><h3 data-i18n="bc3h">購物更輕鬆</h3><p data-i18n="bc3p">把商品放進購物車前先掃描。它適用於許多國家的包裝產品，旅行或在國際商店購物時特別方便。</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#warning"/></svg></span><h3 data-i18n="web_212_allerg_h">成分和過敏原</h3><p data-i18n="web_212_allerg_p">掃描條碼，就能看到來自 Open Food Facts 的成分和過敏原。再點一下「評估商品中的 FODMAP」，即可查看每項成分的 FODMAP 等級。</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fire"/></svg></span><h3 data-i18n="web_212_naer_h">卡路里和營養</h3><p data-i18n="web_212_naer_p">在「設定」的「顯示」中開啟「卡路里計算」，就能看到商品的卡路里、蛋白質、碳水化合物、脂肪和膳食纖維，以及 AI 對菜餚的估算。首頁的「營養概覽」彙整今天和最近 7 天的數據。</p></div>
       </div>
       </div>
     </div>
@@ -899,7 +900,7 @@
   <!-- ── Dagbok og oversikt (runde 80) ── -->
   <section id="dagbok" class="dagbok-section"><div class="container">
     <div class="text-center reveal">
-      <span class="section-tag" data-i18n="web_f80_dag_tag">✦ 日記與總覽</span>
+      <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#notebook"/></svg><span data-i18n="web_f80_dag_tag">日記與總覽</span></span>
       <h2 class="section-title" data-i18n="web_f80_dag_title">在日常中記錄，查看你的<em>總覽</em></h2>
       <p class="section-sub" data-i18n="web_f80_dag_sub">記錄症狀、如廁和餐食。FODMAPP 會把你記錄的內容整理成曲線、日曆，以及最常反覆出現內容的總覽。</p>
     </div>
@@ -948,10 +949,10 @@
     </div>
     <div class="toalett-panel reveal" id="toalettkart">
       <div class="toalett-tekst">
-        <span class="section-tag" data-i18n="web_f80_toa_tag">✦ 洗手間地圖</span>
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#map-pin"/></svg><span data-i18n="web_f80_toa_tag">洗手間地圖</span></span>
         <h2 class="section-title" data-i18n="web_f80_toa_title">找到<em>附近的</em>洗手間</h2>
         <p data-i18n="web_f80_toa_p">洗手間地圖會在地圖上和附距離的清單中顯示你周圍的洗手間。依需求篩選、取得路線，並把最愛儲存到你的帳戶。</p>
-        <ul class="toalett-filtre"><li><span aria-hidden="true">🆓</span> <span data-i18n="web_f80_toa_f1">免費</span></li><li><span aria-hidden="true">♿</span> <span data-i18n="web_f80_toa_f2">無障礙</span></li><li><span aria-hidden="true">🚼</span> <span data-i18n="web_f80_toa_f3">嬰兒尿布檯</span></li><li><span aria-hidden="true">🕒</span> <span data-i18n="web_f80_toa_f4">現在開放</span></li><li><span aria-hidden="true">★</span> <span data-i18n="web_f80_toa_f5">我的最愛</span></li></ul>
+        <ul class="toalett-filtre"><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#coins"/></svg><span data-i18n="web_f80_toa_f1">免費</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wheelchair"/></svg><span data-i18n="web_f80_toa_f2">無障礙</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#baby"/></svg><span data-i18n="web_f80_toa_f3">嬰兒尿布檯</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg><span data-i18n="web_f80_toa_f4">現在開放</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="web_f80_toa_f5">我的最愛</span></li></ul>
         <p class="toalett-kilde"><span data-i18n="web_f80_toa_kilde_html">洗手間資料：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> 貢獻者</span><span class="kilde-skille" aria-hidden="true"> · </span><span data-i18n="web_f82_kart_kilde">地圖：Google</span></p>
       </div>
       <div class="toalett-scene"><figure class="tlf stlf" data-tlf="kart" data-start-bunn="0.2342" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/zh-Hant/kart_topp.webp" srcset="../images/app/zh-Hant/kart_topp.webp 600w, ../images/app/zh-Hant/kart_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAPP 的洗手間地圖，附篩選條件和附近的洗手間"><img src="../images/app/zh-Hant/kart_kropp.webp" srcset="../images/app/zh-Hant/kart_kropp.webp 600w, ../images/app/zh-Hant/kart_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_kropp" data-stor data-alt="web_f80_alt_kart" alt="FODMAPP 的洗手間地圖，附篩選條件和附近的洗手間" width="600" height="4267" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
@@ -962,7 +963,7 @@
   <section id="rapport" class="rapport-section"><div class="container">
     <div class="rapport-grid">
       <div class="rapport-tekst reveal">
-        <span class="section-tag" data-i18n="web_rap_tag">✦ 症狀與飲食報告</span>
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#file-pdf"/></svg><span data-i18n="web_rap_tag">症狀與飲食報告</span></span>
         <h2 class="section-title" data-i18n="web_rap_title">以 PDF 分享您的日記</h2>
         <p class="section-sub" data-i18n="web_rap_sub">把你記錄的內容整理成一份清楚的報告：症狀、排便、餐食和藥物。可分享、列印或儲存。</p>
         <ul class="rapport-liste">
@@ -970,7 +971,7 @@
           <li data-i18n="web_rap_p2">圖表、日曆與逐日概覽</li>
           <li data-i18n="web_rap_p3">您可自選時間範圍與語言，並以PDF格式分享報告</li>
         </ul>
-        <div data-i18n="web_rap_knapp_html"><a class="btn-rapport" href="../rapport/fodmapp-eksempelrapport-zh-Hant.pdf" target="_blank" rel="noopener">查看範例報告（PDF） ↗</a></div>
+        <div data-i18n="web_rap_knapp_html"><a class="btn-rapport" href="../rapport/fodmapp-eksempelrapport-zh-Hant.pdf" target="_blank" rel="noopener">查看範例報告（PDF）</a></div>
         <p class="rapport-plus" data-i18n="web_rap_plus">包含於FODMAPP Plus</p>
         <p class="rapport-note" data-i18n="web_rap_note">本範例使用虛構資料製作。報告是您自行記錄內容的彙整，不提供任何診斷或治療建議。</p>
       </div>
@@ -980,9 +981,9 @@
 
   <!-- ── Demo ── -->
   <section id="demo" class="demo-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="demo_tag">▶ 示範</span><h2 class="section-title" data-i18n="demo_title">觀看FODMAPP實際操作</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#device-mobile"/></svg><span data-i18n="demo_tag">示範</span></span><h2 class="section-title" data-i18n="demo_title">觀看FODMAPP實際操作</h2></div>
     <!-- r82:demo -->
-    <!-- Legg en ny video i videos/demo-ny.mp4, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
+    <!-- Legg en ny video i videos/demo-ny.mp4 og data-paa på .demo-valg, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
     <div class="demo-wrapper reveal reveal-d1">
       <div class="demo-scene"><figure class="tlf stlf demo-tlf" data-tlf="demo" data-demo style="--tlf-topp:#FBF8F3"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="demo-flate" role="img" data-i18n-aria="web_f82_demo_alt" aria-label="FODMAPP 示範動畫（示範資料）：首頁、掃描一份熱炒和一瓶番茄醬、疼痛日記、人工智慧分析、洗手間地圖和 AI 聊天"><div class="demo-lerret"><div class="demo-skjerm" data-s="hjem"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/zh-Hant/hjem_kropp.webp" srcset="../images/app/zh-Hant/hjem_kropp.webp 600w, ../images/app/zh-Hant/hjem_kropp_860.webp 860w" sizes="280px" data-app-bilde="hjem_kropp" data-stor alt="" width="600" height="1965" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="matrett"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/zh-Hant/matrett_kropp.webp" srcset="../images/app/zh-Hant/matrett_kropp.webp 600w, ../images/app/zh-Hant/matrett_kropp_860.webp 860w" sizes="280px" data-app-bilde="matrett_kropp" data-stor alt="" width="600" height="3271" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="strekkode"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/zh-Hant/strekkode_kropp.webp" srcset="../images/app/zh-Hant/strekkode_kropp.webp 600w, ../images/app/zh-Hant/strekkode_kropp_860.webp 860w" sizes="280px" data-app-bilde="strekkode_kropp" data-stor alt="" width="600" height="2714" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="dagbok"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/zh-Hant/dagbok_kropp.webp" srcset="../images/app/zh-Hant/dagbok_kropp.webp 600w, ../images/app/zh-Hant/dagbok_kropp_860.webp 860w" sizes="280px" data-app-bilde="dagbok_kropp" data-stor alt="" width="600" height="4288" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="analyse"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/zh-Hant/analyse_kropp.webp" srcset="../images/app/zh-Hant/analyse_kropp.webp 600w, ../images/app/zh-Hant/analyse_kropp_860.webp 860w" sizes="280px" data-app-bilde="analyse_kropp" data-stor alt="" width="600" height="3480" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="kart"><div class="demo-topp"><img src="../images/app/zh-Hant/kart_topp.webp" srcset="../images/app/zh-Hant/kart_topp.webp 600w, ../images/app/zh-Hant/kart_topp_860.webp 860w" sizes="280px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:83px;height:795px"><img src="../images/app/zh-Hant/kart_kropp.webp" srcset="../images/app/zh-Hant/kart_kropp.webp 600w, ../images/app/zh-Hant/kart_kropp_860.webp 860w" sizes="280px" data-app-bilde="kart_kropp" data-stor alt="" width="600" height="4267" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="chat"><div class="demo-topp"><img src="../images/app/zh-Hant/chat_topp.webp" srcset="../images/app/zh-Hant/chat_topp.webp 600w, ../images/app/zh-Hant/chat_topp_860.webp 860w" sizes="280px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:91px;height:681px"><img src="../images/app/zh-Hant/chat_kropp.webp" srcset="../images/app/zh-Hant/chat_kropp.webp 600w, ../images/app/zh-Hant/chat_kropp_860.webp 860w" sizes="280px" data-app-bilde="chat_kropp" data-stor alt="" width="600" height="1026" loading="lazy" decoding="async"></div><div class="demo-bunn"><img src="../images/app/zh-Hant/chat_bunn.webp" srcset="../images/app/zh-Hant/chat_bunn.webp 600w, ../images/app/zh-Hant/chat_bunn_860.webp 860w" sizes="280px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-trykk"></div></div></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="全螢幕顯示"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf demo-video-tlf" hidden><div class="tlf-skjerm"><video muted playsinline controls loop preload="none" data-src="../videos/demo-ny.mp4"></video></div></figure></div>
       <div class="demo-kontroller"><button type="button" class="demo-knapp demo-pause" aria-pressed="false" data-tekst-pause="web_f82_demo_pause" data-tekst-spill="web_f82_demo_spill"><svg class="ikon-pause" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2.5" y="2" width="3.2" height="10" rx="1"/><rect x="8.3" y="2" width="3.2" height="10" rx="1"/></svg><svg class="ikon-spill" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" style="display:none"><path d="M3.5 1.8v10.4c0 .5.6.8 1 .5l8-5.2a.6.6 0 0 0 0-1L4.5 1.3c-.4-.3-1 0-1 .5z"/></svg><span>Pause</span></button><div class="demo-valg" role="group" hidden><button type="button" aria-pressed="true" data-demo-vis="anim" data-i18n="web_f82_demo_anim">動畫</button><button type="button" aria-pressed="false" data-demo-vis="video" data-i18n="web_f82_demo_video">影片</button></div></div>
@@ -992,20 +993,20 @@
 
   <!-- ── FAQ ── -->
   <section id="faq" class="faq-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag">✦ FAQ</span><h2 class="section-title" data-i18n="faq_title">常見問題</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#question"/></svg><span>FAQ</span></span><h2 class="section-title" data-i18n="faq_title">常見問題</h2></div>
     <div class="faq-list">
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q1q">什麼是低FODMAP飲食？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q1a">一種基於研究的飲食方法，限制某些難以消化的碳水化合物，通常在醫療專業人員的指導下進行。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">你們如何處理隱私？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">您的 AI 聊天對話會在 24 小時後自動刪除，您記錄的飲食與症狀項目會保存在您的帳號中，以便您查看歷史紀錄 &ndash; 您可隨時於應用程式中刪除。您為分析而拍攝的照片僅於 AI 分析期間暫時保存在我們這裡，並於一小時內自動刪除。這些照片不會保存在您的掃描紀錄中。文字與影像由 Google 的 Gemini 與 Anthropic 的 Claude 這兩種 AI 模型依您的明示同意進行處理。我們絕不出售您的資料，亦絕不將其用於精準投放廣告。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">該應用在iOS和Android上都可用嗎？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">是的，FODMAPP可在iPhone和Android上使用。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AI有多準確？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP使用先進的AI，依據已確立的研究評估FODMAP含量。AI可能會出錯，應與專業建議搭配使用，而非取代專業建議。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">應用免費嗎？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">所有新使用者均可獲得 14 天免費試用，期間可完整使用全部功能。試用結束後，若欲繼續使用全部功能，須訂閱 FODMAPP Plus，可選擇按月或按年訂閱。適用價格於您購買前始終會在應用程式內顯示。</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">支持哪些語言？</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP支持23+種語言，包括中文、英語、挪威語、瑞典語、丹麥語、芬蘭語、德語、法語、西班牙語、義大利語、葡萄牙語、荷蘭語、波蘭語、俄語、土耳其語、日語、韓語、印地語、印尼語、立陶宛語、泰語和阿拉伯語。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q1q">什麼是低FODMAP飲食？</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q1a">一種基於研究的飲食方法，限制某些難以消化的碳水化合物，通常在醫療專業人員的指導下進行。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">你們如何處理隱私？</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q2a">您的 AI 聊天對話會在 24 小時後自動刪除，您記錄的飲食與症狀項目會保存在您的帳號中，以便您查看歷史紀錄 &ndash; 您可隨時於應用程式中刪除。您為分析而拍攝的照片僅於 AI 分析期間暫時保存在我們這裡，並於一小時內自動刪除。這些照片不會保存在您的掃描紀錄中。文字與影像由 Google 的 Gemini 與 Anthropic 的 Claude 這兩種 AI 模型依您的明示同意進行處理。我們絕不出售您的資料，亦絕不將其用於精準投放廣告。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">該應用在iOS和Android上都可用嗎？</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q3a">是的，FODMAPP可在iPhone和Android上使用。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">AI有多準確？</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q4a">FODMAPP使用先進的AI，依據已確立的研究評估FODMAP含量。AI可能會出錯，應與專業建議搭配使用，而非取代專業建議。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">應用免費嗎？</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q5a">所有新使用者均可獲得 14 天免費試用，期間可完整使用全部功能。試用結束後，若欲繼續使用全部功能，須訂閱 FODMAPP Plus，可選擇按月或按年訂閱。適用價格於您購買前始終會在應用程式內顯示。</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">支持哪些語言？</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q6a">FODMAPP支持23+種語言，包括中文、英語、挪威語、瑞典語、丹麥語、芬蘭語、德語、法語、西班牙語、義大利語、葡萄牙語、荷蘭語、波蘭語、俄語、土耳其語、日語、韓語、印地語、印尼語、立陶宛語、泰語和阿拉伯語。</p></div></div>
     </div>
   </div></section>
 
   <!-- ── Reviews ── -->
   <section class="reviews-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="rev_tag">⭐ 評價</span><h2 class="section-title" data-i18n="rev_title">用戶怎麼說</h2><p class="section-sub" data-i18n="rev_sub">來自 App Store 和 Google Play 的真實評價</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="rev_tag">評價</span></span><h2 class="section-title" data-i18n="rev_title">用戶怎麼說</h2><p class="section-sub" data-i18n="rev_sub">來自 App Store 和 Google Play 的真實評價</p></div>
     <div class="reveal"><div class="reviews-score"><span class="big-stars">★★★★★</span><span class="snitt-tekst" data-i18n="web_f210_rev_snitt">App Store 挪威區評分 5.0（滿分 5）</span></div></div>
     <div class="reviews-grid r210 karusell">
       <div class="review-card reveal reveal-d1" data-orig="nb">
@@ -1098,7 +1099,7 @@
   <!-- rInsta:seksjon -->
   <!-- ── Instagram (rInsta: dsl/rInsta_data i fodmapp-kode; bildene ligger i images/instagram/) ── -->
   <section id="instagram" class="insta-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag">📸 Instagram</span><h2 class="section-title" data-i18n="web_insta_tittel">在 Instagram 上追蹤我們</h2><p class="section-sub" data-i18n="web_insta_sub">低FODMAP飲食的食物小知識和日常小提示。</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#image"/></svg><span>Instagram</span></span><h2 class="section-title" data-i18n="web_insta_tittel">在 Instagram 上追蹤我們</h2><p class="section-sub" data-i18n="web_insta_sub">低FODMAP飲食的食物小知識和日常小提示。</p></div>
     <div class="insta-karusell reveal reveal-d1">
       <ul class="insta-spor" aria-label="@fodmapp.ai 在 Instagram 上的最新貼文" data-i18n-aria="web_insta_aria">
         <li class="insta-kort"><a href="https://www.instagram.com/p/DgUj6k0kff8/" target="_blank" rel="noopener"><img src="../images/instagram/DgUj6k0kff8.webp" width="480" height="640" loading="lazy" decoding="async" lang="en" alt="Passion fruit is low FODMAP"></a></li>
@@ -1121,25 +1122,25 @@
 
   <!-- ── CTA ── -->
   <div class="cta-outer"><div class="container">
-    <section id="cta" class="cta-section reveal" style="padding-left:2rem;padding-right:2rem">
+    <section id="cta" class="cta-section reveal">
       <h2 data-i18n="cta_title">吃什麼，不再靠猜。</h2>
       <p data-i18n="cta_p">免費下載。iOS和Android，23種語言。</p>
       <div class="store-buttons">
-        <a href="https://apps.apple.com/tw/app/id6761849984"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" loading="lazy"></a>
-        <a href="https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&amp;hl=zh-TW&amp;gl=TW"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" loading="lazy"></a>
+        <a href="https://apps.apple.com/tw/app/id6761849984"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/zh-tw" alt="App Store" loading="lazy"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&amp;hl=zh-TW&amp;gl=TW"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/zh-tw_badge_web_generic.png" alt="Google Play" loading="lazy"></a>
       </div>
     </section>
   </div></div>
 
   <!-- ── Contact ── -->
   <section id="contact" class="contact-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="contact_tag">✉ 聯絡我們</span><h2 class="section-title" data-i18n="contact_title">聯絡我們</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#envelope-simple"/></svg><span data-i18n="contact_tag">聯絡我們</span></span><h2 class="section-title" data-i18n="contact_title">聯絡我們</h2></div>
     <div class="contact-card reveal reveal-d1">
       <form class="contact-form" id="contactForm" onsubmit="sendContactEmail(event)">
-        <input type="text" name="name" id="cf-name" data-i18n-ph="ph_name" placeholder="姓名" required>
-        <input type="email" name="email" id="cf-email" data-i18n-ph="ph_email" placeholder="電子郵件" required>
-        <textarea name="message" rows="5" id="cf-msg" data-i18n-ph="ph_msg" placeholder="您的留言…" required></textarea>
-        <button type="submit" data-i18n="form_btn">發送訊息 →</button>
+        <input type="text" name="name" id="cf-name" autocomplete="name" data-i18n-ph="ph_name" data-i18n-aria="ph_name" aria-label="姓名" placeholder="姓名" required>
+        <input type="email" name="email" id="cf-email" autocomplete="email" data-i18n-ph="ph_email" data-i18n-aria="ph_email" aria-label="電子郵件" placeholder="電子郵件" required>
+        <textarea name="message" rows="5" id="cf-msg" data-i18n-ph="ph_msg" data-i18n-aria="ph_msg" aria-label="您的留言…" placeholder="您的留言…" required></textarea>
+        <button type="submit"><span data-i18n="form_btn">發送訊息</span><svg class="ik ik-snu" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#paper-plane-right"/></svg></button>
       </form>
     </div>
   </div></section>
@@ -1149,18 +1150,12 @@
   <div class="lang-overlay" id="langOverlay" onclick="closeLangModal(event)"><div class="lang-modal" onclick="event.stopPropagation()"><button class="lang-modal-close" onclick="closeLangModalForce()">✕</button><h3 data-i18n="lang_title">選擇語言</h3><div class="lang-grid" id="langGrid"><a class="lang-option" href="../id/" hreflang="id" lang="id" data-kode="id"><span class="lang-flag">🇮🇩</span>Bahasa Indonesia</a><a class="lang-option" href="../da/" hreflang="da" lang="da" data-kode="da"><span class="lang-flag">🇩🇰</span>Dansk</a><a class="lang-option" href="../de/" hreflang="de" lang="de" data-kode="de"><span class="lang-flag">🇩🇪</span>Deutsch</a><a class="lang-option" href="../" hreflang="en" lang="en" data-kode="en"><span class="lang-flag">🇬🇧</span>English</a><a class="lang-option" href="../es/" hreflang="es" lang="es" data-kode="es"><span class="lang-flag">🇪🇸</span>Español</a><a class="lang-option" href="../fr/" hreflang="fr" lang="fr" data-kode="fr"><span class="lang-flag">🇫🇷</span>Français</a><a class="lang-option" href="../it/" hreflang="it" lang="it" data-kode="it"><span class="lang-flag">🇮🇹</span>Italiano</a><a class="lang-option" href="../lt/" hreflang="lt" lang="lt" data-kode="lt"><span class="lang-flag">🇱🇹</span>Lietuvių kalba</a><a class="lang-option" href="../nl/" hreflang="nl" lang="nl" data-kode="nl"><span class="lang-flag">🇳🇱</span>Nederlands</a><a class="lang-option" href="../no/" hreflang="nb" lang="nb" data-kode="nb"><span class="lang-flag">🇳🇴</span>Norsk bokmål</a><a class="lang-option" href="../pl/" hreflang="pl" lang="pl" data-kode="pl"><span class="lang-flag">🇵🇱</span>Polski</a><a class="lang-option" href="../pt/" hreflang="pt" lang="pt" data-kode="pt"><span class="lang-flag">🇵🇹</span>Português</a><a class="lang-option" href="../fi/" hreflang="fi" lang="fi" data-kode="fi"><span class="lang-flag">🇫🇮</span>Suomi</a><a class="lang-option" href="../sv/" hreflang="sv" lang="sv" data-kode="sv"><span class="lang-flag">🇸🇪</span>Svenska</a><a class="lang-option" href="../tr/" hreflang="tr" lang="tr" data-kode="tr"><span class="lang-flag">🇹🇷</span>Türkçe</a><a class="lang-option" href="../ru/" hreflang="ru" lang="ru" data-kode="ru"><span class="lang-flag">🇷🇺</span>Русский</a><a class="lang-option" href="../ar/" hreflang="ar" lang="ar" data-kode="ar"><span class="lang-flag">🇸🇦</span>العربية</a><a class="lang-option" href="../hi/" hreflang="hi" lang="hi" data-kode="hi"><span class="lang-flag">🇮🇳</span>हिन्दी</a><a class="lang-option" href="../th/" hreflang="th" lang="th" data-kode="th"><span class="lang-flag">🇹🇭</span>ไทย</a><a class="lang-option" href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-kode="zh-Hans"><span class="lang-flag">🇨🇳</span>中文 (简体)</a><a class="lang-option active" href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-kode="zh-Hant"><span class="lang-flag">🇹🇼</span>中文 (繁體)</a><a class="lang-option" href="../ja/" hreflang="ja" lang="ja" data-kode="ja"><span class="lang-flag">🇯🇵</span>日本語</a><a class="lang-option" href="../ko/" hreflang="ko" lang="ko" data-kode="ko"><span class="lang-flag">🇰🇷</span>한국어</a></div></div></div>
   <footer>
     <div class="footer-grid">
-      <div class="footer-brand"><div class="logo-footer"><img src="../images/logo.png" alt="FODMAPP"> FODMAPP</div><p data-i18n="ft_desc">讓低FODMAP飲食在日常生活中更輕鬆的 AI 助手。</p><div class="footer-sosial"><a href="https://www.instagram.com/fodmapp.ai/" target="_blank" rel="noopener" aria-label="FODMAPP 的 Instagram" data-i18n-aria="web_insta_ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
+      <div class="footer-brand"><div class="logo-footer"><img src="../images/logo-128.webp" width="36" height="36" alt=""> FODMAPP</div><p data-i18n="ft_desc">讓低FODMAP飲食在日常生活中更輕鬆的 AI 助手。</p><div class="footer-sosial"><a href="https://www.instagram.com/fodmapp.ai/" target="_blank" rel="noopener" aria-label="FODMAPP 的 Instagram" data-i18n-aria="web_insta_ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
       <div class="footer-col"><h4 data-i18n="ft_pages">頁面</h4><a href="about.html" data-i18n="nav_about">關於我們</a><a href="manual.html" data-i18n="nav_manual">使用指南</a><a href="#faq">FAQ</a><a href="#contact" data-i18n="nav_contact">聯絡我們</a></div>
       <div class="footer-col"><h4 data-i18n="ft_legal">法律資訊</h4><a href="privacypolicy.html" data-i18n="ft_priv">隱私政策</a><a href="termsandconditions.html" data-i18n="ft_terms">使用條款</a><a href="delete.html" data-i18n="ft_del">刪除帳戶</a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 FODMAPP · Telemark Software Solutions AS</span><a href="mailto:post@fodmapp.com">post@fodmapp.com</a></div>
   </footer>
-
-  <div id="mobileCta" class="mobile-cta-bar">
-    <div class="mobile-cta-inner">
-      <a href="#cta" class="mobile-cta-btn" data-i18n="hero_btn1">免費下載 ↓</a>
-    </div>
-  </div>
 
   <!-- rSpraak:kjoretid --><script>var currentLang="zh-Hant",T={"zh-Hant":{"web_f82_rull_hint":"滑動查看更多","web_f82_demo_pause":"暫停","web_f82_demo_spill":"播放","web_f210_karusell_kort":"卡片","web_f210_karusell_neste":"下一張","web_f210_karusell_forrige":"上一張"}};</script><script src="../js/spraak.js"></script><!-- /rSpraak:kjoretid -->
   <script>/* r82:tlf */
@@ -1222,7 +1217,7 @@
         full.setAttribute('aria-label',etikett);full.hidden=false;document.documentElement.classList.add('tlf-full-aapen');aapen=f;
         if(erDemo){if(window.fodmappDemo)window.fodmappDemo.vis(klon);var lk=full.querySelector('.tlf-full-lukk');if(lk)lk.focus({preventScroll:true})}
         else{var k1=kropp(klon);k1.style.removeProperty('--tlf-skjult');k1.style.flex='';var i1=bilde(klon);rullUten(k1,urort?startY(klon,k1,null):andel*(i1?i1.offsetHeight:0));k1.focus({preventScroll:true})}
-        try{history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
+        try{history.scrollRestoration='manual';history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
       function lukk(fraTilbake){if(!aapen)return;var f=aapen;aapen=null;
         if(klon&&klon.hasAttribute('data-demo')&&window.fodmappDemo)window.fodmappDemo.skjul(klon);
         full.hidden=true;document.documentElement.classList.remove('tlf-full-aapen');full.querySelector('.tlf-full-plass').innerHTML='';klon=null;
@@ -1237,7 +1232,7 @@
         if(e.key==='Tab'){var l=fokuserbare();if(!l.length)return;var i=l.indexOf(document.activeElement);e.preventDefault();
           l[e.shiftKey?(i<=0?l.length-1:i-1):(i<0||i>=l.length-1?0:i+1)].focus()}});
       document.addEventListener('focusin',function(e){if(aapen&&full&&!full.contains(e.target)){var l=fokuserbare();if(l.length)l[0].focus()}});
-      window.addEventListener('popstate',function(){if(aapen){iHistorikk=false;lukk(true)}});
+      window.addEventListener('popstate',function(){setTimeout(function(){try{history.scrollRestoration='auto'}catch(e){}},50);if(aapen){iHistorikk=false;lukk(true)}});
       // Musehjul: når en liten telefon er rullet til enden (eller toppen), går hjulet videre til siden med
       // en gang, også midt i en bevegelse (nettleseren holder ellers bevegelsen låst til telefonen).
       // Ikke i fullskjerm (der stopper telefonen ved enden).
@@ -1371,7 +1366,7 @@
       if('IntersectionObserver' in window){new IntersectionObserver(function(e){synlig=e[e.length-1].isIntersecting;oppdater()},{threshold:.2}).observe(fig)}else{synlig=true;oppdater()}
       // Ny video (valgfri): bryteren vises bare hvis videos/demo-ny.mp4 finnes
       var valg=document.querySelector('.demo-valg'),vt=document.querySelector('.demo-video-tlf'),ve=vt&&vt.querySelector('video'),sjekket=false;
-      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch)return;sjekket=true;
+      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch||!valg.hasAttribute('data-paa'))return;sjekket=true;
         fetch(KONF.video,{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)valg.hidden=false}).catch(function(){})}
       function velg(v){video=v==='video';valg.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-demo-vis')===v?'true':'false')});
         fig.hidden=video;vt.hidden=!video;if(knapp)knapp.hidden=video;
@@ -1390,7 +1385,7 @@
     })();
   </script>
   <script>
-    function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active')}
+    function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active');document.querySelectorAll('.feature-tab').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))}
     // Lightbox
     function openFullscreen(img){document.getElementById('lightbox-img').src=img.src;document.getElementById('lightbox').style.display='flex'}
     function closeFullscreen(){document.getElementById('lightbox').style.display='none'}
@@ -1415,12 +1410,11 @@
     // Header scroll state
     (function(){const h=document.getElementById('siteHeader');window.addEventListener('scroll',()=>h.classList.toggle('scrolled',window.scrollY>10),{passive:true})})();
     // Mobile nav
-    function toggleMobileNav(){const n=document.getElementById('mobileNav');n.style.display=n.style.display==='flex'?'none':'flex'}
-    function closeMobileNav(){document.getElementById('mobileNav').style.display='none'}
+    function toggleMobileNav(p){const n=document.getElementById('mobileNav'),h=document.querySelector('.hamburger'),a=typeof p==='boolean'?p:!n.classList.contains('apen');n.classList.toggle('apen',a);h.setAttribute('aria-expanded',String(a))}
+    function closeMobileNav(){toggleMobileNav(false)}
     // Contact form mailto
     function sendContactEmail(e){e.preventDefault();const name=document.getElementById('cf-name').value;const email=document.getElementById('cf-email').value;const msg=document.getElementById('cf-msg').value;const subject=encodeURIComponent('FODMAPP contact: '+name);const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+msg);window.location.href='mailto:post@fodmapp.com?subject='+subject+'&body='+body}
     // Sticky mobile CTA
-    (function(){const b=document.getElementById('mobileCta');if(!b)return;window.addEventListener('scroll',()=>b.classList.toggle('visible',window.scrollY>380),{passive:true})})();
   </script>
 
   <!-- Cookie banner -->
@@ -1454,5 +1448,6 @@
   </script>
   <script src="../js/r210.js"></script>
   <script src="../js/insta.js"></script>
+<script src="../js/puss.js"></script>
 </body>
 </html>

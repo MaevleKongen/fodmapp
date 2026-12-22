@@ -16,7 +16,7 @@ Everything is unlocked for the first 14 days. After that, FODMAPP Plus keeps eve
 
 - [Home](https://fodmapp.com/): Scan food and ask about it, log how your gut is doing, and get an overview of your diary. All in one app.
 - [Manual](https://fodmapp.com/manual.html): FODMAPP helps you scan your food, log your gut and see what keeps coming up. Here you'll find everything the app can do and how to use it.
-- [About](https://fodmapp.com/about.html): FODMAPP was created to make the low-FODMAP diet easier and faster to follow in everyday life 🌿 – whether you're completely new to the diet or have been following it for a while.
+- [About](https://fodmapp.com/about.html): FODMAPP was created to make the low-FODMAP diet easier and faster to follow in everyday life – whether you're completely new to the diet or have been following it for a while.
 - [Delete account and data](https://fodmapp.com/delete.html): Here you'll find information about how to request deletion of your account, what data we store, and how it's processed.
 - [Privacy policy](https://fodmapp.com/privacypolicy.html): Here we explain how we process personal data when you use the FODMAPP app.
 - [Terms and conditions](https://fodmapp.com/termsandconditions.html): Terms of use for the FODMAPP app.

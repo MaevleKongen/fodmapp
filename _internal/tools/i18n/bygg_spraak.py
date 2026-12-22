@@ -47,6 +47,16 @@ PLAY_ID = 'com.telemarksoftwaresolutions.fodmapp'
 APPLE_EN = f'https://apps.apple.com/us/app/low-fodmap-ibs-app-fodmapp/{APPLE_ID}'
 PLAY_EN = f'https://play.google.com/store/apps/details?id={PLAY_ID}'
 
+# Offisielle butikkmerker per språk (rNettPuss, 22. des 2026; alle adressene svarte 200). Apple har ikke merke på arabisk og hindi: begge merkene er engelske der.
+APPLE_MERKE = 'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/{}'
+PLAY_MERKE = 'https://play.google.com/intl/en_us/badges/static/images/badges/{}_badge_web_generic.png'
+MERKE = {
+    'en': ('en-us', 'en'), 'id': ('id-id', 'id'), 'da': ('da-dk', 'da'), 'de': ('de-de', 'de'), 'es': ('es-es', 'es'), 'fr': ('fr-fr', 'fr'),
+    'it': ('it-it', 'it'), 'lt': ('lt-lt', 'lt'), 'nl': ('nl-nl', 'nl'), 'nb': ('no-no', 'no'), 'pl': ('pl-pl', 'pl'), 'pt': ('pt-pt', 'pt'),
+    'fi': ('fi-fi', 'fi'), 'sv': ('sv-se', 'sv'), 'tr': ('tr-tr', 'tr'), 'ru': ('ru-ru', 'ru'), 'ar': ('en-us', 'en'), 'hi': ('en-us', 'en'),
+    'th': ('th-th', 'th'), 'zh-Hans': ('zh-cn', 'zh-cn'), 'zh-Hant': ('zh-tw', 'zh-tw'), 'ja': ('ja-jp', 'ja'), 'ko': ('ko-kr', 'ko'),
+}
+
 # Tekster som skriptene henter mens siden kjører. Alt annet står ferdig i HTML-en.
 KJORETID = ['web_f82_rull_hint', 'web_f82_demo_pause', 'web_f82_demo_spill',
             'web_f210_karusell_kort', 'web_f210_karusell_neste', 'web_f210_karusell_forrige']
@@ -405,6 +415,9 @@ def spraakside(rot, kode, side, langs, t):
     # Butikklenkene til riktig land
     apple, play = butikk_urler(kode)
     s = s.replace(f'href="{APPLE_EN}"', f'href="{apple}"').replace(f'href="{PLAY_EN}"', f'href="{attr(play)}"')
+    # Butikkmerkene på sidens språk
+    s = s.replace(f'src="{APPLE_MERKE.format(MERKE["en"][0])}"', f'src="{APPLE_MERKE.format(MERKE[kode][0])}"')
+    s = s.replace(f'src="{PLAY_MERKE.format(MERKE["en"][1])}"', f'src="{PLAY_MERKE.format(MERKE[kode][1])}"')
     if side == 'index.html':
         s, n = re.subn(r'(<script type="application/ld\+json">\s*).*?(\s*</script>)',
                        lambda m: m.group(1) + json_ld(kode, side, t, langs) + m.group(2), s, count=1, flags=re.S)

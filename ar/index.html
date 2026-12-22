@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light only">
+  <meta name="color-scheme" content="light only"><meta name="theme-color" content="#FBF8F3">
   <title>FODMAPP – المساعد الذكي الذي يجعل حمية low FODMAP أسهل في الحياة اليومية</title>
-  <link rel="icon" type="image/png" href="../images/logo.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../images/logo-64.png"><link rel="apple-touch-icon" href="../images/logo-180.png">
   <meta name="description" content="امسح طعامك واسأل عنه، وسجّل حال معدتك، واحصل على نظرة عامة على يومياتك. كل ذلك في تطبيق واحد.">
   <meta property="og:title" content="FODMAPP – المساعد الذكي الذي يجعل حمية low FODMAP أسهل في الحياة اليومية">
   <meta property="og:description" content="امسح طعامك واسأل عنه، وسجّل حال معدتك، واحصل على نظرة عامة على يومياتك. كل ذلك في تطبيق واحد.">
@@ -674,11 +674,12 @@
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
   <link rel="stylesheet" href="../css/r210.css">
   <link rel="stylesheet" href="../css/insta.css">
+  <link rel="stylesheet" href="../css/puss.css">
 </head>
 <body>
   <header id="siteHeader">
     <div class="container nav-bar">
-      <a href="#" class="logo"><img src="../images/logo.png" alt="FODMAPP logo"> FODMAPP</a>
+      <a href="#" class="logo"><img src="../images/logo-128.webp" width="42" height="42" alt=""> FODMAPP</a>
       <nav>
         <a href="#features" data-i18n="nav_features">المميزات</a>
         <a href="#how" data-i18n="nav_how">كيف يعمل</a>
@@ -690,10 +691,10 @@
         <a href="manual.html" data-i18n="nav_manual">الدليل</a>
       </nav>
       <div class="nav-right">
-        <div class="lang-btn" onclick="openLangModal()" title="اختر اللغة">🌐</div>
-        <a href="#cta" class="btn-nav" data-i18n="nav_download">تحميل التطبيق ↓</a>
-        <a href="#cta" class="btn-mobile-download" title="تحميل التطبيق"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4m14-6l-5 5-5-5m5-5v10"/></svg></a>
-        <div class="hamburger" onclick="toggleMobileNav()"><span></span><span></span><span></span></div>
+        <button type="button" class="lang-btn" onclick="openLangModal()" title="اختر اللغة" data-i18n-aria="lang_title" aria-label="اختر اللغة"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></button>
+        <a href="#cta" class="btn-nav"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="nav_download">تحميل التطبيق</span></a>
+        <a href="#cta" class="btn-mobile-download" data-i18n-aria="nav_download" aria-label="تحميل التطبيق"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="web_puss_last_ned">تحميل</span></a>
+        <button type="button" class="hamburger" onclick="toggleMobileNav()" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="web_puss_meny" aria-label="القائمة"><span></span><span></span><span></span></button>
       </div>
     </div>
     <div id="mobileNav" class="mobile-nav">
@@ -705,23 +706,23 @@
       <a href="#contact" onclick="closeMobileNav()" data-i18n="nav_contact">اتصل بنا</a>
       <a href="about.html" data-i18n="nav_about">عنّا</a>
       <a href="manual.html" data-i18n="nav_manual">الدليل</a>
-    </div>
+    <button type="button" class="mobil-spraak" onclick="closeMobileNav();openLangModal()"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg><span data-i18n="lang_title">اختر اللغة</span></button></div>
   </header>
 
   <!-- ── Hero ── -->
   <div class="hero-wrap">
     <section class="container hero">
       <div class="hero-content reveal">
-        <div class="hero-badge" data-i18n="hero_badge">🌿 مساعد FODMAP الذكي</div>
+        <div class="hero-badge"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#leaf"/></svg><span data-i18n="hero_badge">مساعد FODMAP الذكي</span></div>
         <h1 data-i18n="hero_title">نظام فودماب <em>بسهولة</em> مع الذكاء الاصطناعي</h1>
         <p data-i18n="hero_p">لا مزيد من البحث في جوجل. طلب الطعام في المطاعم أسهل. فقط التقط صورة، أو امسح، أو اسأل، واحصل على إجابة في ثوانٍ.</p>
         <div class="hero-buttons">
-          <a href="#cta" class="btn-primary" data-i18n="hero_btn1">تحميل مجاني ↓</a>
-          <a href="#demo" class="btn-secondary" data-i18n="hero_btn2">شاهد العرض ▶</a>
+          <a href="#cta" class="btn-primary"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#download-simple"/></svg><span data-i18n="hero_btn1">تحميل مجاني</span></a>
+          <a href="#demo" class="btn-secondary"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#play"/></svg><span data-i18n="hero_btn2">شاهد العرض</span></a>
         </div>
         <div class="hero-proof">
           <span class="proof-pill"><span class="stars">★★★★★</span> <span data-i18n="web_f210_rev_snitt">5.0 من 5 في App Store في النرويج</span></span>
-          <span class="proof-pill">🌍 <strong>23</strong>&nbsp;<span data-i18n="stat_lang">لغة</span></span>
+          <span class="proof-pill proof-spraak"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#translate"/></svg><strong>23</strong><span data-i18n="stat_lang">لغة</span></span>
         </div>
       </div>
       <div class="hero-visual reveal reveal-d2">
@@ -730,14 +731,14 @@
           <figure class="tlf stlf" data-tlf="analyse" data-start="0.373" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="«تحليل الذكاء الاصطناعي» في FODMAPP: ما يتكرر أكثر قبل الأعراض"><img src="../images/app/ar/analyse_kropp.webp" srcset="../images/app/ar/analyse_kropp.webp 600w, ../images/app/ar/analyse_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="«تحليل الذكاء الاصطناعي» في FODMAPP: ما يتكرر أكثر قبل الأعراض" width="600" height="3480" loading="eager" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
         </div>
         <div class="hero-chip chip-db" aria-hidden="true">
-          <div class="chip-icon">🏷️</div>
+          <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></div>
           <div class="chip-body">
-            <div class="chip-title">4.4M+</div>
+            <div class="chip-title" data-i18n="web_puss_prod_tall">4,400,000+</div>
             <div class="chip-sub" data-i18n="stat_products">المنتجات في قاعدة البيانات</div>
           </div>
         </div>
         <div class="hero-chip chip-lang" aria-hidden="true">
-          <div class="chip-icon">🤖</div>
+          <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#sparkle"/></svg></div>
           <div class="chip-body">
             <div class="chip-title">AI · 24/7</div>
             <div class="chip-sub" data-i18n="stat_avail">متاح دائمًا</div>
@@ -763,13 +764,13 @@
   <div class="stats-bar"><div class="container"><div class="stats-grid">
     <div class="stat-item reveal"><div class="stat-number">23</div><div class="stat-label" data-i18n="stat_lang">لغة</div></div>
     <div class="stat-item reveal reveal-d1"><div class="stat-number">iOS & Android</div><div class="stat-label" data-i18n="stat_plat">كلا المنصتين</div></div>
-    <div class="stat-item reveal reveal-d2"><div class="stat-number">4.4M+</div><div class="stat-label" data-i18n="stat_products">المنتجات في قاعدة البيانات</div></div>
+    <div class="stat-item reveal reveal-d2"><div class="stat-number" data-i18n="web_puss_prod_tall">4,400,000+</div><div class="stat-label" data-i18n="stat_products">المنتجات في قاعدة البيانات</div></div>
     <div class="stat-item reveal reveal-d3"><div class="stat-number">24/7</div><div class="stat-label" data-i18n="stat_avail">متاح دائمًا</div></div>
   </div></div></div>
 
   <!-- ── Features ── -->
   <section id="features" class="features-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="feat_tag">✦ المميزات</span><h2 class="section-title" data-i18n="feat_title">كل ما تحتاجه في جيبك</h2><p class="section-sub" data-i18n="feat_sub">امسح طعامك واسأل عنه، وسجّل حال معدتك، واحصل على نظرة عامة على يومياتك. كل ذلك في تطبيق واحد.</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#stack"/></svg><span data-i18n="feat_tag">المميزات</span></span><h2 class="section-title" data-i18n="feat_title">كل ما تحتاجه في جيبك</h2><p class="section-sub" data-i18n="feat_sub">امسح طعامك واسأل عنه، وسجّل حال معدتك، واحصل على نظرة عامة على يومياتك. كل ذلك في تطبيق واحد.</p></div>
     <div class="features-grid f80 karusell">
       <div class="feature-card reveal reveal-d1">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
@@ -824,8 +825,8 @@
 
   <!-- ── How it works ── -->
   <section id="how" class="how-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="how_tag">✦ كيف يعمل</span><h2 class="section-title" data-i18n="how_title">جاهز في ثوانٍ</h2><p class="section-sub" data-i18n="how_sub">أربع خطوات بسيطة من التنزيل إلى اختيارات طعام أسهل.</p></div>
-    <div class="steps-grid karusell">
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#list-checks"/></svg><span data-i18n="how_tag">كيف يعمل</span></span><h2 class="section-title" data-i18n="how_title">جاهز في ثوانٍ</h2><p class="section-sub" data-i18n="how_sub">أربع خطوات بسيطة من التنزيل إلى اختيارات طعام أسهل.</p></div>
+    <div class="steps-grid">
       <div class="step-card reveal reveal-d1"><div class="step-number">1</div><h3 data-i18n="s1h">حمّل التطبيق</h3><p data-i18n="s1p">ثبّت FODMAPP من App Store أو Google Play – جاهز للاستخدام فوراً.</p></div>
       <div class="step-card reveal reveal-d2"><div class="step-number">2</div><h3 data-i18n="s2h">استخدم الكاميرا أو الدردشة أو الباركود</h3><p data-i18n="s2p">التقط صورة أو امسح الباركود أو اطرح سؤالاً. احصل على المساعدة عندما تحتاجها.</p></div>
       <div class="step-card reveal reveal-d3"><div class="step-number">3</div><h3 data-i18n="s3h">احصل على إرشادات واضحة</h3><p data-i18n="s3p">يقيّم التطبيق المحتوى ويبيّن بوضوح ما هو منخفض أو متوسط أو مرتفع في FODMAP.</p></div>
@@ -836,15 +837,15 @@
   <!-- ── Feature tabs ── -->
   <section id="features-detail" class="features-tab-section"><div class="container">
     <div class="text-center reveal">
-      <span class="section-tag" data-i18n="feat_tab_tag">✦ استكشف الميزات</span>
+      <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#magic-wand"/></svg><span data-i18n="feat_tab_tag">استكشف الميزات</span></span>
       <h2 class="section-title" data-i18n="feat_tab_title">الكاميرا والباركود والدردشة</h2>
       <p class="section-sub" data-i18n="feat_tab_sub">اختر ميزة لترى ما يمكنها فعله من أجلك.</p>
     </div>
     <div class="feature-tabs-wrap reveal">
       <div class="feature-tabs">
-        <button class="feature-tab active" data-fane="camera" onclick="switchTab('camera',this)"><span class="tab-icon">📸</span> <span data-i18n="f2h">كاميرا الذكاء الاصطناعي</span></button>
-        <button class="feature-tab" data-fane="barcode" onclick="switchTab('barcode',this)"><span class="tab-icon">🏷️</span> <span data-i18n="f3h">ماسح الباركود</span></button>
-        <button class="feature-tab" data-fane="chat" onclick="switchTab('chat',this)"><span class="tab-icon">💬</span> <span data-i18n="f1h">دردشة الذكاء الاصطناعي</span></button>
+        <button type="button" class="feature-tab active" aria-pressed="true" data-fane="camera" onclick="switchTab('camera',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#camera"/></svg></span> <span data-i18n="f2h">كاميرا الذكاء الاصطناعي</span></button>
+        <button type="button" class="feature-tab" aria-pressed="false" data-fane="barcode" onclick="switchTab('barcode',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></span> <span data-i18n="f3h">ماسح الباركود</span></button>
+        <button type="button" class="feature-tab" aria-pressed="false" data-fane="chat" onclick="switchTab('chat',this)"><span class="tab-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chat-circle"/></svg></span> <span data-i18n="f1h">دردشة الذكاء الاصطناعي</span></button>
       </div>
     </div>
     <div id="tab-chat" class="tab-panel">
@@ -852,15 +853,15 @@
       <div class="fane-oppsett">
         <div class="fane-scene"><figure class="tlf stlf" data-tlf="chat" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/ar/chat_topp.webp" srcset="../images/app/ar/chat_topp.webp 600w, ../images/app/ar/chat_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="دردشة الذكاء الاصطناعي في FODMAPP: محادثة عن الطعام وFODMAP"><img src="../images/app/ar/chat_kropp.webp" srcset="../images/app/ar/chat_kropp.webp 600w, ../images/app/ar/chat_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_kropp" data-stor data-alt="web_f80_alt_chat_forslag" alt="دردشة الذكاء الاصطناعي في FODMAPP: محادثة عن الطعام وFODMAP" width="600" height="1026" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/ar/chat_bunn.webp" srcset="../images/app/ar/chat_bunn.webp 600w, ../images/app/ar/chat_bunn_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_ch7h">💡 اقتراحات لك</h3><p data-i18n="web_f80_ch7p">تقترح الدردشة أسئلة بناءً على عمليات المسح ووجباتك، مثل بدائل low FODMAP لشيء مسحته أو وصفة لشيء تناولته.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_f80_ch8h">🙋 لا حاجة لتكرار كلامك</h3><p data-i18n="web_f80_ch8p">تنتقل إجاباتك من بداية استخدام التطبيق إلى الدردشة، فلا تضطر إلى تكرار كلامك. وتقدّم الدردشة معلومات عامة عن FODMAP، لا نصائح شخصية.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="ch1h">🥦 تقييم أي طعام</h3><p data-i18n="ch1p">اكتب اسم طعام أو طبق أو منتج، واحصل على تقييم FODMAP مع شرح ونصائح للحصص وبدائل low FODMAP.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="ch2h">🍽️ تحليل أطباق المطعم</h3><p data-i18n="ch2p">صِف طبقًا من مطعم، فيقيّم الذكاء الاصطناعي كل مكوّن، ويشرح محتواه من FODMAP، ويقترح كيف تطلب نسخة low FODMAP منه.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="ch3h">📅 خطط وجبات أسبوعية</h3><p data-i18n="ch3p">اطلب قائمة أسبوعية منخفضة FODMAP كاملة مع الإفطار والغداء والعشاء والوجبات الخفيفة – ينشئ الذكاء الاصطناعي خطة متنوعة مع الوصفات.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="ch4h">🛒 قوائم التسوق</h3><p data-i18n="ch4p">بعد خطة وجبتك، اطلب قائمة تسوق. ينشئ الذكاء الاصطناعي قائمة بناءً على القائمة بحيث يكون لديك دائماً المكونات المناسبة في المنزل.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="ch5h">❓ أسئلة FODMAP</h3><p data-i18n="ch5p">اسأل ما هو FODMAP وما هي الأنواع الموجودة (الفركتان والجالاكتان والبوليول والفركتوز واللاكتوز) وكيف يعمل النظام الغذائي أو أي شيء آخر متعلق بـ FODMAP.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="ch6h">🧘 الاسترخاء</h3><p data-i18n="ch6p">اطلب من الذكاء الاصطناعي نصائح عامة حول الاسترخاء وتمارين التنفس لحياة يومية مزدحمة.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_ch9h">🕒 تُحذف بعد 24 ساعة</h3><p data-i18n="web_f80_ch9p">تبقى الرسائل في الدردشة 24 ساعة ثم تُحذف تلقائيًا.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#lightbulb"/></svg></span><h3 data-i18n="web_f80_ch7h">اقتراحات لك</h3><p data-i18n="web_f80_ch7p">تقترح الدردشة أسئلة بناءً على عمليات المسح ووجباتك، مثل بدائل low FODMAP لشيء مسحته أو وصفة لشيء تناولته.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#user"/></svg></span><h3 data-i18n="web_f80_ch8h">لا حاجة لتكرار كلامك</h3><p data-i18n="web_f80_ch8p">تنتقل إجاباتك من بداية استخدام التطبيق إلى الدردشة، فلا تضطر إلى تكرار كلامك. وتقدّم الدردشة معلومات عامة عن FODMAP، لا نصائح شخصية.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#carrot"/></svg></span><h3 data-i18n="ch1h">تقييم أي طعام</h3><p data-i18n="ch1p">اكتب اسم طعام أو طبق أو منتج، واحصل على تقييم FODMAP مع شرح ونصائح للحصص وبدائل low FODMAP.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fork-knife"/></svg></span><h3 data-i18n="ch2h">تحليل أطباق المطعم</h3><p data-i18n="ch2p">صِف طبقًا من مطعم، فيقيّم الذكاء الاصطناعي كل مكوّن، ويشرح محتواه من FODMAP، ويقترح كيف تطلب نسخة low FODMAP منه.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#calendar-check"/></svg></span><h3 data-i18n="ch3h">خطط وجبات أسبوعية</h3><p data-i18n="ch3p">اطلب قائمة أسبوعية منخفضة FODMAP كاملة مع الإفطار والغداء والعشاء والوجبات الخفيفة – ينشئ الذكاء الاصطناعي خطة متنوعة مع الوصفات.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#shopping-cart"/></svg></span><h3 data-i18n="ch4h">قوائم التسوق</h3><p data-i18n="ch4p">بعد خطة وجبتك، اطلب قائمة تسوق. ينشئ الذكاء الاصطناعي قائمة بناءً على القائمة بحيث يكون لديك دائماً المكونات المناسبة في المنزل.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#question"/></svg></span><h3 data-i18n="ch5h">أسئلة FODMAP</h3><p data-i18n="ch5p">اسأل ما هو FODMAP وما هي الأنواع الموجودة (الفركتان والجالاكتان والبوليول والفركتوز واللاكتوز) وكيف يعمل النظام الغذائي أو أي شيء آخر متعلق بـ FODMAP.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wind"/></svg></span><h3 data-i18n="ch6h">الاسترخاء</h3><p data-i18n="ch6p">اطلب من الذكاء الاصطناعي نصائح عامة حول الاسترخاء وتمارين التنفس لحياة يومية مزدحمة.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg></span><h3 data-i18n="web_f80_ch9h">تُحذف بعد 24 ساعة</h3><p data-i18n="web_f80_ch9p">تبقى الرسائل في الدردشة 24 ساعة ثم تُحذف تلقائيًا.</p></div>
       </div>
       </div>
     </div>
@@ -869,15 +870,15 @@
       <div class="fane-oppsett">
         <!-- r210:kamera --><div class="fane-venstre"><div class="kam-valg" role="group" data-i18n-aria="web_f210_kam_valg" aria-label="اختر نوع المسح"><button type="button" data-vis="matrett" aria-pressed="true" data-i18n="web_f210_kam_matrett">طبق</button><button type="button" data-vis="meny" aria-pressed="false" data-i18n="web_f210_kam_meny">قائمة الطعام</button><button type="button" data-vis="kjoleskap" aria-pressed="false" data-i18n="web_f210_kam_kjoleskap">الثلاجة</button></div><!-- /r210:kamera --><div class="fane-scene"><figure class="tlf stlf" data-tlf="matrett" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="تقييم FODMAP لطبق من كاميرا الذكاء الاصطناعي"><img src="../images/app/ar/matrett_kropp.webp" srcset="../images/app/ar/matrett_kropp.webp 600w, ../images/app/ar/matrett_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_kropp" data-stor data-alt="web_f80_alt_matrett" alt="تقييم FODMAP لطبق من كاميرا الذكاء الاصطناعي" width="600" height="3271" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- r210:kamera-tlf --><figure class="tlf stlf" data-tlf="meny" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="تحليل قائمة الطعام في FODMAPP: الأطباق مع مستوى FODMAP ونص للنادل"><img src="../images/app/ar/meny_kropp.webp" srcset="../images/app/ar/meny_kropp.webp 600w, ../images/app/ar/meny_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_kropp" data-stor data-alt="web_f210_alt_meny" alt="تحليل قائمة الطعام في FODMAPP: الأطباق مع مستوى FODMAP ونص للنادل" width="600" height="5016" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf" data-tlf="kjoleskap" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="تحليل الثلاجة في FODMAPP: المنتجات مع مستوى FODMAP واقتراحات وصفات"><img src="../images/app/ar/kjoleskap_kropp.webp" srcset="../images/app/ar/kjoleskap_kropp.webp 600w, ../images/app/ar/kjoleskap_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_kropp" data-stor data-alt="web_f210_alt_kjoleskap" alt="تحليل الثلاجة في FODMAPP: المنتجات مع مستوى FODMAP واقتراحات وصفات" width="600" height="5487" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- /r210:kamera-tlf --></div><!-- r210:kamera-slutt --></div><!-- /r210:kamera-slutt -->
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="cam1h">🍲 طبق</h3><p data-i18n="cam1p">صوّر طبقك. يتعرّف ماسح الطعام على المكونات ويقدّر كمياتها ويُظهر المنخفض منها والمعتدل والعالي في FODMAP، مع اقتراحات لبدائل تعطي مستوى أقل.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="cam3h">📋 قائمة طعام في مطعم</h3><p data-i18n="cam3p">صوّر قائمة طعام بأي لغة. تظهر الأطباق بلغتك مع مستوى FODMAP، وفي «إلى النادل» تحصل على نص جاهز بلغة القائمة يمكنك عرضه.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="cam4h">🧊 الثلاجة</h3><p data-i18n="cam4p">صوّر ثلاجتك. يتعرّف FODMAPP على المنتجات، ويمكنك إضافة ما لم يلاحظه الذكاء الاصطناعي. ثم تحصل على وصفات من منتجات low FODMAP فقط، بحسب عدد الحصص.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_212_ingr_h">📃 قائمة المكونات</h3><p data-i18n="web_212_ingr_p">صوّر قائمة المكونات على العبوة لترى مستوى FODMAP لكل مكوّن.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="web_212_opp_h">👩‍🍳 إنشاء وصفات</h3><p data-i18n="web_212_opp_p">من «الأدوات» في «الرئيسية»: صوّر ما لديك أو اكتبه، واختر عدد الحصص والوقت والوجبة. تحصل على ما يصل إلى أربع وصفات من المنتجات ذات المستوى المنخفض فقط، ويمكنك حفظها أو مشاركتها أو تسجيلها.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="cam6h">🔢 المستويات ومجموعات FODMAP</h3><p data-i18n="cam6p">تُظهر كل عملية مسح المستوى بلون وثلاثة خطوط: منخفض أو معتدل أو عالٍ. وترى أيضًا الكمية ومجموعة FODMAP التي تحدد المستوى، مثل الفركتانات.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_f80_cam7h">🥗 البوفيه والأطباق الباردة</h3><p data-i18n="web_f80_cam7p">التقط صورة واحدة للبوفيه بأكمله. يتعرّف الذكاء الاصطناعي على الأطباق ويُظهر أيها منخفض أو معتدل أو عالٍ في FODMAP، فتحصل على نظرة عامة بسرعة.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_f80_cam8h">🍽️ سجّل ما تناولته</h3><p data-i18n="web_f80_cam8p">اضغط «تسجيل كمأكول» بعد أن تتناول ما مسحته. تختار الحصة بعد ذلك، وتنتقل الوجبة مباشرة إلى يومياتك.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="web_f80_cam9h">🗂️ عمليات المسح الخاصة بي</h3><p data-i18n="web_f80_cam9p">كل عمليات المسح في مكان واحد، مع البحث. صفِّ حسب الطبق أو قائمة الطعام أو البوفيه أو الثلاجة أو الباركود، وافتح نتيجة سابقة من جديد.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-food"/></svg></span><h3 data-i18n="cam1h">طبق</h3><p data-i18n="cam1p">صوّر طبقك. يتعرّف ماسح الطعام على المكونات ويقدّر كمياتها ويُظهر المنخفض منها والمعتدل والعالي في FODMAP، مع اقتراحات لبدائل تعطي مستوى أقل.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#book-open-text"/></svg></span><h3 data-i18n="cam3h">قائمة طعام في مطعم</h3><p data-i18n="cam3p">صوّر قائمة طعام بأي لغة. تظهر الأطباق بلغتك مع مستوى FODMAP، وفي «إلى النادل» تحصل على نص جاهز بلغة القائمة يمكنك عرضه.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fridge"/></svg></span><h3 data-i18n="cam4h">الثلاجة</h3><p data-i18n="cam4p">صوّر ثلاجتك. يتعرّف FODMAPP على المنتجات، ويمكنك إضافة ما لم يلاحظه الذكاء الاصطناعي. ثم تحصل على وصفات من منتجات low FODMAP فقط، بحسب عدد الحصص.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#list-bullets"/></svg></span><h3 data-i18n="web_212_ingr_h">قائمة المكونات</h3><p data-i18n="web_212_ingr_p">صوّر قائمة المكونات على العبوة لترى مستوى FODMAP لكل مكوّن.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chef-hat"/></svg></span><h3 data-i18n="web_212_opp_h">إنشاء وصفات</h3><p data-i18n="web_212_opp_p">من «الأدوات» في «الرئيسية»: صوّر ما لديك أو اكتبه، واختر عدد الحصص والوقت والوجبة. تحصل على ما يصل إلى أربع وصفات من المنتجات ذات المستوى المنخفض فقط، ويمكنك حفظها أو مشاركتها أو تسجيلها.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#gauge"/></svg></span><h3 data-i18n="cam6h">المستويات ومجموعات FODMAP</h3><p data-i18n="cam6p">تُظهر كل عملية مسح المستوى بلون وثلاثة خطوط: منخفض أو معتدل أو عالٍ. وترى أيضًا الكمية ومجموعة FODMAP التي تحدد المستوى، مثل الفركتانات.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-steam"/></svg></span><h3 data-i18n="web_f80_cam7h">البوفيه والأطباق الباردة</h3><p data-i18n="web_f80_cam7p">التقط صورة واحدة للبوفيه بأكمله. يتعرّف الذكاء الاصطناعي على الأطباق ويُظهر أيها منخفض أو معتدل أو عالٍ في FODMAP، فتحصل على نظرة عامة بسرعة.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#check-circle"/></svg></span><h3 data-i18n="web_f80_cam8h">سجّل ما تناولته</h3><p data-i18n="web_f80_cam8p">اضغط «تسجيل كمأكول» بعد أن تتناول ما مسحته. تختار الحصة بعد ذلك، وتنتقل الوجبة مباشرة إلى يومياتك.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#images-square"/></svg></span><h3 data-i18n="web_f80_cam9h">عمليات المسح الخاصة بي</h3><p data-i18n="web_f80_cam9p">كل عمليات المسح في مكان واحد، مع البحث. صفِّ حسب الطبق أو قائمة الطعام أو البوفيه أو الثلاجة أو الباركود، وافتح نتيجة سابقة من جديد.</p></div>
       </div>
       </div>
     </div>
@@ -886,11 +887,11 @@
       <div class="fane-oppsett">
         <div class="fane-scene"><figure class="tlf stlf" data-tlf="strekkode" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="تقييم FODMAP لمنتج من ماسح الباركود"><img src="../images/app/ar/strekkode_kropp.webp" srcset="../images/app/ar/strekkode_kropp.webp 600w, ../images/app/ar/strekkode_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_kropp" data-stor data-alt="web_f80_alt_strekkode" alt="تقييم FODMAP لمنتج من ماسح الباركود" width="600" height="2714" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
-        <div class="tab-card reveal"><h3 data-i18n="bc1h">🌍 أكثر من 4.4 مليون منتج</h3><p data-i18n="bc1p">يستخدم فاحص الرمز الشريطي Open Food Facts – إحدى أكبر قواعس بيانات الغذاء المفتوحة في العالم مع أكثر من 4.4 مليون منتج من دول حول العالم. سواء كنت في المنزل أو تسافر بالخارج، فمن المحتمل أن يكون المنتج موجوداً بالفعل في قاعدة البيانات.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="bc2h">📊 تحليل المكونات المدعوم بالذكاء الاصطناعي</h3><p data-i18n="bc2p">عندما تمسح الباركود، يجلب التطبيق قائمة المكونات من العبوة ويقيّم كل مكوّن، مع حجم الحصة وبدائل بمستوى أقل.</p></div>
-        <div class="tab-card reveal reveal-d2"><h3 data-i18n="bc3h">✅ تسوّق أسهل</h3><p data-i18n="bc3p">استخدم الماسح قبل وضع أي شيء في سلتك. إنه يعمل مع المنتجات المعبأة من دول كثيرة – مثالي عند السفر أو التسوق في المتاجر الدولية.</p></div>
-        <div class="tab-card reveal"><h3 data-i18n="web_212_allerg_h">⚠️ المكونات ومسببات الحساسية</h3><p data-i18n="web_212_allerg_p">امسح الباركود لترى المكونات ومسببات الحساسية من Open Food Facts. ولمسة أخرى على «قيّم FODMAPs في المنتج» تُظهر مستوى FODMAP لكل مكوّن.</p></div>
-        <div class="tab-card reveal reveal-d1"><h3 data-i18n="web_212_naer_h">🔥 السعرات والتغذية</h3><p data-i18n="web_212_naer_p">فعّل «حساب السعرات» ضمن «العرض» في «إعدادات» لترى السعرات والبروتين والكربوهيدرات والدهون والألياف في المنتجات، وتقديرات الذكاء الاصطناعي للأطباق. وتجمع «نظرة عامة على التغذية» في «الرئيسية» أرقام اليوم وآخر 7 أيام.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></span><h3 data-i18n="bc1h">أكثر من 4.4 مليون منتج</h3><p data-i18n="bc1p">يستخدم فاحص الرمز الشريطي Open Food Facts – إحدى أكبر قواعس بيانات الغذاء المفتوحة في العالم مع أكثر من 4.4 مليون منتج من دول حول العالم. سواء كنت في المنزل أو تسافر بالخارج، فمن المحتمل أن يكون المنتج موجوداً بالفعل في قاعدة البيانات.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chart-bar"/></svg></span><h3 data-i18n="bc2h">تحليل المكونات المدعوم بالذكاء الاصطناعي</h3><p data-i18n="bc2p">عندما تمسح الباركود، يجلب التطبيق قائمة المكونات من العبوة ويقيّم كل مكوّن، مع حجم الحصة وبدائل بمستوى أقل.</p></div>
+        <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#shopping-cart"/></svg></span><h3 data-i18n="bc3h">تسوّق أسهل</h3><p data-i18n="bc3p">استخدم الماسح قبل وضع أي شيء في سلتك. إنه يعمل مع المنتجات المعبأة من دول كثيرة – مثالي عند السفر أو التسوق في المتاجر الدولية.</p></div>
+        <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#warning"/></svg></span><h3 data-i18n="web_212_allerg_h">المكونات ومسببات الحساسية</h3><p data-i18n="web_212_allerg_p">امسح الباركود لترى المكونات ومسببات الحساسية من Open Food Facts. ولمسة أخرى على «قيّم FODMAPs في المنتج» تُظهر مستوى FODMAP لكل مكوّن.</p></div>
+        <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#fire"/></svg></span><h3 data-i18n="web_212_naer_h">السعرات والتغذية</h3><p data-i18n="web_212_naer_p">فعّل «حساب السعرات» ضمن «العرض» في «إعدادات» لترى السعرات والبروتين والكربوهيدرات والدهون والألياف في المنتجات، وتقديرات الذكاء الاصطناعي للأطباق. وتجمع «نظرة عامة على التغذية» في «الرئيسية» أرقام اليوم وآخر 7 أيام.</p></div>
       </div>
       </div>
     </div>
@@ -899,7 +900,7 @@
   <!-- ── Dagbok og oversikt (runde 80) ── -->
   <section id="dagbok" class="dagbok-section"><div class="container">
     <div class="text-center reveal">
-      <span class="section-tag" data-i18n="web_f80_dag_tag">✦ اليوميات والنظرة العامة</span>
+      <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#notebook"/></svg><span data-i18n="web_f80_dag_tag">اليوميات والنظرة العامة</span></span>
       <h2 class="section-title" data-i18n="web_f80_dag_title">سجّل يومك، واطّلع على <em>ملخّصك</em></h2>
       <p class="section-sub" data-i18n="web_f80_dag_sub">دوّن يومياتك عن الأعراض وزيارات الحمام والوجبات. يجمع FODMAPP ما تسجّله في منحنيات وتقويم ونظرة عامة على ما يتكرر أكثر.</p>
     </div>
@@ -948,10 +949,10 @@
     </div>
     <div class="toalett-panel reveal" id="toalettkart">
       <div class="toalett-tekst">
-        <span class="section-tag" data-i18n="web_f80_toa_tag">✦ خريطة دورات المياه</span>
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#map-pin"/></svg><span data-i18n="web_f80_toa_tag">خريطة دورات المياه</span></span>
         <h2 class="section-title" data-i18n="web_f80_toa_title">اعثر على دورة مياه <em>بالقرب منك</em></h2>
         <p data-i18n="web_f80_toa_p">تعرض «خريطة دورات المياه» دورات المياه من حولك على الخريطة وفي قائمة مع المسافة. صفِّ حسب ما تحتاجه، واحصل على الاتجاهات، واحفظ مفضلاتك في حسابك.</p>
-        <ul class="toalett-filtre"><li><span aria-hidden="true">🆓</span> <span data-i18n="web_f80_toa_f1">مجاني</span></li><li><span aria-hidden="true">♿</span> <span data-i18n="web_f80_toa_f2">كرسي متحرك</span></li><li><span aria-hidden="true">🚼</span> <span data-i18n="web_f80_toa_f3">طاولة تغيير</span></li><li><span aria-hidden="true">🕒</span> <span data-i18n="web_f80_toa_f4">مفتوح الآن</span></li><li><span aria-hidden="true">★</span> <span data-i18n="web_f80_toa_f5">المفضلة</span></li></ul>
+        <ul class="toalett-filtre"><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#coins"/></svg><span data-i18n="web_f80_toa_f1">مجاني</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wheelchair"/></svg><span data-i18n="web_f80_toa_f2">كرسي متحرك</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#baby"/></svg><span data-i18n="web_f80_toa_f3">طاولة تغيير</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg><span data-i18n="web_f80_toa_f4">مفتوح الآن</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="web_f80_toa_f5">المفضلة</span></li></ul>
         <p class="toalett-kilde"><span data-i18n="web_f80_toa_kilde_html">بيانات دورات المياه: © المساهمون في <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span><span class="kilde-skille" aria-hidden="true"> · </span><span data-i18n="web_f82_kart_kilde">الخريطة: Google</span></p>
       </div>
       <div class="toalett-scene"><figure class="tlf stlf" data-tlf="kart" data-start-bunn="0.2342" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/ar/kart_topp.webp" srcset="../images/app/ar/kart_topp.webp 600w, ../images/app/ar/kart_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="«خريطة دورات المياه» في FODMAPP مع الفلاتر ودورات المياه القريبة"><img src="../images/app/ar/kart_kropp.webp" srcset="../images/app/ar/kart_kropp.webp 600w, ../images/app/ar/kart_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_kropp" data-stor data-alt="web_f80_alt_kart" alt="«خريطة دورات المياه» في FODMAPP مع الفلاتر ودورات المياه القريبة" width="600" height="4267" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
@@ -962,7 +963,7 @@
   <section id="rapport" class="rapport-section"><div class="container">
     <div class="rapport-grid">
       <div class="rapport-tekst reveal">
-        <span class="section-tag" data-i18n="web_rap_tag">✦ تقرير الأعراض والطعام</span>
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#file-pdf"/></svg><span data-i18n="web_rap_tag">تقرير الأعراض والطعام</span></span>
         <h2 class="section-title" data-i18n="web_rap_title">شارك يومياتك بصيغة PDF</h2>
         <p class="section-sub" data-i18n="web_rap_sub">أنشئ تقريرًا منظمًا لما سجّلته: الأعراض والتبرّز والوجبات والأدوية. جاهز للمشاركة أو الطباعة أو الحفظ.</p>
         <ul class="rapport-liste">
@@ -970,7 +971,7 @@
           <li data-i18n="web_rap_p2">رسوم بيانية وتقويم ونظرة عامة يومًا بيوم</li>
           <li data-i18n="web_rap_p3">تختار الفترة واللغة، ثم تشارك التقرير بصيغة PDF</li>
         </ul>
-        <div data-i18n="web_rap_knapp_html"><a class="btn-rapport" href="../rapport/fodmapp-eksempelrapport-ar.pdf" target="_blank" rel="noopener">شاهد مثال التقرير بصيغة PDF ↗</a></div>
+        <div data-i18n="web_rap_knapp_html"><a class="btn-rapport" href="../rapport/fodmapp-eksempelrapport-ar.pdf" target="_blank" rel="noopener">شاهد مثال التقرير بصيغة PDF</a></div>
         <p class="rapport-plus" data-i18n="web_rap_plus">مشمول في FODMAPP Plus</p>
         <p class="rapport-note" data-i18n="web_rap_note">تم إعداد هذا المثال ببيانات خيالية. التقرير تجميع لما سجلته بنفسك، ولا يقدم أي تشخيص أو نصيحة علاجية.</p>
       </div>
@@ -980,9 +981,9 @@
 
   <!-- ── Demo ── -->
   <section id="demo" class="demo-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="demo_tag">▶ عرض توضيحي</span><h2 class="section-title" data-i18n="demo_title">شاهد FODMAPP أثناء العمل</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#device-mobile"/></svg><span data-i18n="demo_tag">عرض توضيحي</span></span><h2 class="section-title" data-i18n="demo_title">شاهد FODMAPP أثناء العمل</h2></div>
     <!-- r82:demo -->
-    <!-- Legg en ny video i videos/demo-ny.mp4, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
+    <!-- Legg en ny video i videos/demo-ny.mp4 og data-paa på .demo-valg, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
     <div class="demo-wrapper reveal reveal-d1">
       <div class="demo-scene"><figure class="tlf stlf demo-tlf" data-tlf="demo" data-demo style="--tlf-topp:#FBF8F3"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="demo-flate" role="img" data-i18n-aria="web_f82_demo_alt" aria-label="رسوم متحركة لتطبيق FODMAPP ببيانات تجريبية: الشاشة الرئيسية، ومسح طبق ووك وعبوة كاتشب، ومذكرات الألم، وتحليل الذكاء الاصطناعي، وخريطة دورات المياه، ودردشة الذكاء الاصطناعي"><div class="demo-lerret"><div class="demo-skjerm" data-s="hjem"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ar/hjem_kropp.webp" srcset="../images/app/ar/hjem_kropp.webp 600w, ../images/app/ar/hjem_kropp_860.webp 860w" sizes="280px" data-app-bilde="hjem_kropp" data-stor alt="" width="600" height="1965" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="matrett"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ar/matrett_kropp.webp" srcset="../images/app/ar/matrett_kropp.webp 600w, ../images/app/ar/matrett_kropp_860.webp 860w" sizes="280px" data-app-bilde="matrett_kropp" data-stor alt="" width="600" height="3271" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="strekkode"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ar/strekkode_kropp.webp" srcset="../images/app/ar/strekkode_kropp.webp 600w, ../images/app/ar/strekkode_kropp_860.webp 860w" sizes="280px" data-app-bilde="strekkode_kropp" data-stor alt="" width="600" height="2714" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="dagbok"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ar/dagbok_kropp.webp" srcset="../images/app/ar/dagbok_kropp.webp 600w, ../images/app/ar/dagbok_kropp_860.webp 860w" sizes="280px" data-app-bilde="dagbok_kropp" data-stor alt="" width="600" height="4288" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="analyse"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/ar/analyse_kropp.webp" srcset="../images/app/ar/analyse_kropp.webp 600w, ../images/app/ar/analyse_kropp_860.webp 860w" sizes="280px" data-app-bilde="analyse_kropp" data-stor alt="" width="600" height="3480" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="kart"><div class="demo-topp"><img src="../images/app/ar/kart_topp.webp" srcset="../images/app/ar/kart_topp.webp 600w, ../images/app/ar/kart_topp_860.webp 860w" sizes="280px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:83px;height:795px"><img src="../images/app/ar/kart_kropp.webp" srcset="../images/app/ar/kart_kropp.webp 600w, ../images/app/ar/kart_kropp_860.webp 860w" sizes="280px" data-app-bilde="kart_kropp" data-stor alt="" width="600" height="4267" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="chat"><div class="demo-topp"><img src="../images/app/ar/chat_topp.webp" srcset="../images/app/ar/chat_topp.webp 600w, ../images/app/ar/chat_topp_860.webp 860w" sizes="280px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:91px;height:681px"><img src="../images/app/ar/chat_kropp.webp" srcset="../images/app/ar/chat_kropp.webp 600w, ../images/app/ar/chat_kropp_860.webp 860w" sizes="280px" data-app-bilde="chat_kropp" data-stor alt="" width="600" height="1026" loading="lazy" decoding="async"></div><div class="demo-bunn"><img src="../images/app/ar/chat_bunn.webp" srcset="../images/app/ar/chat_bunn.webp 600w, ../images/app/ar/chat_bunn_860.webp 860w" sizes="280px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-trykk"></div></div></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf demo-video-tlf" hidden><div class="tlf-skjerm"><video muted playsinline controls loop preload="none" data-src="../videos/demo-ny.mp4"></video></div></figure></div>
       <div class="demo-kontroller"><button type="button" class="demo-knapp demo-pause" aria-pressed="false" data-tekst-pause="web_f82_demo_pause" data-tekst-spill="web_f82_demo_spill"><svg class="ikon-pause" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2.5" y="2" width="3.2" height="10" rx="1"/><rect x="8.3" y="2" width="3.2" height="10" rx="1"/></svg><svg class="ikon-spill" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" style="display:none"><path d="M3.5 1.8v10.4c0 .5.6.8 1 .5l8-5.2a.6.6 0 0 0 0-1L4.5 1.3c-.4-.3-1 0-1 .5z"/></svg><span>Pause</span></button><div class="demo-valg" role="group" hidden><button type="button" aria-pressed="true" data-demo-vis="anim" data-i18n="web_f82_demo_anim">رسوم متحركة</button><button type="button" aria-pressed="false" data-demo-vis="video" data-i18n="web_f82_demo_video">فيديو</button></div></div>
@@ -992,20 +993,20 @@
 
   <!-- ── FAQ ── -->
   <section id="faq" class="faq-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag">✦ FAQ</span><h2 class="section-title" data-i18n="faq_title">الأسئلة الشائعة</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#question"/></svg><span>FAQ</span></span><h2 class="section-title" data-i18n="faq_title">الأسئلة الشائعة</h2></div>
     <div class="faq-list">
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q1q">ما هو نظام فودماب الغذائي؟</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q1a">نهج غذائي مبني على الأبحاث يحدّ من بعض الكربوهيدرات العسيرة الهضم، وغالباً ما يُتّبع بإرشاد من مختص صحي.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">كيف تتعاملون مع الخصوصية؟</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q2a">تُحذف محادثاتك مع الذكاء الاصطناعي تلقائيًا بعد 24 ساعة، أما سجلات الطعام والأعراض التي تدوّنها فتُحفظ في حسابك ليكون لديك سجل &ndash; ويمكنك حذفها في التطبيق في أي وقت. والصور التي تلتقطها للتحليل لا تُحفظ لدينا إلا مؤقتًا أثناء تحليل الذكاء الاصطناعي لها، وتُحذف تلقائيًا خلال ساعة واحدة. ولا تُحفظ في سجل عمليات المسح الخاص بك. تُعالج النصوص والصور بواسطة نموذجَي الذكاء الاصطناعي Gemini من Google وClaude من Anthropic استنادًا إلى موافقتك الصريحة. لا نبيع بياناتك أبدًا ولا نستخدمها لاستهداف الإعلانات أبدًا.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">هل التطبيق متاح على iOS وAndroid؟</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q3a">نعم، FODMAPP متاح لكل من iPhone وAndroid.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">ما مدى دقة الذكاء الاصطناعي؟</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q4a">يستخدم FODMAPP ذكاءً اصطناعيًا متقدمًا يقيّم محتوى FODMAP استنادًا إلى أبحاث راسخة. قد يخطئ الذكاء الاصطناعي، وينبغي استخدامه إلى جانب المشورة المهنية، لا بديلًا عنها.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">هل التطبيق مجاني؟</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q5a">يحصل جميع المستخدمين الجدد على فترة تجربة مجانية مدتها 14 يومًا مع وصول كامل إلى جميع الميزات. وبعد التجربة، يتطلّب استمرار الوصول إلى جميع الميزات اشتراك FODMAPP Plus، المتاح شهريًا أو سنويًا. وتُعرض الأسعار السارية دائمًا في التطبيق قبل الشراء.</p></div></div>
-      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">ما هي اللغات المدعومة؟</h3><span class="faq-arrow">▶</span></div><div class="faq-answer"><p data-i18n="q6a">يتوفر FODMAPP بـ23 لغة، بما في ذلك العربية والإنجليزية والنرويجية والسويدية والدنماركية والفنلندية والألمانية والفرنسية والإسبانية والإيطالية والبرتغالية والهولندية والبولندية والروسية والتركية واليابانية والكورية والصينية والهندية والإندونيسية والليتوانية والتايلاندية.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q1q">ما هو نظام فودماب الغذائي؟</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q1a">نهج غذائي مبني على الأبحاث يحدّ من بعض الكربوهيدرات العسيرة الهضم، وغالباً ما يُتّبع بإرشاد من مختص صحي.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q2q">كيف تتعاملون مع الخصوصية؟</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q2a">تُحذف محادثاتك مع الذكاء الاصطناعي تلقائيًا بعد 24 ساعة، أما سجلات الطعام والأعراض التي تدوّنها فتُحفظ في حسابك ليكون لديك سجل &ndash; ويمكنك حذفها في التطبيق في أي وقت. والصور التي تلتقطها للتحليل لا تُحفظ لدينا إلا مؤقتًا أثناء تحليل الذكاء الاصطناعي لها، وتُحذف تلقائيًا خلال ساعة واحدة. ولا تُحفظ في سجل عمليات المسح الخاص بك. تُعالج النصوص والصور بواسطة نموذجَي الذكاء الاصطناعي Gemini من Google وClaude من Anthropic استنادًا إلى موافقتك الصريحة. لا نبيع بياناتك أبدًا ولا نستخدمها لاستهداف الإعلانات أبدًا.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q3q">هل التطبيق متاح على iOS وAndroid؟</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q3a">نعم، FODMAPP متاح لكل من iPhone وAndroid.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q4q">ما مدى دقة الذكاء الاصطناعي؟</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q4a">يستخدم FODMAPP ذكاءً اصطناعيًا متقدمًا يقيّم محتوى FODMAP استنادًا إلى أبحاث راسخة. قد يخطئ الذكاء الاصطناعي، وينبغي استخدامه إلى جانب المشورة المهنية، لا بديلًا عنها.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q5q">هل التطبيق مجاني؟</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q5a">يحصل جميع المستخدمين الجدد على فترة تجربة مجانية مدتها 14 يومًا مع وصول كامل إلى جميع الميزات. وبعد التجربة، يتطلّب استمرار الوصول إلى جميع الميزات اشتراك FODMAPP Plus، المتاح شهريًا أو سنويًا. وتُعرض الأسعار السارية دائمًا في التطبيق قبل الشراء.</p></div></div>
+      <div class="faq-item reveal"><div class="faq-question"><h3 data-i18n="q6q">ما هي اللغات المدعومة؟</h3><span class="faq-arrow"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#caret-down"/></svg></span></div><div class="faq-answer"><p data-i18n="q6a">يتوفر FODMAPP بـ23 لغة، بما في ذلك العربية والإنجليزية والنرويجية والسويدية والدنماركية والفنلندية والألمانية والفرنسية والإسبانية والإيطالية والبرتغالية والهولندية والبولندية والروسية والتركية واليابانية والكورية والصينية والهندية والإندونيسية والليتوانية والتايلاندية.</p></div></div>
     </div>
   </div></section>
 
   <!-- ── Reviews ── -->
   <section class="reviews-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="rev_tag">⭐ التقييمات</span><h2 class="section-title" data-i18n="rev_title">ماذا يقول المستخدمون</h2><p class="section-sub" data-i18n="rev_sub">تقييمات حقيقية من App Store وGoogle Play</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="rev_tag">التقييمات</span></span><h2 class="section-title" data-i18n="rev_title">ماذا يقول المستخدمون</h2><p class="section-sub" data-i18n="rev_sub">تقييمات حقيقية من App Store وGoogle Play</p></div>
     <div class="reveal"><div class="reviews-score"><span class="big-stars">★★★★★</span><span class="snitt-tekst" data-i18n="web_f210_rev_snitt">5.0 من 5 في App Store في النرويج</span></div></div>
     <div class="reviews-grid r210 karusell">
       <div class="review-card reveal reveal-d1" data-orig="nb">
@@ -1098,7 +1099,7 @@
   <!-- rInsta:seksjon -->
   <!-- ── Instagram (rInsta: dsl/rInsta_data i fodmapp-kode; bildene ligger i images/instagram/) ── -->
   <section id="instagram" class="insta-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag">📸 Instagram</span><h2 class="section-title" data-i18n="web_insta_tittel">تابعنا على إنستغرام</h2><p class="section-sub" data-i18n="web_insta_sub">معلومات عن الأطعمة ونصائح يومية لحمية low FODMAP.</p></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#image"/></svg><span>Instagram</span></span><h2 class="section-title" data-i18n="web_insta_tittel">تابعنا على إنستغرام</h2><p class="section-sub" data-i18n="web_insta_sub">معلومات عن الأطعمة ونصائح يومية لحمية low FODMAP.</p></div>
     <div class="insta-karusell reveal reveal-d1">
       <ul class="insta-spor" aria-label="أحدث منشورات ⁦@fodmapp.ai⁩ على إنستغرام" data-i18n-aria="web_insta_aria">
         <li class="insta-kort"><a href="https://www.instagram.com/p/DgUj6k0kff8/" target="_blank" rel="noopener"><img src="../images/instagram/DgUj6k0kff8.webp" width="480" height="640" loading="lazy" decoding="async" lang="en" alt="Passion fruit is low FODMAP"></a></li>
@@ -1121,25 +1122,25 @@
 
   <!-- ── CTA ── -->
   <div class="cta-outer"><div class="container">
-    <section id="cta" class="cta-section reveal" style="padding-left:2rem;padding-right:2rem">
+    <section id="cta" class="cta-section reveal">
       <h2 data-i18n="cta_title">توقف عن التخمين بشأن طعامك.</h2>
       <p data-i18n="cta_p">تحميل مجاني. iOS و Android، 23 لغة.</p>
       <div class="store-buttons">
-        <a href="https://apps.apple.com/sa/app/id6761849984"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" loading="lazy"></a>
-        <a href="https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&amp;hl=ar&amp;gl=SA"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" loading="lazy"></a>
+        <a href="https://apps.apple.com/sa/app/id6761849984"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="App Store" loading="lazy"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&amp;hl=ar&amp;gl=SA"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play" loading="lazy"></a>
       </div>
     </section>
   </div></div>
 
   <!-- ── Contact ── -->
   <section id="contact" class="contact-section"><div class="container text-center">
-    <div class="reveal"><span class="section-tag" data-i18n="contact_tag">✉ اتصل بنا</span><h2 class="section-title" data-i18n="contact_title">تواصل معنا</h2></div>
+    <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#envelope-simple"/></svg><span data-i18n="contact_tag">اتصل بنا</span></span><h2 class="section-title" data-i18n="contact_title">تواصل معنا</h2></div>
     <div class="contact-card reveal reveal-d1">
       <form class="contact-form" id="contactForm" onsubmit="sendContactEmail(event)">
-        <input type="text" name="name" id="cf-name" data-i18n-ph="ph_name" placeholder="الاسم" required>
-        <input type="email" name="email" id="cf-email" data-i18n-ph="ph_email" placeholder="البريد الإلكتروني" required>
-        <textarea name="message" rows="5" id="cf-msg" data-i18n-ph="ph_msg" placeholder="رسالتك…" required></textarea>
-        <button type="submit" data-i18n="form_btn">إرسال الرسالة →</button>
+        <input type="text" name="name" id="cf-name" autocomplete="name" data-i18n-ph="ph_name" data-i18n-aria="ph_name" aria-label="الاسم" placeholder="الاسم" required>
+        <input type="email" name="email" id="cf-email" autocomplete="email" data-i18n-ph="ph_email" data-i18n-aria="ph_email" aria-label="البريد الإلكتروني" placeholder="البريد الإلكتروني" required>
+        <textarea name="message" rows="5" id="cf-msg" data-i18n-ph="ph_msg" data-i18n-aria="ph_msg" aria-label="رسالتك…" placeholder="رسالتك…" required></textarea>
+        <button type="submit"><span data-i18n="form_btn">إرسال الرسالة</span><svg class="ik ik-snu" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#paper-plane-right"/></svg></button>
       </form>
     </div>
   </div></section>
@@ -1149,18 +1150,12 @@
   <div class="lang-overlay" id="langOverlay" onclick="closeLangModal(event)"><div class="lang-modal" onclick="event.stopPropagation()"><button class="lang-modal-close" onclick="closeLangModalForce()">✕</button><h3 data-i18n="lang_title">اختر اللغة</h3><div class="lang-grid" id="langGrid"><a class="lang-option" href="../id/" hreflang="id" lang="id" data-kode="id"><span class="lang-flag">🇮🇩</span>Bahasa Indonesia</a><a class="lang-option" href="../da/" hreflang="da" lang="da" data-kode="da"><span class="lang-flag">🇩🇰</span>Dansk</a><a class="lang-option" href="../de/" hreflang="de" lang="de" data-kode="de"><span class="lang-flag">🇩🇪</span>Deutsch</a><a class="lang-option" href="../" hreflang="en" lang="en" data-kode="en"><span class="lang-flag">🇬🇧</span>English</a><a class="lang-option" href="../es/" hreflang="es" lang="es" data-kode="es"><span class="lang-flag">🇪🇸</span>Español</a><a class="lang-option" href="../fr/" hreflang="fr" lang="fr" data-kode="fr"><span class="lang-flag">🇫🇷</span>Français</a><a class="lang-option" href="../it/" hreflang="it" lang="it" data-kode="it"><span class="lang-flag">🇮🇹</span>Italiano</a><a class="lang-option" href="../lt/" hreflang="lt" lang="lt" data-kode="lt"><span class="lang-flag">🇱🇹</span>Lietuvių kalba</a><a class="lang-option" href="../nl/" hreflang="nl" lang="nl" data-kode="nl"><span class="lang-flag">🇳🇱</span>Nederlands</a><a class="lang-option" href="../no/" hreflang="nb" lang="nb" data-kode="nb"><span class="lang-flag">🇳🇴</span>Norsk bokmål</a><a class="lang-option" href="../pl/" hreflang="pl" lang="pl" data-kode="pl"><span class="lang-flag">🇵🇱</span>Polski</a><a class="lang-option" href="../pt/" hreflang="pt" lang="pt" data-kode="pt"><span class="lang-flag">🇵🇹</span>Português</a><a class="lang-option" href="../fi/" hreflang="fi" lang="fi" data-kode="fi"><span class="lang-flag">🇫🇮</span>Suomi</a><a class="lang-option" href="../sv/" hreflang="sv" lang="sv" data-kode="sv"><span class="lang-flag">🇸🇪</span>Svenska</a><a class="lang-option" href="../tr/" hreflang="tr" lang="tr" data-kode="tr"><span class="lang-flag">🇹🇷</span>Türkçe</a><a class="lang-option" href="../ru/" hreflang="ru" lang="ru" data-kode="ru"><span class="lang-flag">🇷🇺</span>Русский</a><a class="lang-option active" href="../ar/" hreflang="ar" lang="ar" data-kode="ar"><span class="lang-flag">🇸🇦</span>العربية</a><a class="lang-option" href="../hi/" hreflang="hi" lang="hi" data-kode="hi"><span class="lang-flag">🇮🇳</span>हिन्दी</a><a class="lang-option" href="../th/" hreflang="th" lang="th" data-kode="th"><span class="lang-flag">🇹🇭</span>ไทย</a><a class="lang-option" href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-kode="zh-Hans"><span class="lang-flag">🇨🇳</span>中文 (简体)</a><a class="lang-option" href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-kode="zh-Hant"><span class="lang-flag">🇹🇼</span>中文 (繁體)</a><a class="lang-option" href="../ja/" hreflang="ja" lang="ja" data-kode="ja"><span class="lang-flag">🇯🇵</span>日本語</a><a class="lang-option" href="../ko/" hreflang="ko" lang="ko" data-kode="ko"><span class="lang-flag">🇰🇷</span>한국어</a></div></div></div>
   <footer>
     <div class="footer-grid">
-      <div class="footer-brand"><div class="logo-footer"><img src="../images/logo.png" alt="FODMAPP"> FODMAPP</div><p data-i18n="ft_desc">المساعد الذكي الذي يجعل حمية low FODMAP أسهل في الحياة اليومية.</p><div class="footer-sosial"><a href="https://www.instagram.com/fodmapp.ai/" target="_blank" rel="noopener" aria-label="FODMAPP على إنستغرام" data-i18n-aria="web_insta_ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
+      <div class="footer-brand"><div class="logo-footer"><img src="../images/logo-128.webp" width="36" height="36" alt=""> FODMAPP</div><p data-i18n="ft_desc">المساعد الذكي الذي يجعل حمية low FODMAP أسهل في الحياة اليومية.</p><div class="footer-sosial"><a href="https://www.instagram.com/fodmapp.ai/" target="_blank" rel="noopener" aria-label="FODMAPP على إنستغرام" data-i18n-aria="web_insta_ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
       <div class="footer-col"><h4 data-i18n="ft_pages">الصفحات</h4><a href="about.html" data-i18n="nav_about">عنّا</a><a href="manual.html" data-i18n="nav_manual">الدليل</a><a href="#faq">FAQ</a><a href="#contact" data-i18n="nav_contact">اتصل بنا</a></div>
       <div class="footer-col"><h4 data-i18n="ft_legal">قانوني</h4><a href="privacypolicy.html" data-i18n="ft_priv">سياسة الخصوصية</a><a href="termsandconditions.html" data-i18n="ft_terms">الشروط والأحكام</a><a href="delete.html" data-i18n="ft_del">حذف الحساب</a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 FODMAPP · Telemark Software Solutions AS</span><a href="mailto:post@fodmapp.com">post@fodmapp.com</a></div>
   </footer>
-
-  <div id="mobileCta" class="mobile-cta-bar">
-    <div class="mobile-cta-inner">
-      <a href="#cta" class="mobile-cta-btn" data-i18n="hero_btn1">تحميل مجاني ↓</a>
-    </div>
-  </div>
 
   <!-- rSpraak:kjoretid --><script>var currentLang="ar",T={"ar":{"web_f82_rull_hint":"مرّر لرؤية المزيد","web_f82_demo_pause":"إيقاف مؤقت","web_f82_demo_spill":"تشغيل","web_f210_karusell_kort":"بطاقة","web_f210_karusell_neste":"التالي","web_f210_karusell_forrige":"السابق"}};</script><script src="../js/spraak.js"></script><!-- /rSpraak:kjoretid -->
   <script>/* r82:tlf */
@@ -1222,7 +1217,7 @@
         full.setAttribute('aria-label',etikett);full.hidden=false;document.documentElement.classList.add('tlf-full-aapen');aapen=f;
         if(erDemo){if(window.fodmappDemo)window.fodmappDemo.vis(klon);var lk=full.querySelector('.tlf-full-lukk');if(lk)lk.focus({preventScroll:true})}
         else{var k1=kropp(klon);k1.style.removeProperty('--tlf-skjult');k1.style.flex='';var i1=bilde(klon);rullUten(k1,urort?startY(klon,k1,null):andel*(i1?i1.offsetHeight:0));k1.focus({preventScroll:true})}
-        try{history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
+        try{history.scrollRestoration='manual';history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
       function lukk(fraTilbake){if(!aapen)return;var f=aapen;aapen=null;
         if(klon&&klon.hasAttribute('data-demo')&&window.fodmappDemo)window.fodmappDemo.skjul(klon);
         full.hidden=true;document.documentElement.classList.remove('tlf-full-aapen');full.querySelector('.tlf-full-plass').innerHTML='';klon=null;
@@ -1237,7 +1232,7 @@
         if(e.key==='Tab'){var l=fokuserbare();if(!l.length)return;var i=l.indexOf(document.activeElement);e.preventDefault();
           l[e.shiftKey?(i<=0?l.length-1:i-1):(i<0||i>=l.length-1?0:i+1)].focus()}});
       document.addEventListener('focusin',function(e){if(aapen&&full&&!full.contains(e.target)){var l=fokuserbare();if(l.length)l[0].focus()}});
-      window.addEventListener('popstate',function(){if(aapen){iHistorikk=false;lukk(true)}});
+      window.addEventListener('popstate',function(){setTimeout(function(){try{history.scrollRestoration='auto'}catch(e){}},50);if(aapen){iHistorikk=false;lukk(true)}});
       // Musehjul: når en liten telefon er rullet til enden (eller toppen), går hjulet videre til siden med
       // en gang, også midt i en bevegelse (nettleseren holder ellers bevegelsen låst til telefonen).
       // Ikke i fullskjerm (der stopper telefonen ved enden).
@@ -1371,7 +1366,7 @@
       if('IntersectionObserver' in window){new IntersectionObserver(function(e){synlig=e[e.length-1].isIntersecting;oppdater()},{threshold:.2}).observe(fig)}else{synlig=true;oppdater()}
       // Ny video (valgfri): bryteren vises bare hvis videos/demo-ny.mp4 finnes
       var valg=document.querySelector('.demo-valg'),vt=document.querySelector('.demo-video-tlf'),ve=vt&&vt.querySelector('video'),sjekket=false;
-      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch)return;sjekket=true;
+      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch||!valg.hasAttribute('data-paa'))return;sjekket=true;
         fetch(KONF.video,{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)valg.hidden=false}).catch(function(){})}
       function velg(v){video=v==='video';valg.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-demo-vis')===v?'true':'false')});
         fig.hidden=video;vt.hidden=!video;if(knapp)knapp.hidden=video;
@@ -1390,7 +1385,7 @@
     })();
   </script>
   <script>
-    function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active')}
+    function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active');document.querySelectorAll('.feature-tab').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))}
     // Lightbox
     function openFullscreen(img){document.getElementById('lightbox-img').src=img.src;document.getElementById('lightbox').style.display='flex'}
     function closeFullscreen(){document.getElementById('lightbox').style.display='none'}
@@ -1415,12 +1410,11 @@
     // Header scroll state
     (function(){const h=document.getElementById('siteHeader');window.addEventListener('scroll',()=>h.classList.toggle('scrolled',window.scrollY>10),{passive:true})})();
     // Mobile nav
-    function toggleMobileNav(){const n=document.getElementById('mobileNav');n.style.display=n.style.display==='flex'?'none':'flex'}
-    function closeMobileNav(){document.getElementById('mobileNav').style.display='none'}
+    function toggleMobileNav(p){const n=document.getElementById('mobileNav'),h=document.querySelector('.hamburger'),a=typeof p==='boolean'?p:!n.classList.contains('apen');n.classList.toggle('apen',a);h.setAttribute('aria-expanded',String(a))}
+    function closeMobileNav(){toggleMobileNav(false)}
     // Contact form mailto
     function sendContactEmail(e){e.preventDefault();const name=document.getElementById('cf-name').value;const email=document.getElementById('cf-email').value;const msg=document.getElementById('cf-msg').value;const subject=encodeURIComponent('FODMAPP contact: '+name);const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+msg);window.location.href='mailto:post@fodmapp.com?subject='+subject+'&body='+body}
     // Sticky mobile CTA
-    (function(){const b=document.getElementById('mobileCta');if(!b)return;window.addEventListener('scroll',()=>b.classList.toggle('visible',window.scrollY>380),{passive:true})})();
   </script>
 
   <!-- Cookie banner -->
@@ -1454,5 +1448,6 @@
   </script>
   <script src="../js/r210.js"></script>
   <script src="../js/insta.js"></script>
+<script src="../js/puss.js"></script>
 </body>
 </html>

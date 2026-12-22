@@ -1,0 +1,391 @@
+/* rNettPuss (22. des 2026): felles puss av alle sidene, mest for mobil. Lastes sist, så den vinner over
+   de innebygde stilene på forsiden, css/site.css, css/r210.css og css/insta.css. Redigeres rett her.
+   Ikonene er appens egne (Phosphor bold) i images/ikoner.svg. */
+:root{
+  --kant:1.5rem;
+  --border:#E6E0D6;
+  --slate:#56625C;
+  --linje:rgba(31,66,48,.09);
+  --shadow-sm:0 1px 2px rgba(31,66,48,.05),0 4px 14px -4px rgba(31,66,48,.10);
+  --shadow-md:0 2px 4px rgba(31,66,48,.04),0 16px 36px -14px rgba(31,66,48,.20);
+  --shadow-lg:0 4px 10px rgba(31,66,48,.05),0 30px 64px -20px rgba(31,66,48,.28);
+  --shadow-green:0 1px 2px rgba(31,66,48,.18),0 12px 26px -10px rgba(45,90,61,.55);
+  --flate:linear-gradient(180deg,#FFFFFF 0%,#FDFBF7 100%);
+}
+@media(max-width:760px){:root{--kant:1.25rem}}
+
+/* ── Grunn ── */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body::after{content:none}   /* støyfilteret lå fast over hele skjermen og gjorde rullingen tung på Android */
+h1,h2,h3,h4,.stat-number,.step-number{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+h1,h2,h3,.section-sub,.tab-desc,.tips-section .text-center>p,.hero p,.page-hero p,.cta-section p{text-wrap:balance}
+.content-block p,.step-card p,.feature-card p,.tab-card p,.tip-card p,.dagbok-kort p,.disclaimer{text-wrap:pretty}
+/* Venstrestilte overskrifter brytes som vanlig tekst. Japansk deles mellom ord (Chrome), koreansk ved mellomrom */
+.faq-question,.faq-question *,.step-card h3,.feature-card h3,.tab-card h3,.tip-card h3{text-wrap:pretty}
+:lang(ja) :is(h1,h2,h3,.section-sub,.tab-desc,.hero p,.faq-question,.page-hero p,.cta-section p){word-break:auto-phrase}
+:lang(ko) :is(h1,h2,h3,p,li,a,button,span){word-break:keep-all;overflow-wrap:break-word}
+a,button,.faq-item,.stlf{-webkit-tap-highlight-color:transparent}
+.container{padding-left:var(--kant);padding-right:var(--kant)}
+.ik{width:1.15em;height:1.15em;flex:none;display:inline-block;vertical-align:-.18em;fill:currentColor}
+[dir=rtl] .ik-snu{transform:scaleX(-1)}
+:where(a,button,summary,[tabindex]):focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:.4rem}
+
+/* ── Toppen ── */
+.logo img{height:42px;width:42px;border-radius:0;box-shadow:none}
+.lang-btn,.hamburger{font:inherit;color:var(--green-dark);padding:0;-webkit-appearance:none;appearance:none}
+.lang-btn{width:42px;height:42px;border:1px solid var(--linje);box-shadow:var(--shadow-sm)}
+.lang-btn .ik{width:21px;height:21px}
+.lang-btn:hover{transform:none}
+.btn-nav{gap:.5rem}
+.btn-mobile-download{width:auto;min-width:42px;height:42px;padding:0 11px;gap:0;border-radius:21px;box-shadow:var(--shadow-green);font-weight:700;font-size:.92rem;white-space:nowrap;text-decoration:none;background:linear-gradient(135deg,var(--green) 0%,var(--green-dark) 100%);transition:padding .35s var(--ease)}
+.btn-mobile-download .ik{width:20px;height:20px;stroke:none}
+.btn-mobile-download span{max-width:0;opacity:0;overflow:hidden;line-height:42px;transition:max-width .4s var(--ease),opacity .25s,margin .4s var(--ease)}
+.lang-btn{transition:width .35s var(--ease),opacity .2s,margin .35s var(--ease)}
+.mobile-nav button{font:inherit;display:flex;align-items:center;gap:.6rem;min-height:50px;margin:.9rem 0 0;padding:.4rem 1rem;border:0;border-radius:1rem;background:var(--green-light);color:var(--green-dark);font-weight:600;font-size:1rem;cursor:pointer}
+.mobile-nav button .ik{width:21px;height:21px}
+.hamburger{width:42px;height:42px;border:0;background:transparent;border-radius:50%;align-items:center;justify-content:center;gap:5px;margin-right:-.5rem}
+[dir=rtl] .hamburger{margin-right:0;margin-left:-.5rem}
+.hamburger span{width:22px;height:2.5px;background:var(--green-deep);transition:transform .3s var(--ease),opacity .2s}
+.hamburger[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamburger[aria-expanded=true] span:nth-child(2){opacity:0}
+.hamburger[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mobile-nav{display:none;position:absolute;top:100%;left:0;right:0;padding:.5rem var(--kant) 1.25rem;gap:0;background:#FFFEFB;
+  border:0;border-top:1px solid var(--linje);border-radius:0 0 1.5rem 1.5rem;box-shadow:0 30px 50px -20px rgba(31,66,48,.35);
+  max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow-y:auto}
+.mobile-nav.apen{display:flex;animation:pussNed .28s var(--ease)}
+.mobile-nav a{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:.4rem .25rem;color:var(--charcoal);font-weight:600;font-size:1.02rem;border-bottom:1px solid var(--linje)}
+.mobile-nav a::after{content:'';width:8px;height:8px;border:solid var(--green);border-width:2px 2px 0 0;transform:rotate(45deg);opacity:.7}
+[dir=rtl] .mobile-nav a::after{transform:rotate(-135deg)}
+@keyframes pussNed{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+
+/* ── Merkelapper og knapper ── */
+.section-tag,.hero-badge{gap:.45rem;padding:.42rem .95rem;font-size:.82rem;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.3}
+.section-tag{color:var(--green-dark);background:linear-gradient(180deg,#EEF6F0,#E3EFE7);box-shadow:inset 0 0 0 1px rgba(77,124,91,.12)}
+.section-tag .ik,.hero-badge .ik{color:var(--green)}
+.hero-badge{border-color:var(--linje)}
+.btn-primary,.btn-secondary,.btn-rapport{justify-content:center;gap:.6rem;line-height:1.25;text-align:center}
+.btn-primary .ik,.btn-secondary .ik,.btn-nav .ik,.contact-form button .ik{width:1.2em;height:1.2em}
+.btn-secondary .ik{width:.9em;height:.9em;color:var(--green)}
+.contact-form button{display:inline-flex;align-items:center;justify-content:center;gap:.6rem}
+
+/* ── Kort: samme dybde overalt ── */
+.feature-card,.tab-card,.tip-card,.review-card,.dagbok-kort,.faq-item,.contact-card,.toalett-panel,.privacy-card{border-color:var(--linje);background:var(--flate);box-shadow:var(--shadow-sm)}
+.feature-card,.tab-card,.tip-card,.review-card,.dagbok-kort{border-radius:1.4rem}
+.feature-medallion,.kort-ikon,.tab-card .kort-ikon{background:linear-gradient(160deg,#F1F8F3 0%,#DCEBE1 100%);border:0;box-shadow:inset 0 0 0 1px rgba(77,124,91,.14),0 6px 14px -6px rgba(45,90,61,.35);color:var(--green-dark)}
+.kort-ikon{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:.95rem;margin-bottom:.95rem}
+.kort-ikon .ik{width:23px;height:23px}
+.features-tab-section,.features-section,.rapport-section,.faq-section,.contact-section{background:linear-gradient(180deg,#FFFFFF 0%,#FEFCF9 100%)}
+.hero-chip .chip-icon .ik{width:18px;height:18px;color:var(--green-dark)}
+.chip-db .chip-icon .ik{color:#A5633B}
+.toalett-filtre li .ik{color:var(--green)}
+.proof-pill .ik{color:var(--green)}
+
+/* ── Språkstripa: bare navnene (flaggene er bokstaver på Windows og ulike på hver telefon) ── */
+.marquee-item span{display:none}
+.marquee-item::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--green-glow);opacity:.7}
+.marquee-strip{direction:ltr}   /* stripa ruller mot venstre på alle språk, ellers er den halvtom på arabisk */
+.marquee-track{gap:1.6rem}
+.marquee-item{gap:1.6rem;font-weight:500}
+
+/* ── Tallene ── */
+.stat-number{white-space:nowrap;line-height:1.25}
+.stat-label{text-transform:none;letter-spacing:0;font-size:.88rem;line-height:1.35}
+
+/* ── Fanene ── */
+.feature-tab .tab-icon{display:flex;font-size:1.2rem}
+
+/* ── Telefonene ── */
+.tlf{box-shadow:0 2px 6px rgba(20,30,24,.14),0 26px 54px -18px rgba(20,40,28,.42),inset 0 0 0 1.5px rgba(255,255,255,.10)}
+.helt-tlf .tlf:last-child .tlf-rull-hint,.dagbok-scene.to .tlf-bak .tlf-rull-hint{display:none}
+
+[dir=rtl] .helt-tlf .tlf:first-child{rotate:5deg;translate:-14px 0}
+[dir=rtl] .helt-tlf .tlf:last-child{rotate:-4deg;translate:14px calc(var(--hw)*.11)}
+
+/* ── FAQ: åpner seg helt uansett språk og bredde (før: kuttet ved 320 px) ── */
+.faq-item{border-radius:1.1rem}
+.faq-item.active{border-color:rgba(77,124,91,.35);background:#fff}
+.faq-question{min-height:60px;padding:.85rem 1.15rem}
+.faq-arrow{width:32px;height:32px;font-size:.95rem}
+.faq-item.active .faq-arrow{transform:rotate(180deg)}
+.faq-answer,.faq-item.active .faq-answer{max-height:none}
+.faq-answer{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .35s var(--ease),visibility .35s}
+.faq-item.active .faq-answer{grid-template-rows:1fr;visibility:visible}
+.faq-answer p{min-height:0;overflow:hidden;padding:0 1.15rem;font-size:.97rem}
+.faq-answer p::after{content:'';display:block;height:1.15rem}
+
+/* ── Anmeldelser ── */
+.reviews-score{border-color:var(--linje)}
+.review-card::before{color:#DCEBE1}
+.reviews-grid.r210 .review-card{padding:1.5rem 1.4rem}
+.review-foot{gap:.7rem;padding-top:1rem;border-top:1px solid var(--linje)}
+.review-foot>div:nth-child(2){min-width:0;flex:1}
+.review-author,.review-meta{unicode-bidi:plaintext;text-align:start;overflow-wrap:anywhere}
+.review-meta{line-height:1.4}
+.review-avatar{width:40px;height:40px;font-size:1rem}
+.review-badge{background:#F6F2EA;border:0;padding:.3rem .65rem}
+
+/* ── Butikkmerkene: offisielle merker på sidens språk, samme høyde ── */
+.store-buttons{align-items:center;--mh:54px;gap:.8rem}
+.store-buttons a{height:var(--mh);display:flex;align-items:center;border-radius:.5rem}
+.store-buttons a:first-child img{height:var(--mh);width:auto}
+/* Google sine merker har en gjennomsiktig marg som er ulik: 29 av 250 px oppe og nede, men 41 px på alle sider i det engelske */
+.store-buttons a:last-child img{height:calc(var(--mh)*1.3021);width:auto;max-width:none;margin:0}
+.store-buttons a:last-child img[src*="/en_badge"]{height:calc(var(--mh)*1.4881);margin:0 calc(var(--mh)*-.244)}
+
+/* ── Bunnteksten ── */
+.footer-col a{padding:.3rem 0;margin-bottom:.1rem;color:rgba(255,255,255,.76)}
+.footer-bottom{color:rgba(255,255,255,.66)}
+.footer-bottom a{color:rgba(255,255,255,.76);padding:.4rem}
+.logo-footer img{width:36px}
+
+/* ── Informasjonskapsler: et lyst kort ── */
+.cookie-banner{left:auto;right:1.25rem;bottom:1.25rem;width:min(430px,calc(100% - 2.5rem));padding:1.15rem 1.25rem;border-radius:1.4rem;background:#FFFEFB;color:var(--slate);border:1px solid var(--linje);box-shadow:0 4px 12px rgba(20,40,28,.10),0 30px 70px -16px rgba(20,40,28,.42)}
+.cookie-banner.show{animation:pussOpp .5s var(--ease)}
+.cookie-inner{flex-direction:column;align-items:stretch;gap:.85rem}
+.cookie-text{min-width:0;font-size:.9rem}
+.cookie-text a{color:var(--green-dark);font-weight:600}
+.cookie-btns{width:100%}
+.cookie-accept,.cookie-decline{flex:1;min-height:44px;font-weight:600;font-size:.92rem}
+.cookie-decline,.cookie-decline:hover{color:var(--green-dark);border:1px solid var(--border);background:#fff}
+.cookie-decline:hover{background:var(--green-light)}
+@keyframes pussOpp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* ── Språkvelgeren ── */
+.lang-modal{padding:1.5rem 1.25rem 1.25rem;border-radius:1.6rem;max-height:86vh;max-height:86dvh}
+.lang-modal h3{margin:.25rem 2.5rem 1.1rem}
+.lang-modal-close{width:40px;height:40px}
+.lang-option .lang-flag{display:none}
+
+/* ── Undersidene ── */
+.page-hero p{line-height:1.7}
+.tips-section .section-title{margin-bottom:.8rem}
+.tips-section .text-center>p{color:var(--slate);font-size:1.05rem;line-height:1.7;max-width:600px;margin:0 auto}
+.tips-section .text-center{margin-bottom:2.2rem}
+.tips-section .tab-desc{margin-bottom:0}
+.tip-card{padding:1.7rem 1.6rem}
+.man-nav a{border-color:var(--linje);box-shadow:var(--shadow-sm);min-height:44px;font-size:.92rem;color:var(--green-dark)}
+.content-block{text-align:start;max-width:720px}
+.content-block p,.content-block .tc-body{text-align:start;line-height:1.75}
+.privacy-card p,.privacy-card .pp-body,.privacy-card ul,.privacy-card li{line-height:1.75;overflow-wrap:break-word}
+.privacy-card,.content-block .tc-body{font-size:1rem}
+.privacy-card p,.privacy-card .pp-body,.privacy-card ul{font-size:1rem}
+.content-block h2,.privacy-card h2{scroll-margin-top:90px}
+.innhold{margin:0 0 2rem;border:1px solid var(--linje);border-radius:1.1rem;background:#F4F8F5;overflow:hidden}
+.innhold summary{display:flex;align-items:center;gap:.6rem;min-height:54px;padding:.6rem 1.1rem;font-weight:700;color:var(--green-dark);cursor:pointer;list-style:none}
+.innhold summary::-webkit-details-marker{display:none}
+.innhold .ik-ned{margin-inline-start:auto;transition:transform .3s var(--ease)}
+.innhold[open] .ik-ned{transform:rotate(180deg)}
+.innhold nav{display:block;padding:0 .5rem .6rem}
+.innhold nav a,.privacy-card .innhold nav a,.content-block .innhold nav a{display:block;padding:.55rem .65rem;border-radius:.6rem;color:var(--charcoal);font-size:.95rem;font-weight:500;line-height:1.4;text-decoration:none;white-space:normal}
+.innhold nav a:hover{background:#fff}
+
+@media(min-width:761px){
+  .man-nav{max-width:1000px}
+  .insta-spor{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 70px),transparent)}
+  [dir=rtl] .insta-spor{-webkit-mask-image:linear-gradient(-90deg,#000 calc(100% - 70px),transparent);mask-image:linear-gradient(-90deg,#000 calc(100% - 70px),transparent)}
+}
+@media(min-width:761px){
+  .reviews-grid.r210 .kort-sitat{font-size:1.28rem;line-height:1.45}
+  .reviews-grid.r210 .middels-sitat{font-size:1.1rem;line-height:1.55}
+}
+@media(min-width:1100px){
+  /* Fire kort i bredden: merket under navnet, så navnet får plass */
+  .reviews-grid.r210 .review-foot{display:grid;grid-template-columns:40px minmax(0,1fr);row-gap:.5rem}
+  .reviews-grid.r210 .review-badge{grid-column:2;justify-self:start;margin:0}
+}
+
+/* ════════ Berøringsskjerm: telefonbildene stjeler ikke rullingen. Et trykk åpner bildet i full
+   skjerm, og der kan man rulle i det. «Scroll for å se mer» trengs da ikke. ════════ */
+@media(hover:none) and (pointer:coarse){
+  .stlf .tlf-kropp{overflow:hidden;touch-action:auto}
+  .tlf-full .stlf .tlf-kropp{overflow-x:hidden;overflow-y:auto;touch-action:pan-y}
+  .tlf-rull-hint{display:none}
+  .feature-card:hover,.tab-card:hover,.tip-card:hover,.review-card:hover,.dagbok-kort:hover,.btn-primary:hover,.btn-secondary:hover{transform:none}
+  .stlf:hover .tlf-vis,.tlf-vis:hover{transform:none}
+}
+/* Forstørr-knappen inne på skjermen, over klippekanten, i stedet for utenpå hjørnet */
+@media(max-width:900px){
+  .tlf-vis,.helt-tlf .tlf:first-child .tlf-vis{top:calc(var(--tlf-w)*1.53);right:calc(var(--tlf-w)*.075);left:auto;width:38px;height:38px;border:0;opacity:1;background:rgba(255,255,255,.92);box-shadow:0 2px 6px rgba(20,40,28,.2),0 8px 20px -4px rgba(20,40,28,.4)}
+  [dir=rtl] .tlf-vis,[dir=rtl] .helt-tlf .tlf:first-child .tlf-vis{right:auto;left:calc(var(--tlf-w)*.075)}
+  /* bare én synlig knapp per telefonpar; den andre finnes fortsatt for skjermlesere og tastatur */
+  .helt-tlf .tlf:last-child .tlf-vis:not(:focus-visible),.dagbok-scene.to .tlf-bak .tlf-vis:not(:focus-visible){opacity:0;pointer-events:none}
+}
+
+/* ════════ Mobil ════════ */
+@media(max-width:900px){
+  .nav-bar{height:64px}
+  html{scroll-padding-top:76px}
+  .logo img{height:38px;width:38px}
+  /* Ruller man forbi «Last ned» i toppen av siden, får knappen i hodet tekst. Språkvelgeren ligger da i menyen. */
+  .rullet .btn-mobile-download{padding:0 15px 0 13px}
+  .rullet .btn-mobile-download span{max-width:9.5em;opacity:1;margin-inline-start:.4rem}
+  .rullet .lang-btn{width:0;margin-inline-end:-.5rem;border-width:0;opacity:0;visibility:hidden;box-shadow:none}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem 1.25rem}
+  .footer-brand{grid-column:1 / -1}
+}
+@media(max-width:760px){
+  section{padding:3.4rem 0}
+  .reveal{transform:translateY(14px);transition-duration:.45s}
+  .reveal-d1,.reveal-d2,.reveal-d3,.reveal-d4{transition-delay:0s}
+  .section-tag{margin-bottom:.8rem}
+  .section-title{font-size:clamp(1.75rem,7.6vw,2.1rem);line-height:1.18;margin-bottom:.7rem}
+  .section-sub{font-size:1.02rem;line-height:1.65;margin-bottom:1.7rem}
+
+  /* Helten */
+  .hero{padding:1.9rem var(--kant) 0;gap:1.7rem;grid-template-columns:minmax(0,1fr)}
+  .hero-badge{margin-bottom:1.1rem}
+  .hero h1{font-size:clamp(2.3rem,10.6vw,2.9rem);margin-bottom:.9rem;line-height:1.1}
+  .hero p{font-size:1.06rem;line-height:1.6;margin-bottom:1.5rem}
+  .hero-buttons{gap:.7rem;margin-bottom:1.15rem}
+  .hero-buttons a{flex:1 1 auto;min-height:54px;padding:.8rem 1rem}
+  .hero-proof .proof-pill:first-child{background:none;border:0;box-shadow:none;padding:0;font-size:.88rem;flex-wrap:wrap;justify-content:center}
+  .proof-spraak{display:none}
+  .hero-visual{margin:0;padding-top:.4rem}
+  .helt-tlf{--hw:min(230px,46vw)}
+  .hero-chip{display:none}
+
+  /* Tallene: fire kort */
+  .stats-bar{padding:1.6rem 0 2rem}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.75rem}
+  .stat-item{padding:1.05rem .6rem .95rem;background:var(--flate);border:1px solid var(--linje);border-radius:1.2rem;box-shadow:var(--shadow-sm)}
+  .stat-item+.stat-item::before{display:none}
+  .stat-number{font-size:clamp(1.12rem,5.4vw,1.6rem);margin-bottom:.1rem}
+  .stat-label{font-size:.82rem}
+
+  /* Karusellene går helt ut til skjermkanten i stedet for å kuttes ved margen */
+  .karusell{width:auto!important;max-width:none!important;margin-left:calc(var(--kant)*-1)!important;margin-right:calc(var(--kant)*-1)!important;
+    padding:.4rem var(--kant) 1.6rem!important;gap:.8rem!important;scroll-padding:0 var(--kant)}
+  .karusell>*{flex-basis:85%!important;max-width:360px}
+  .karusell-nav{margin:-.35rem 0 0;gap:.75rem}
+  .karusell-pil{width:42px;height:42px;border-color:var(--linje);color:var(--green-dark);box-shadow:var(--shadow-sm)}
+  .karusell-prikk{width:7px;height:7px;background:#D3D9D3}
+  .karusell-prikker{gap:.38rem}
+
+  /* Funksjonskortene: ikon og tittel på samme linje, ingen hull i midten */
+  .features-grid.f80 .feature-card{display:grid;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:.9rem;row-gap:.8rem;align-items:center;padding:1.3rem 1.25rem 1.15rem}
+  .features-grid.f80 .feature-medallion{grid-row:1;width:48px;height:48px;border-radius:1rem}
+  .features-grid.f80 .feature-card h3{margin:0;font-size:1.14rem;line-height:1.25}
+  .features-grid.f80 .feature-card p{grid-column:1 / -1;align-self:start;font-size:.97rem;line-height:1.62}
+  .features-grid.f80 .feature-link{grid-column:1 / -1;padding:.35rem 0;margin:0;font-size:.95rem}
+  .tab-card,.fane-oppsett .tab-card,.tip-card{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:.85rem;row-gap:.75rem;align-items:center;padding:1.25rem}
+  .kort-ikon{width:44px;height:44px;margin:0}
+  .tab-card h3,.tip-card h3{margin:0;font-size:1.07rem;line-height:1.28;overflow-wrap:anywhere}
+  .tab-card p,.tip-card p{grid-column:1 / -1;align-self:start;font-size:.96rem;line-height:1.62}
+
+  /* Stegene: en kort tidslinje */
+  .steps-grid{grid-template-columns:1fr;gap:0;max-width:430px;margin:0 auto}
+  .step-card{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:1rem;text-align:start;padding:0 0 1.5rem}
+  .step-card:last-child{padding-bottom:0}
+  .step-card::before{content:'';position:absolute;top:46px;bottom:0;inset-inline-start:22px;width:2px;background:linear-gradient(180deg,var(--green-glow),rgba(107,175,125,.25))}
+  .step-card:last-child::before{display:none}
+  .step-number{grid-row:1 / span 2;width:46px;height:46px;margin:0;border:0;font-size:1.15rem}
+  .step-card h3{margin:.1rem 0 .2rem;font-size:1.08rem;line-height:1.3}
+  .step-card p{grid-column:2;font-size:.96rem;line-height:1.55}
+
+  /* Fanene: tre like felt på én linje, på alle språk */
+  .feature-tabs{display:grid;grid-template-columns:repeat(3,auto);justify-content:stretch;width:100%;gap:.3rem;margin-bottom:1.5rem;border-radius:1.3rem;padding:.35rem;background:#F3EEE5;border:0;box-shadow:inset 0 1px 3px rgba(31,66,48,.10)}
+  .feature-tab{flex-direction:column;justify-content:center;gap:.35rem;padding:.7rem .3rem;min-height:70px;border-radius:1.05rem;font-size:.84rem;line-height:1.2}
+  .feature-tab .tab-icon{font-size:1.35rem}
+  .feature-tab.active{background:#fff;color:var(--green-dark);box-shadow:var(--shadow-sm)}
+  .feature-tab.active .tab-icon{color:var(--green)}
+  .tab-desc{font-size:1rem;line-height:1.6;margin-bottom:1.3rem}
+  .kam-valg{border-color:var(--linje);box-shadow:var(--shadow-sm)}
+  .kam-valg button{min-height:40px;padding:.5rem 1.05rem;font-size:.92rem}
+  .fane-scene,.demo-scene{border-color:var(--linje);border-radius:1.5rem}
+  .fane-scene{--sw:226px}
+
+  .faq-section .section-title,.demo-section .section-title,.contact-section .section-title{margin-bottom:1.4rem}
+  .dagbok-liste li,.rapport-liste li{font-size:.97rem}
+  .dagbok-kort h3{font-size:1.4rem}
+  .dagbok-tekst{padding:1.3rem 1.25rem 1.4rem}
+  .dagbok-merke{text-transform:none;letter-spacing:0;font-size:.86rem}
+  .dagbok-section .karusell-nav{margin-bottom:2.2rem}
+  .toalett-panel{padding:0 1.25rem;border-radius:1.6rem}
+  .toalett-tekst{padding:1.9rem 0 1.1rem}
+  .toalett-tekst .section-title{font-size:clamp(1.65rem,7.2vw,2rem)}
+  /* Scenen ut til kortets kant: skyggen fra telefonen ble kuttet i to loddrette striper */
+  .toalett-scene{margin:0 -1.25rem}
+  .toalett-filtre li{padding:.45rem .85rem;font-size:.9rem;border-color:var(--linje);background:#F8F4EC}
+
+  .rapport-grid{gap:1.8rem}
+  .rapport-note{font-size:.85rem}
+  .reviews-score{margin-bottom:1.3rem;padding:.5rem 1.1rem}
+  .reviews-score span{font-size:.9rem;text-wrap:balance}
+  .reviews-score{flex-wrap:wrap;justify-content:center;gap:.1rem .7rem;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}
+  .reviews-grid.r210 .review-card{padding:1.3rem 1.25rem}
+  .review-quote,.reviews-grid.r210 .review-quote{margin-bottom:1rem;font-size:1.02rem;line-height:1.6}
+  .reviews-grid.r210 .kort-sitat{font-size:1.5rem;line-height:1.38}
+  .reviews-grid.r210 .middels-sitat{font-size:1.24rem;line-height:1.48}
+  .reviews-grid.r210 .langt-sitat{font-size:.95rem;line-height:1.55}
+  .review-ovs{margin-top:-.5rem}
+
+  .insta-section{padding:1rem 0 2.6rem}
+  .insta-section .section-sub{margin-bottom:1.3rem}
+  .insta-spor{margin:0 calc(var(--kant)*-1);padding:.4rem var(--kant) 1.6rem;gap:.8rem;scroll-padding-inline:var(--kant)}
+  .insta-kort a{border-color:var(--linje);border-radius:1.3rem;box-shadow:var(--shadow-md)}
+  .insta-folg{margin-top:1.3rem}
+
+  .cta-outer{padding:.5rem 0 3.4rem}
+  .cta-section,.cta-outer .cta-section{padding:2.8rem 1.1rem;border-radius:1.7rem;box-shadow:var(--shadow-lg)}
+  .cta-section h2{font-size:clamp(1.75rem,7.6vw,2.1rem)}
+  .cta-section p{margin-bottom:1.5rem;line-height:1.6}
+  .cta-section p:last-child{margin-bottom:0}
+  .store-buttons{--mh:clamp(38px,11.6vw,50px);gap:.65rem}
+  .contact-card{padding:1.25rem;border-radius:1.5rem}
+  .contact-form{gap:.8rem}
+  .contact-form input,.contact-form textarea{font-size:1rem;padding:.9rem 1rem;border-width:1px;border-radius:.9rem}   /* under 16 px zoomer iPhone inn */
+  .contact-form button{align-self:stretch;min-height:54px;font-size:1rem}
+  .disclaimer{padding:1.5rem var(--kant);font-size:.84rem;line-height:1.6}
+
+  footer{padding:2.6rem var(--kant) 1.6rem}
+  footer::before{opacity:.6}
+  .footer-brand p{max-width:none;font-size:.95rem}
+  .footer-col h4{text-transform:none;letter-spacing:0;font-size:.95rem;margin-bottom:.5rem}
+  .footer-col a{font-size:.95rem;padding:.45rem 0;margin:0}
+  .footer-bottom{font-size:.84rem;gap:.2rem}
+
+  .cookie-inner{gap:.7rem}
+  .cookie-text{font-size:.85rem;line-height:1.5}
+  .cookie-accept,.cookie-decline{min-height:42px;padding-top:.4rem;padding-bottom:.4rem}
+  .cookie-banner{padding:.95rem 1.05rem;left:.75rem;right:.75rem;width:auto;bottom:calc(.75rem + env(safe-area-inset-bottom,0px))}
+
+  /* Språkvelgeren: et ark nedenfra med to kolonner */
+  .lang-overlay{align-items:flex-end}
+  .lang-modal{width:100%;max-width:none;border-radius:1.6rem 1.6rem 0 0;padding-bottom:calc(1.25rem + env(safe-area-inset-bottom,0px))}
+  .lang-grid{grid-template-columns:1fr 1fr;gap:.25rem}
+  .lang-option{min-height:46px;padding:.5rem .6rem;gap:.5rem;font-size:.93rem;line-height:1.2}
+
+  /* Undersidene */
+  .page-hero{padding:2.4rem 0 2rem}
+  .page-hero h1{font-size:clamp(2rem,9vw,2.5rem);margin-bottom:.8rem}
+  .page-hero p{font-size:1.04rem;line-height:1.6}
+  .tips-section{padding:2.8rem 0}
+  .tips-section .text-center{margin-bottom:1.2rem}
+  .tips-section .text-center>p{font-size:1rem;line-height:1.6}
+  .man-nav{margin:1.3rem calc(var(--kant)*-1) 0;padding:.3rem var(--kant) .9rem;max-width:none;width:auto}
+  .content-section{padding:2.6rem 0}
+  .content-block h2{font-size:1.6rem}
+  .privacy-section{padding-bottom:3rem}
+  .privacy-section>.container{padding:0 .75rem}
+  .privacy-wrapper{padding:0}
+  .privacy-card{padding:1.5rem 1.15rem;border-radius:1.5rem}
+  .privacy-card h2{font-size:1.32rem;line-height:1.3;margin-top:2.1rem}
+  body>.cta-section{width:calc(100% - 2*var(--kant));margin:.5rem auto 3rem}
+}
+/* Brettet ut (Fold) og liggende telefon */
+@media(min-width:520px) and (max-width:760px){
+  .hero h1{max-width:12.5em;margin-left:auto;margin-right:auto}
+  .hero-buttons{max-width:430px;margin-left:auto;margin-right:auto;width:100%}
+  .karusell>*{flex-basis:46%!important}
+}
+@media(max-width:374px){
+  .kam-valg button{padding:.5rem .7rem;font-size:.87rem}
+  .hero-buttons{gap:.5rem}
+  .hero-buttons a{padding:.8rem .8rem;font-size:.97rem;gap:.45rem}
+  .review-badge svg,.rullet .btn-mobile-download .ik{display:none}
+  .rullet .btn-mobile-download span{margin:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .mobile-nav.apen,.cookie-banner.show{animation:none}
+  .faq-answer,.btn-mobile-download,.lang-btn{transition:none}
+}
