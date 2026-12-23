@@ -448,6 +448,13 @@ for k in KODER:
     brukt = set(re.findall(r'images/app/([A-Za-z-]+)/', les(fil(k, 'index.html')) or ''))
     if brukt != ({k} if egen else {'en'}):
         F(f'{fil(k, "index.html")}: skjermbildene kommer fra {sorted(brukt)}, ventet {[k] if egen else ["en"]}')
+# Hver forside deler bildet på sitt eget språk (og:image, twitter:image og JSON-LD)
+for k_ in KODER:
+    f_ = fil(k_, 'index.html')
+    og_ = set(re.findall(r'images/og[\w/-]*\.(?:png|jpg)', les(f_) or ''))
+    vent_ = 'images/og-fodmapp.png' if k_ == 'nb' else f'images/og/{k_}.jpg'
+    if og_ != {vent_} or not (ROT / vent_).exists():
+        F(f'{f_}: delingsbildet er {sorted(og_)}, ventet {vent_}')
 if re.search(r'og:image:alt" content="[^"]*[æøåÆØÅ]', les('index.html') or ''):
     F('index.html: og:image:alt er norsk på den engelske forsiden')
 # F38: forsiden skal ikke kalle appen gratis (prøveperioden er gratis i 14 dager, deretter holder Plus alt åpent).

@@ -260,13 +260,19 @@ def finn_slutt(m, navn, start):
     raise SystemExit(f'fant ikke sluttag for <{navn}> ved {start}')
 
 
-def versjoner(s):
+def versjoner(s, kode):
     """Setter ?v=VERSJON på egne CSS- og JS-filer, appbildene og delingsbildet. f(f(x)) = f(x). Logo, ikoner og Instagram-bildene
     står uten: de byttes ikke på samme navn."""
     v = r'(?:\?v=[\w.-]*)?'
     s = re.sub(r'((?:href|src)="(?:\.\./)?(?:css|js)/[\w.-]+\.(?:css|js))' + v + '"', rf'\g<1>?v={VERSJON}"', s)
     s = re.sub(r'(images/app/[\w-]+/[\w-]+\.webp)' + v, rf'\g<1>?v={VERSJON}', s)
-    return re.sub(r'(images/og[\w/-]*\.(?:png|jpg))' + v, rf'\g<1>?v={VERSJON}', s)
+    return re.sub(r'images/og[\w/-]*\.(?:png|jpg)' + v, f'{og_bilde(kode)}?v={VERSJON}', s)
+
+
+def og_bilde(kode):
+    """Delingsbildet for språket. Norsk har det gamle navnet; mangler bildet for et språk, brukes det norske."""
+    f = f'images/og/{kode}.jpg'
+    return f if kode != 'nb' and (ROT / f).exists() else 'images/og-fodmapp.png'
 
 
 def app_bilde_mappe(kode):
@@ -395,7 +401,7 @@ def rens_rot(s, side, langs, t):
                        lambda m: m.group(1) + json_ld('en', side, t, langs) + m.group(2), s, count=1, flags=re.S)
         if n != 1:
             raise SystemExit('index.html: fant ikke strukturerte data')
-    return versjoner(anmeldelser(s, 'en'))
+    return versjoner(anmeldelser(s, 'en'), 'en')
 
 
 def sett_meta(s, attributt, navn, verdi):
@@ -439,7 +445,7 @@ def spraakside(rot, kode, side, langs, t):
         if n != 1:
             raise SystemExit(f'{kode}/{side}: fant ikke strukturerte data')
     s = anmeldelser(s, kode)
-    return versjoner(til_undermappe(s, kode, side))
+    return versjoner(til_undermappe(s, kode, side), kode)
 
 
 def til_undermappe(s, kode, side):
