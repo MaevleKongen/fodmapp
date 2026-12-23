@@ -151,6 +151,7 @@ a,button,.faq-item,.stlf{-webkit-tap-highlight-color:transparent}
 
 /* ── Undersidene ── */
 .page-hero p{line-height:1.7}
+.page-hero p+p{margin-top:.7rem}
 .tips-section .section-title{margin-bottom:.8rem}
 .tips-section .text-center>p{color:var(--slate);font-size:1.05rem;line-height:1.7;max-width:600px;margin:0 auto}
 .tips-section .text-center{margin-bottom:2.2rem}
