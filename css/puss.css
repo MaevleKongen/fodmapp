@@ -94,13 +94,6 @@ a,button,.faq-item,.stlf{-webkit-tap-highlight-color:transparent}
 /* ── Fanene ── */
 .feature-tab .tab-icon{display:flex;font-size:1.2rem}
 
-/* ── Telefonene ── */
-.tlf{box-shadow:0 2px 6px rgba(20,30,24,.14),0 26px 54px -18px rgba(20,40,28,.42),inset 0 0 0 1.5px rgba(255,255,255,.10)}
-.helt-tlf .tlf:last-child .tlf-rull-hint,.dagbok-scene.to .tlf-bak .tlf-rull-hint{display:none}
-
-[dir=rtl] .helt-tlf .tlf:first-child{rotate:5deg;translate:-14px 0}
-[dir=rtl] .helt-tlf .tlf:last-child{rotate:-4deg;translate:14px calc(var(--hw)*.11)}
-
 /* ── FAQ: åpner seg helt uansett språk og bredde (før: kuttet ved 320 px) ── */
 .faq-item{border-radius:1.1rem}
 .faq-item.active{border-color:rgba(77,124,91,.35);background:#fff}
@@ -194,23 +187,10 @@ a,button,.faq-item,.stlf{-webkit-tap-highlight-color:transparent}
   .reviews-grid.r210 .review-badge{grid-column:2;justify-self:start;margin:0}
 }
 
-/* ════════ Berøringsskjerm: telefonbildene stjeler ikke rullingen. Et trykk åpner bildet i full
-   skjerm, og der kan man rulle i det. «Scroll for å se mer» trengs da ikke. ════════ */
+/* ════════ Berøringsskjerm (telefonene: css/tlf.css) ════════ */
 @media(hover:none) and (pointer:coarse){
-  .stlf .tlf-kropp{overflow:hidden;touch-action:auto}
-  .tlf-full .stlf .tlf-kropp{overflow-x:hidden;overflow-y:auto;touch-action:pan-y}
-  .tlf-rull-hint{display:none}
   .feature-card:hover,.tab-card:hover,.tip-card:hover,.review-card:hover,.dagbok-kort:hover,.btn-primary:hover,.btn-secondary:hover{transform:none}
-  .stlf:hover .tlf-vis,.tlf-vis:hover{transform:none}
 }
-/* Forstørr-knappen inne på skjermen, over klippekanten, i stedet for utenpå hjørnet */
-@media(max-width:900px){
-  .tlf-vis,.helt-tlf .tlf:first-child .tlf-vis{top:calc(var(--tlf-w)*1.53);right:calc(var(--tlf-w)*.075);left:auto;width:38px;height:38px;border:0;opacity:1;background:rgba(255,255,255,.92);box-shadow:0 2px 6px rgba(20,40,28,.2),0 8px 20px -4px rgba(20,40,28,.4)}
-  [dir=rtl] .tlf-vis,[dir=rtl] .helt-tlf .tlf:first-child .tlf-vis{right:auto;left:calc(var(--tlf-w)*.075)}
-  /* bare én synlig knapp per telefonpar; den andre finnes fortsatt for skjermlesere og tastatur */
-  .helt-tlf .tlf:last-child .tlf-vis:not(:focus-visible),.dagbok-scene.to .tlf-bak .tlf-vis:not(:focus-visible){opacity:0;pointer-events:none}
-}
-
 /* ════════ Mobil ════════ */
 @media(max-width:900px){
   .nav-bar{height:64px}
@@ -292,7 +272,6 @@ a,button,.faq-item,.stlf{-webkit-tap-highlight-color:transparent}
   .kam-valg{border-color:var(--linje);box-shadow:var(--shadow-sm)}
   .kam-valg button{min-height:40px;padding:.5rem 1.05rem;font-size:.92rem}
   .fane-scene,.demo-scene{border-color:var(--linje);border-radius:1.5rem}
-  .fane-scene{--sw:226px}
 
   .faq-section .section-title,.demo-section .section-title,.contact-section .section-title{margin-bottom:1.4rem}
   .dagbok-liste li,.rapport-liste li{font-size:.97rem}

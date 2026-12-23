@@ -9,13 +9,13 @@
   <meta name="description" content="Scanne dein Essen und frag nach, trag ein, wie es deinem Bauch geht, und behalte dein Tagebuch im Blick. Alles in einer App.">
   <meta property="og:title" content="FODMAPP – Der KI-Assistent, der die Low-FODMAP-Diät im Alltag einfacher macht">
   <meta property="og:description" content="Scanne dein Essen und frag nach, trag ein, wie es deinem Bauch geht, und behalte dein Tagebuch im Blick. Alles in einer App.">
-  <meta property="og:image" content="https://fodmapp.com/images/og-fodmapp.png">
+  <meta property="og:image" content="https://fodmapp.com/images/og-fodmapp.png?v=215">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://fodmapp.com/de/">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"FODMAPP","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","description":"Der KI-Assistent, der die Low-FODMAP-Diät im Alltag einfacher macht.","url":"https://fodmapp.com/de/","image":"https://fodmapp.com/images/og-fodmapp.png","installUrl":["https://apps.apple.com/de/app/id6761849984","https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&hl=de&gl=DE"],"sameAs":["https://apps.apple.com/de/app/id6761849984","https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&hl=de&gl=DE"],"publisher":{"@type":"Organization","name":"Telemark Software Solutions AS"},"inLanguage":["id","da","de","en","es","fr","it","lt","nl","nb","pl","pt","fi","sv","tr","ru","ar","hi","th","zh-Hans","zh-Hant","ja","ko"]}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"FODMAPP","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","description":"Der KI-Assistent, der die Low-FODMAP-Diät im Alltag einfacher macht.","url":"https://fodmapp.com/de/","image":"https://fodmapp.com/images/og-fodmapp.png?v=215","installUrl":["https://apps.apple.com/de/app/id6761849984","https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&hl=de&gl=DE"],"sameAs":["https://apps.apple.com/de/app/id6761849984","https://play.google.com/store/apps/details?id=com.telemarksoftwaresolutions.fodmapp&hl=de&gl=DE"],"publisher":{"@type":"Organization","name":"Telemark Software Solutions AS"},"inLanguage":["id","da","de","en","es","fr","it","lt","nl","nb","pl","pt","fi","sv","tr","ru","ar","hi","th","zh-Hans","zh-Hant","ja","ko"]}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -118,11 +118,6 @@
     .proof-pill strong{color:var(--charcoal)}
 
     .hero-visual{position:relative;display:flex;justify-content:center;align-items:center;min-height:520px}
-    .hero-shots{position:relative;z-index:1;display:flex;justify-content:center;width:100%}
-    .hero-shots img{width:46%;max-width:250px;border-radius:1.6rem;box-shadow:var(--shadow-lg);object-fit:cover;cursor:zoom-in;transition:transform .5s var(--ease),box-shadow .5s;border:5px solid var(--white)}
-    .hero-shots img:first-child{transform:rotate(-5deg) translateX(8px);animation:float 7s ease-in-out infinite;z-index:2}
-    .hero-shots img:last-child{transform:rotate(4deg) translateX(-8px) translateY(34px);animation:float 7s ease-in-out infinite 1.6s}
-    .hero-shots img:hover{transform:scale(1.045) rotate(0deg);box-shadow:0 30px 80px rgba(28,28,28,.2);z-index:5}
     .hero-chip{position:absolute;z-index:6;display:flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(229,225,218,.9);border-radius:1rem;padding:.65rem .95rem;box-shadow:var(--shadow-md);animation:floatChip 6s ease-in-out infinite;pointer-events:none}
     .hero-chip .chip-icon{width:34px;height:34px;border-radius:.65rem;display:flex;align-items:center;justify-content:center;font-size:1.05rem;flex-shrink:0}
     .hero-chip .chip-body{line-height:1.25}
@@ -133,8 +128,6 @@
     .chip-lang{top:44%;right:-6%;--tilt:-2deg;animation-delay:3s}
     .chip-lang .chip-icon{background:var(--green-light)}
 
-    .lightbox{display:none;position:fixed;inset:0;background:rgba(10,14,11,.93);justify-content:center;align-items:center;z-index:9999;cursor:zoom-out;backdrop-filter:blur(8px)}
-    .lightbox img{max-width:90%;max-height:90%;border-radius:1rem;box-shadow:0 40px 120px rgba(0,0,0,.6)}
 
     /* ── Language marquee ── */
     .marquee-strip{background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:.9rem 0;overflow:hidden;position:relative}
@@ -209,9 +202,6 @@
     .demo-section{background:var(--cream);position:relative;overflow:hidden}
     .demo-section::before{content:'';position:absolute;top:16%;left:50%;transform:translateX(-50%);width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(77,124,91,.13) 0%,transparent 68%);pointer-events:none}
     .demo-wrapper{display:flex;justify-content:center;margin-top:1.5rem;position:relative;z-index:1}
-    .phone-frame{position:relative;background:#141715;border-radius:2.9rem;padding:.75rem;box-shadow:0 34px 90px rgba(20,25,21,.35),inset 0 0 0 2px rgba(255,255,255,.06);max-width:300px;width:100%}
-    .phone-frame::before{content:'';position:absolute;top:1.15rem;left:50%;transform:translateX(-50%);width:88px;height:19px;background:#141715;border-radius:12px;z-index:3}
-    .phone-frame video{display:block;width:100%;border-radius:2.2rem;background:#000}
 
     /* ── FAQ ── */
     .faq-section{background:var(--white)}
@@ -319,10 +309,8 @@
     @media(max-width:768px){
       nav{display:none}.btn-nav{display:none}.btn-mobile-download{display:flex}.hamburger{display:flex}
       section{padding:4.2rem 0}
-      .hero-shots img:first-child,.hero-shots img:last-child{animation:none}
       .hero-chip{animation:none}
       .chip-lang{display:none}
-      .phone-frame{max-width:250px}
       .cta-outer{padding:1rem 1rem 4.5rem}
       .cta-section{padding:3.8rem 1.5rem;border-radius:1.5rem}
       .contact-card{padding:1.6rem}
@@ -332,7 +320,6 @@
       .tab-grid{grid-template-columns:1fr}
       .feature-tabs{border-radius:1.25rem}
       .feature-tab{padding:.6rem 1.1rem;font-size:.86rem}
-      .hero-shots img{width:47%}
       .steps-grid{grid-template-columns:1fr;gap:2rem}
       .stats-grid{grid-template-columns:1fr 1fr;gap:1.5rem 0}
       .reviews-grid{grid-template-columns:1fr}
@@ -366,18 +353,7 @@
     }
     /* ── Runde 80: telefonbilder, funksjonskort, faner, dagbok, toalettkart ── */
     /* Kilde: dsl/r80_data/nettside/r80.css. lag_nettside_80.py limer blokken inn mellom markørene. */
-    /* Telefonramme rundt app-skjermbildene. Bredden styres med --tlf-w per sted. */
-    .tlf{--tlf-w:250px;position:relative;flex:0 0 auto;width:var(--tlf-w);max-width:100%;margin:0;padding:calc(var(--tlf-w)*.03);background:#1B211D;border-radius:calc(var(--tlf-w)*.165);box-shadow:0 28px 64px rgba(28,28,28,.17),0 6px 18px rgba(28,28,28,.10),inset 0 0 0 1.5px rgba(255,255,255,.10)}
-    .tlf-skjerm{position:relative;overflow:hidden;border-radius:calc(var(--tlf-w)*.135);background:var(--tlf-topp,#F8F0EA);padding-top:calc(var(--tlf-w)*.085)}
-    .tlf-skjerm::before{content:'';position:absolute;z-index:2;top:calc(var(--tlf-w)*.024);left:50%;width:calc(var(--tlf-w)*.29);height:calc(var(--tlf-w)*.072);transform:translateX(-50%);background:#1B211D;border-radius:999px}
-    .tlf-skjerm img{display:block;width:100%;height:auto;cursor:zoom-in}
-
-    /* Helten: Hjem foran, Mønsteroversikt bak */
-    .helt-tlf{position:relative;z-index:1;display:flex;justify-content:center;align-items:flex-start;width:100%;padding-bottom:38px}
-    .helt-tlf .tlf{--tlf-w:min(250px,40vw);transition:scale .5s var(--ease)}
-    .helt-tlf .tlf:first-child{rotate:-5deg;translate:14px 0;z-index:2;animation:float 7s ease-in-out infinite}
-    .helt-tlf .tlf:last-child{rotate:4deg;translate:-14px 38px;animation:float 7s ease-in-out infinite 1.6s}
-    .helt-tlf .tlf:hover{scale:1.03;z-index:5}
+    /* Telefonene: css/tlf.css */
     .chip-lang{top:auto;bottom:9%;left:-9%;right:auto}
 
     /* Funksjoner: åtte kort, fire kolonner */
@@ -393,9 +369,7 @@
     [dir=rtl] .feature-link:hover::after{transform:translateX(-3px)}
 
     /* Fanene: telefon til venstre, kort til høyre */
-    .fane-oppsett{display:grid;grid-template-columns:270px minmax(0,1fr);gap:2.4rem;align-items:start}
-    .fane-scene{position:sticky;top:100px;display:flex;justify-content:center;padding-top:.3rem}
-    .fane-scene .tlf{--tlf-w:250px}
+    .fane-oppsett{display:grid;grid-template-columns:290px minmax(0,1fr);gap:2.4rem;align-items:start}
     .fane-oppsett .tab-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
     .fane-oppsett .tab-card{padding:1.45rem 1.35rem}
     #tab-barcode .fane-oppsett .tab-grid{grid-template-columns:1fr}
@@ -408,11 +382,6 @@
     .dagbok-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-bottom:1.5rem}
     .dagbok-kort{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;text-align:left;box-shadow:var(--shadow-sm);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
     .dagbok-kort:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
-    .dagbok-scene{position:relative;height:380px;overflow:hidden;display:flex;justify-content:center;padding-top:2rem;background:radial-gradient(circle at 50% 40%,rgba(107,175,125,.20),transparent 62%),linear-gradient(180deg,var(--green-light) 0%,#F5F9F6 100%);border-bottom:1px solid var(--border)}
-    .dagbok-kort:nth-child(2) .dagbok-scene{background:radial-gradient(circle at 50% 40%,rgba(200,133,92,.18),transparent 62%),linear-gradient(180deg,var(--terra-light) 0%,#FDF7F2 100%)}
-    .dagbok-scene .tlf{--tlf-w:224px}
-    .dagbok-scene.to .tlf-bak{--tlf-w:184px;position:absolute;top:3.3rem;left:calc(50% - 22px);rotate:6deg}
-    .dagbok-scene.to .tlf-foran{--tlf-w:212px;translate:-29% 0;rotate:-3deg;z-index:1}
     .dagbok-tekst{display:flex;flex-direction:column;flex:1;padding:1.6rem 1.7rem 1.8rem}
     .dagbok-merke{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:.5rem}
     .dagbok-kort h3{font-size:1.45rem;margin-bottom:.55rem;letter-spacing:-.01em}
@@ -434,8 +403,8 @@
     .toalett-filtre li{display:inline-flex;align-items:center;gap:.35rem;background:var(--cream);border:1px solid var(--border);border-radius:2rem;padding:.38rem .9rem;font-size:.85rem;font-weight:600;color:var(--green-dark)}
     .toalett-tekst .toalett-kilde{font-size:.8rem;color:var(--slate);margin:0}
     .toalett-kilde a{color:var(--green-dark)}
-    .toalett-scene{position:relative;height:430px;overflow:hidden;display:flex;justify-content:center;padding-top:2.6rem}
-    .toalett-scene .tlf{--tlf-w:260px}
+    .toalett-kilde .kilde-skille{opacity:.6}
+    .toalett-kilde [data-i18n="web_f82_kart_kilde"]{white-space:nowrap}
     [dir=rtl] .toalett-tekst{text-align:right}
 
     /* Ankre (#dagbok, #toalettkart, #rapport …) havner under den faste toppmenyen (77 px) */
@@ -459,19 +428,12 @@
     }
     @media(max-width:900px){
       .fane-oppsett{grid-template-columns:1fr;gap:1.6rem}
-      .fane-scene{position:relative;top:auto;height:330px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
-      .fane-scene .tlf{--tlf-w:210px}
       .dagbok-grid{grid-template-columns:1fr;max-width:540px;margin-left:auto;margin-right:auto}
       .toalett-panel{grid-template-columns:1fr;padding:0 1.6rem;gap:0}
       .toalett-tekst{padding:2.4rem 0 1.2rem;text-align:center}
       [dir=rtl] .toalett-tekst{text-align:center}
       .toalett-tekst > p{margin-left:auto;margin-right:auto}
       .toalett-filtre{justify-content:center}
-      .toalett-scene{height:360px;padding-top:.8rem}
-      .toalett-scene .tlf{--tlf-w:224px}
-    }
-    @media(max-width:768px){
-      .helt-tlf .tlf:first-child,.helt-tlf .tlf:last-child{animation:none}
     }
     @media(max-width:600px){
       .features-grid.f80{grid-template-columns:1fr;gap:.85rem}
@@ -481,166 +443,16 @@
       .features-grid.f80 .feature-card h3{margin-bottom:.25rem}
       .features-grid.f80 .feature-link{padding-top:.55rem}
       .fane-oppsett .tab-grid{grid-template-columns:1fr}
-      .dagbok-scene{height:340px;padding-top:1.6rem}
-      .dagbok-scene .tlf{--tlf-w:200px}
-      .dagbok-scene.to .tlf-bak{--tlf-w:166px}
-      .dagbok-scene.to .tlf-foran{--tlf-w:190px}
       .dagbok-tekst{padding:1.4rem 1.3rem 1.6rem}
       .dagbok-kort h3{font-size:1.3rem}
       .toalett-panel{border-radius:1.5rem;padding:0 1.2rem}
     }
     /* ── /Runde 80 ── */
-    /* ── Runde 82: scroll-telefoner og fullskjerm ── */
-    /* Kilde: dsl/r80_data/nettside/r82.css. lag_nettside_82.py limer blokken inn ETTER runde 80-blokken. */
-    /* Scroll-telefon: CSS-ramme (fra runde 80, .tlf) + statuslinje + fast app-topp + rullbar kropp
-       + ev. fast bunn. Bredden styres med --tlf-w per sted.
-       NORMAL TELEFON (runde 82 del 2, Fredrik 3. okt: telefonene var «superlange»): skjermen er
-       430 x 932 logiske px (9:19,5) = 0,94 w x 2,0374 w, med statuslinja (54 logiske px = 0,118 w)
-       INNI skjermen og appflaten (878) under. Rammen er 0,03 w, så hele telefonen er 2,0974 w høy
-       (forhold 2,10, som en ekte telefon). Telefonen strekkes aldri; at den går ut av bildet nederst
-       kommer av at beholderen (helten, panelet i fanene, dagbokkortene, toalettpanelet,
-       demopanelet) er så høy at bare den nederste delen (10–20 %, her ca. 14 %) klippes:
-       beholderens høyde = luft over telefonen + 1,804 w (= 0,86 x 2,0974 w).
-       --tlf-skjult (satt av skriptet) er hvor mye av rullefeltet som ligger under beholderens
-       underkant, så bunnen av innholdet kan rulles fram. */
-    .stlf{cursor:zoom-in;align-self:flex-start}
-    .stlf .tlf-skjerm{padding-top:0;display:flex;flex-direction:column;height:calc(var(--tlf-w)*2.0374)}
-    .tlf-status{position:relative;flex:0 0 auto;height:calc(var(--tlf-w)*.118);display:grid;grid-template-columns:minmax(0,1fr) calc(var(--tlf-w)*.31) minmax(0,1fr);align-items:center;padding:calc(var(--tlf-w)*.012) calc(var(--tlf-w)*.045) 0;background:var(--tlf-topp,#F8F0EA);color:#1C1C1C;font:600 calc(var(--tlf-w)*.047)/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI','DM Sans',system-ui,sans-serif;letter-spacing:-.01em;font-variant-numeric:tabular-nums;user-select:none;transition:background-color .3s}
-    .tlf-klokke{grid-column:1;justify-self:center}
-    .tlf-ikoner{grid-column:3;justify-self:center;display:flex;align-items:center;gap:calc(var(--tlf-w)*.014)}
-    .tlf-ikoner svg{display:block;height:calc(var(--tlf-w)*.036);width:auto}
-    .tlf-ikoner .tlf-batteri{height:calc(var(--tlf-w)*.042)}
-    .tlf-topp,.tlf-bunn{flex:0 0 auto;position:relative;z-index:1}
-    /* Rulling: når telefonen er rullet til enden, ruller siden videre (overscroll-behavior-y:auto).
-       I fullskjerm stopper den ved enden (contain), så siden bak ikke flytter seg. */
-    .tlf-kropp{flex:1 1 0;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-x:contain;overscroll-behavior-y:auto;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:none;outline:none}
-    .tlf-full .tlf-kropp{overscroll-behavior:contain}
-    .tlf-kropp::-webkit-scrollbar{display:none}
-    .tlf-kropp::after{content:'';display:block;height:var(--tlf-skjult,0px)}
-    .tlf-kropp:focus-visible{box-shadow:inset 0 0 0 3px var(--green)}
-    .stlf .tlf-skjerm img{-webkit-user-drag:none;user-select:none}
-    /* Forstørr-ikonet: liten rund knapp i telefonens øvre høyre hjørne (åpner fullskjerm) */
-    .tlf-vis{position:absolute;z-index:4;top:calc(var(--tlf-w)*-.03);right:calc(var(--tlf-w)*-.03);width:32px;height:32px;padding:0;border:1px solid rgba(229,225,218,.95);border-radius:50%;background:rgba(255,255,255,.94);color:var(--green-dark);display:flex;align-items:center;justify-content:center;cursor:zoom-in;box-shadow:0 4px 12px rgba(28,28,28,.16);opacity:.9;transition:opacity .2s,transform .2s var(--ease)}
-    .tlf-vis svg{width:15px;height:15px;display:block}
-    .stlf:hover .tlf-vis,.tlf-vis:hover{opacity:1;transform:scale(1.08)}
-    .tlf-vis:focus-visible{opacity:1;outline:3px solid var(--green);outline-offset:2px}
-    .helt-tlf .tlf:first-child .tlf-vis{right:auto;left:calc(var(--tlf-w)*-.03)}
-
-    /* Helten: telefonene står på bunnen av helten og går ut av bildet ved underkanten
-       (.hero-wrap klipper, rett over språkstripa). Hjem: 86,5 % synlig i ro (flyter opptil 14 px
-       opp); Mønsteroversikten står 0,11 w lavere (81 % synlig i ro). */
-    .hero-visual{align-self:end;align-items:flex-start;min-height:0;padding-top:1.4rem;margin-bottom:-5rem}
-    .helt-tlf{--hw:min(250px,40vw);height:calc(var(--hw)*1.814);padding-bottom:0;align-items:flex-start}
-    .helt-tlf .tlf{--tlf-w:var(--hw)}
-    .helt-tlf .tlf:last-child{translate:-14px calc(var(--hw)*.11)}
-
-    /* Fanene: telefonen i et panel (som dagbokkortene), klippet av panelets underkant */
-    .fane-oppsett{grid-template-columns:290px minmax(0,1fr)}
-    .fane-scene{--sw:250px;--pt:1.8rem;height:calc(var(--pt) + var(--sw)*1.804);overflow:hidden;align-items:flex-start;padding-top:var(--pt);border:1px solid var(--border);border-radius:var(--radius);background:radial-gradient(circle at 50% 40%,rgba(107,175,125,.20),transparent 62%),linear-gradient(180deg,var(--green-light) 0%,#F5F9F6 100%)}
-    .fane-scene .tlf{--tlf-w:var(--sw)}
-
-    /* Dagbokkortene og toalettpanelet: samme regel (luft + 1,804 w). I kortet med to telefoner er
-       den bakre 0,87 w, står 0,2 w lavere og er vippet 4° (så den og ikonet holder seg inne i kortet),
-       den fremre 0,973 w; begge klippes 11–12 %. */
-    .dagbok-scene{--sw:224px;--pt:2rem;height:calc(var(--pt) + var(--sw)*1.804);padding-top:var(--pt)}
-    .dagbok-scene .tlf{--tlf-w:var(--sw)}
-    .dagbok-scene.to .tlf-bak{--tlf-w:calc(var(--sw)*.87);top:calc(var(--pt) + var(--sw)*.2);left:calc(50% - var(--sw)*.205);rotate:4deg}
-    .dagbok-scene.to .tlf-foran{--tlf-w:calc(var(--sw)*.973)}
-    .toalett-scene{--sw:260px;--pt:2.6rem;height:calc(var(--pt) + var(--sw)*1.804);padding-top:var(--pt)}
-    .toalett-scene .tlf{--tlf-w:var(--sw)}
-    .toalett-kilde .kilde-skille{opacity:.6}
-    .toalett-kilde [data-i18n="web_f82_kart_kilde"]{white-space:nowrap}
-
-    /* Demo (runde 82 del 2): animasjon av appen i samme telefonramme (statuslinje), i et panel som
-       klipper telefonen nederst; ev. en ny video (videos/demo-ny.mp4) bak en bryter. */
-    .demo-wrapper{flex-direction:column;align-items:center;gap:1rem}
-    .demo-scene{--sw:280px;--pt:2rem;position:relative;width:min(100%,440px);height:calc(var(--pt) + var(--sw)*1.804);overflow:hidden;display:flex;justify-content:center;align-items:flex-start;padding-top:var(--pt);border:1px solid var(--border);border-radius:var(--radius);background:radial-gradient(circle at 50% 40%,rgba(107,175,125,.20),transparent 62%),linear-gradient(180deg,var(--green-light) 0%,#F5F9F6 100%)}
-    .demo-scene .tlf{--tlf-w:var(--sw)}
-    /* Klippebeholderne skal aldri kunne rulles (kontrollen 3. okt): med overflow:hidden ruller nettleseren
-       beholderen 38–88 px når en telefonkropp (tabindex=0) eller ⤢ får tastaturfokus, og da mister telefonen
-       toppen og ser ut som en lang plate som går ut av bildet både oppe og nede. overflow:clip kan ikke rulles;
-       hidden står først som reserve for eldre nettlesere (der setter r82.js scrollTop tilbake til 0). */
-    .hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.demo-scene{overflow:hidden;overflow:clip}
-    .demo-tlf .tlf-skjerm{background:var(--tlf-topp,#FBF8F3)}
-    .demo-flate{position:relative;flex:1 1 0;min-height:0;overflow:hidden;background:#FBF8F3}
-    .demo-lerret{position:absolute;left:0;top:0;width:430px;height:878px;transform-origin:0 0;transform:scale(var(--demo-k,.6))}
-    .demo-skjerm{position:absolute;left:0;top:0;width:430px;height:878px;overflow:hidden;visibility:hidden;will-change:transform}
-    .demo-skjerm img{display:block;width:430px;max-width:none;height:auto;cursor:inherit}
-    .demo-topp,.demo-bunn{position:absolute;left:0;width:430px;z-index:2}
-    .demo-topp{top:0}.demo-bunn{bottom:0}
-    .demo-kropp{position:absolute;left:0;width:430px;overflow:hidden}
-    .demo-kropp img{position:absolute;left:0;top:0;will-change:transform}
-    .demo-skygge{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none;z-index:3}
-    .demo-trykk{position:absolute;left:0;top:0;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:3px solid rgba(45,90,61,.85);background:rgba(107,175,125,.28);opacity:0;pointer-events:none;z-index:6}
-    .demo-video-tlf video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
-    .demo-video-tlf .tlf-skjerm{padding-top:0;height:calc(var(--tlf-w)*2.0374)}
-    .demo-kontroller{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.6rem}
-    .demo-knapp{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 1rem;border:1px solid var(--border);border-radius:2rem;background:var(--white);color:var(--green-dark);font:600 .86rem/1.2 'DM Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
-    .demo-knapp:hover{border-color:var(--green-glow,#6BAF7D)}
-    .demo-knapp:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-    .demo-knapp svg{width:14px;height:14px;display:block}
-    .demo-knapp[hidden]{display:none}
-    .demo-valg{display:inline-flex;padding:3px;border:1px solid var(--border);border-radius:2rem;background:var(--white)}
-    .demo-valg[hidden]{display:none}
-    .demo-valg button{padding:.42rem .95rem;border:none;border-radius:2rem;background:transparent;color:var(--slate);font:600 .84rem/1.2 'DM Sans',system-ui,sans-serif;cursor:pointer}
-    .demo-valg button[aria-pressed="true"]{background:var(--green-dark);color:#fff}
-    .demo-valg button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-
-    /* Fullskjerm: en normal telefon (2,0974 w) som passer i høyden, i et modalt lag */
-    html.tlf-full-aapen,html.tlf-full-aapen body{overflow:hidden}
-    .tlf-full{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:58px 12px 14px;overscroll-behavior:contain}
-    .tlf-full[hidden]{display:none}
-    .tlf-full-bak{position:absolute;inset:0;background:rgba(10,14,11,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);touch-action:none;animation:tlfFade .25s ease}
-    .tlf-full-plass{position:relative;z-index:1;display:flex;justify-content:center}
-    .tlf-full .tlf{--tlf-w:min(calc((100vh - 72px) / 2.0974),calc(100vw - 24px),470px);cursor:default;box-shadow:0 40px 120px rgba(0,0,0,.55),inset 0 0 0 1.5px rgba(255,255,255,.14);animation:tlfInn .3s var(--ease)}
-    @supports(height:100dvh){.tlf-full .tlf{--tlf-w:min(calc((100dvh - 72px) / 2.0974),calc(100vw - 24px),470px)}}
-    .tlf-full .tlf-skjerm img{cursor:auto}
-    .tlf-full-lukk{position:absolute;z-index:2;top:8px;right:12px;width:44px;height:44px;border:none;border-radius:50%;background:rgba(255,255,255,.96);color:#1C1C1C;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .2s var(--ease)}
-    .tlf-full-lukk:hover{transform:scale(1.06)}
-    .tlf-full-lukk:focus-visible{outline:3px solid var(--green-glow,#6BAF7D);outline-offset:3px}
-    .tlf-full-lukk svg{width:20px;height:20px}
-    @keyframes tlfFade{from{opacity:0}to{opacity:1}}
-    @keyframes tlfInn{from{opacity:0;transform:scale(.96) translateY(12px)}to{opacity:1;transform:none}}
-    @media(min-width:700px){
-      .tlf-full{padding:24px}
-      .tlf-full .tlf{--tlf-w:min(calc((100vh - 48px) / 2.0974),470px)}
-      @supports(height:100dvh){.tlf-full .tlf{--tlf-w:min(calc((100dvh - 48px) / 2.0974),470px)}}
-      .tlf-full-lukk{top:20px;right:24px;width:48px;height:48px}
-    }
-    @media(max-width:1000px){
-      .hero-visual{margin-bottom:-3.5rem}
-    }
-    @media(max-width:900px){
-      .fane-oppsett{grid-template-columns:1fr}
-      .fane-scene{--sw:210px;--pt:1.4rem;-webkit-mask-image:none;mask-image:none}
-      .toalett-scene{--sw:224px;--pt:.8rem}
-    }
-    @media(max-width:600px){
-      .fane-scene{--sw:200px}
-      .dagbok-scene{--sw:200px;--pt:1.6rem}
-      .demo-scene{--sw:236px;--pt:1.6rem}
-    }
-    @media(prefers-reduced-motion:reduce){
-      .tlf-kropp{scroll-behavior:auto}
-      .tlf-full-bak,.tlf-full .tlf{animation:none}
-      .tlf-status{transition:none}
-    }
-
-    /* Runde 89 (Fredrik 5. okt): hint om at telefonbildet kan scrolles. En liten merkelapp i øvre del av hver
-       scroll-telefon (r82.js lager den; ikke demoen, ikke fullskjerm): godt over klippekanten nederst, over
-       tallmerkene i helten (mobil) og unna ⤢-knappen i hjørnet. Forsvinner når man scroller/drar/trykker i telefonen. */
-    .tlf-rull-hint{position:absolute;z-index:3;left:50%;top:calc(var(--tlf-w)*.8);transform:translateX(-50%);display:inline-flex;align-items:center;gap:.4em;padding:.42em .85em .42em .62em;border-radius:999px;background:rgba(27,33,29,.8);color:#fff;font:600 clamp(11px,calc(var(--tlf-w)*.05),14px)/1.2 'DM Sans',system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap;pointer-events:none;box-shadow:0 6px 18px rgba(20,25,21,.25);transition:opacity .45s ease,transform .45s ease}
-    .tlf-rull-hint svg{width:1.15em;height:1.15em;flex:none;animation:tlfRullPil 1.6s ease-in-out infinite}
-    .tlf-rull-hint.skjult{opacity:0;transform:translate(-50%,6px)}
-    .tlf-full .tlf-rull-hint{display:none}
-    @keyframes tlfRullPil{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
-    @media (prefers-reduced-motion:reduce){.tlf-rull-hint svg{animation:none}.tlf-rull-hint{transition:none}}
-    /* ── /Runde 82 ── */
   </style>
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FODMAPP – Der KI-Assistent, der die Low-FODMAP-Diät im Alltag einfacher macht">
   <meta name="twitter:description" content="Scanne dein Essen und frag nach, trag ein, wie es deinem Bauch geht, und behalte dein Tagebuch im Blick. Alles in einer App.">
-  <meta name="twitter:image" content="https://fodmapp.com/images/og-fodmapp.png">
+  <meta name="twitter:image" content="https://fodmapp.com/images/og-fodmapp.png?v=215">
   <!-- rSpraak:hode -->
   <link rel="canonical" href="https://fodmapp.com/de/">
   <link rel="alternate" hreflang="x-default" href="https://fodmapp.com/">
@@ -672,9 +484,10 @@
   <script>(function(C,F,K){try{var N='fodmapp-lang',H=function(k){return Object.prototype.hasOwnProperty.call(K,k)},V=function(x){x=String(x||'').replace('_','-').toLowerCase();var b=x.split('-')[0];if(b==='nb'||b==='no'||b==='nn')return'nb';if(b==='zh')return/hant|tw|hk|mo/.test(x)?'zh-Hant':'zh-Hans';return H(b)?b:null},s=location.search,m=s.match(/[?&]lang=([^&#]*)/),q=m?V(decodeURIComponent(m[1])):null,t=null,g=null,o=0;try{g=localStorage.getItem(N);o=1}catch(e){}if(m){s=s.replace(/([?&])lang=[^&#]*(&?)/,function(a,p,e){return e?p:''});if(q){t=q;try{localStorage.setItem(N,q)}catch(e){}}}else if(C==='en'){if(g&&H(g)){if(g!=='en')t=g}}if(t&&t!==C)location.replace('/'+K[t]+F+s+location.hash);else if(m&&q)history.replaceState(null,'',location.pathname+s+location.hash)}catch(e){}})("de","",{"id":"id/","da":"da/","de":"de/","en":"","es":"es/","fr":"fr/","it":"it/","lt":"lt/","nl":"nl/","nb":"no/","pl":"pl/","pt":"pt/","fi":"fi/","sv":"sv/","tr":"tr/","ru":"ru/","ar":"ar/","hi":"hi/","th":"th/","zh-Hans":"zh-hans/","zh-Hant":"zh-hant/","ja":"ja/","ko":"ko/"});</script>
   <!-- /rSpraak:hode -->
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
-  <link rel="stylesheet" href="../css/r210.css">
-  <link rel="stylesheet" href="../css/insta.css">
-  <link rel="stylesheet" href="../css/puss.css">
+  <link rel="stylesheet" href="../css/r210.css?v=215">
+  <link rel="stylesheet" href="../css/insta.css?v=215">
+  <link rel="stylesheet" href="../css/tlf.css?v=215">
+  <link rel="stylesheet" href="../css/puss.css?v=215">
 </head>
 <body>
   <header id="siteHeader">
@@ -727,8 +540,8 @@
       </div>
       <div class="hero-visual reveal reveal-d2">
         <div class="helt-tlf">
-          <figure class="tlf stlf" data-tlf="hjem" style="--tlf-topp:#FBF8F3"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die Startseite von FODMAPP mit dem Tipp des Tages, Eintragsknöpfen und Funktionen"><img src="../images/app/de/hjem_kropp.webp" srcset="../images/app/de/hjem_kropp.webp 600w, ../images/app/de/hjem_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="hjem_kropp" data-stor data-alt="web_f80_alt_hjem" alt="Die Startseite von FODMAPP mit dem Tipp des Tages, Eintragsknöpfen und Funktionen" width="600" height="1965" loading="eager" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
-          <figure class="tlf stlf" data-tlf="analyse" data-start="0.373" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt"><img src="../images/app/de/analyse_kropp.webp" srcset="../images/app/de/analyse_kropp.webp 600w, ../images/app/de/analyse_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt" width="600" height="3480" loading="eager" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
+          <figure class="tlf stlf" data-tlf="hjem"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die Startseite von FODMAPP mit dem Tipp des Tages, Eintragsknöpfen und Funktionen"><img src="../images/app/de/hjem_kropp.webp?v=215" srcset="../images/app/de/hjem_kropp.webp?v=215 600w, ../images/app/de/hjem_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="hjem_kropp" data-stor data-alt="web_f80_alt_hjem" alt="Die Startseite von FODMAPP mit dem Tipp des Tages, Eintragsknöpfen und Funktionen" width="430" height="2060" loading="eager" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/hjem_bunn.webp?v=215" srcset="../images/app/de/hjem_bunn.webp?v=215 600w, ../images/app/de/hjem_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="hjem_bunn" data-stor alt="" width="430" height="158" loading="eager" decoding="async"></div><div class="tlf-glass rad"></div><div class="tlf-topp"><img src="../images/app/de/hjem_topp.webp?v=215" srcset="../images/app/de/hjem_topp.webp?v=215 600w, ../images/app/de/hjem_topp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="hjem_topp" data-stor alt="" width="430" height="121" loading="eager" decoding="async"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
+          <figure class="tlf stlf" data-tlf="analyse"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt"><img src="../images/app/de/analyse_kropp.webp?v=215" srcset="../images/app/de/analyse_kropp.webp?v=215 600w, ../images/app/de/analyse_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt" width="430" height="4642" loading="eager" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/analyse_bunn.webp?v=215" srcset="../images/app/de/analyse_bunn.webp?v=215 600w, ../images/app/de/analyse_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_bunn" data-stor alt="" width="430" height="158" loading="eager" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure>
         </div>
         <div class="hero-chip chip-db" aria-hidden="true">
           <div class="chip-icon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#barcode"/></svg></div>
@@ -747,7 +560,6 @@
       </div>
     </section>
   </div>
-  <div id="lightbox" class="lightbox" onclick="closeFullscreen()"><img id="lightbox-img" src="" alt=""></div>
   <!-- r82:fullskjerm -->
   <div id="tlfFull" class="tlf-full" role="dialog" aria-modal="true" aria-label="" hidden><div class="tlf-full-bak"></div><button type="button" class="tlf-full-lukk" data-i18n-aria="web_f82_lukk" aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="tlf-full-plass"></div></div>
   <!-- /r82:fullskjerm -->
@@ -851,7 +663,7 @@
     <div id="tab-chat" class="tab-panel">
       <p class="tab-desc" data-i18n="chat_sub">Stellen Sie eine Frage und erhalten Sie in Sekunden eine Antwort – in Ihrer eigenen Sprache.</p>
       <div class="fane-oppsett">
-        <div class="fane-scene"><figure class="tlf stlf" data-tlf="chat" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/de/chat_topp.webp" srcset="../images/app/de/chat_topp.webp 600w, ../images/app/de/chat_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Der KI-Chat in FODMAPP: ein Gespräch über Essen und FODMAP"><img src="../images/app/de/chat_kropp.webp" srcset="../images/app/de/chat_kropp.webp 600w, ../images/app/de/chat_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_kropp" data-stor data-alt="web_f80_alt_chat_forslag" alt="Der KI-Chat in FODMAPP: ein Gespräch über Essen und FODMAP" width="600" height="1026" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/chat_bunn.webp" srcset="../images/app/de/chat_bunn.webp 600w, ../images/app/de/chat_bunn_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+        <div class="fane-scene"><figure class="tlf stlf" data-tlf="chat"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Der KI-Chat in FODMAPP: ein Gespräch über Essen und FODMAP"><img src="../images/app/de/chat_kropp.webp?v=215" srcset="../images/app/de/chat_kropp.webp?v=215 600w, ../images/app/de/chat_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_kropp" data-stor data-alt="web_f80_alt_chat_forslag" alt="Der KI-Chat in FODMAPP: ein Gespräch über Essen und FODMAP" width="430" height="932" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/chat_bunn.webp?v=215" srcset="../images/app/de/chat_bunn.webp?v=215 600w, ../images/app/de/chat_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="chat_bunn" data-stor alt="" width="430" height="195" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
         <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#lightbulb"/></svg></span><h3 data-i18n="web_f80_ch7h">Vorschläge für dich</h3><p data-i18n="web_f80_ch7p">Der Chat schlägt Fragen passend zu deinen Scans und Mahlzeiten vor, zum Beispiel Low-FODMAP-Alternativen zu etwas, das du gescannt hast, oder ein Rezept für etwas, das du gegessen hast.</p></div>
         <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#user"/></svg></span><h3 data-i18n="web_f80_ch8h">Kein Wiederholen nötig</h3><p data-i18n="web_f80_ch8p">Deine Antworten beim Einrichten der App fließen in den Chat ein, damit du dich nicht wiederholen musst. Der Chat gibt allgemeine FODMAP-Informationen, keine persönlichen Ratschläge.</p></div>
@@ -868,7 +680,7 @@
     <div id="tab-camera" class="tab-panel active">
       <p class="tab-desc" data-i18n="cam_sub">Richte die Kamera auf Gericht, Speisekarte, Buffet oder Kühlschrank und sieh das FODMAP-Niveau jeder Zutat, jedes Gerichts und Produkts.</p>
       <div class="fane-oppsett">
-        <!-- r210:kamera --><div class="fane-venstre"><div class="kam-valg" role="group" data-i18n-aria="web_f210_kam_valg" aria-label="Scan auswählen"><button type="button" data-vis="matrett" aria-pressed="true" data-i18n="web_f210_kam_matrett">Gericht</button><button type="button" data-vis="meny" aria-pressed="false" data-i18n="web_f210_kam_meny">Speisekarte</button><button type="button" data-vis="kjoleskap" aria-pressed="false" data-i18n="web_f210_kam_kjoleskap">Kühlschrank</button></div><!-- /r210:kamera --><div class="fane-scene"><figure class="tlf stlf" data-tlf="matrett" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAP-Bewertung eines Gerichts mit der KI-Kamera"><img src="../images/app/de/matrett_kropp.webp" srcset="../images/app/de/matrett_kropp.webp 600w, ../images/app/de/matrett_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_kropp" data-stor data-alt="web_f80_alt_matrett" alt="FODMAP-Bewertung eines Gerichts mit der KI-Kamera" width="600" height="3271" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- r210:kamera-tlf --><figure class="tlf stlf" data-tlf="meny" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Speisekartenanalyse in FODMAPP: die Gerichte mit FODMAP-Niveau und ein Text für die Bedienung"><img src="../images/app/de/meny_kropp.webp" srcset="../images/app/de/meny_kropp.webp 600w, ../images/app/de/meny_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_kropp" data-stor data-alt="web_f210_alt_meny" alt="Speisekartenanalyse in FODMAPP: die Gerichte mit FODMAP-Niveau und ein Text für die Bedienung" width="600" height="5016" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf" data-tlf="kjoleskap" data-r210 hidden style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Kühlschrankanalyse in FODMAPP: die Lebensmittel mit FODMAP-Niveau und Rezeptvorschläge"><img src="../images/app/de/kjoleskap_kropp.webp" srcset="../images/app/de/kjoleskap_kropp.webp 600w, ../images/app/de/kjoleskap_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_kropp" data-stor data-alt="web_f210_alt_kjoleskap" alt="Kühlschrankanalyse in FODMAPP: die Lebensmittel mit FODMAP-Niveau und Rezeptvorschläge" width="600" height="5487" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- /r210:kamera-tlf --></div><!-- r210:kamera-slutt --></div><!-- /r210:kamera-slutt -->
+        <!-- r210:kamera --><div class="fane-venstre"><div class="kam-valg" role="group" data-i18n-aria="web_f210_kam_valg" aria-label="Scan auswählen"><button type="button" data-vis="matrett" aria-pressed="true" data-i18n="web_f210_kam_matrett">Gericht</button><button type="button" data-vis="meny" aria-pressed="false" data-i18n="web_f210_kam_meny">Speisekarte</button><button type="button" data-vis="kjoleskap" aria-pressed="false" data-i18n="web_f210_kam_kjoleskap">Kühlschrank</button></div><!-- /r210:kamera --><div class="fane-scene"><figure class="tlf stlf" data-tlf="matrett"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAP-Bewertung eines Gerichts mit der KI-Kamera"><img src="../images/app/de/matrett_kropp.webp?v=215" srcset="../images/app/de/matrett_kropp.webp?v=215 600w, ../images/app/de/matrett_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_kropp" data-stor data-alt="web_f80_alt_matrett" alt="FODMAP-Bewertung eines Gerichts mit der KI-Kamera" width="430" height="3216" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/matrett_bunn.webp?v=215" srcset="../images/app/de/matrett_bunn.webp?v=215 600w, ../images/app/de/matrett_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_bunn" data-stor alt="" width="430" height="148" loading="lazy" decoding="async"></div><div class="tlf-glass rad" style="--rad:54"></div><div class="tlf-topp"><img src="../images/app/de/matrett_topp.webp?v=215" srcset="../images/app/de/matrett_topp.webp?v=215 600w, ../images/app/de/matrett_topp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrett_topp" data-stor alt="" width="430" height="55" loading="lazy" decoding="async"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- r210:kamera-tlf --><figure class="tlf stlf" data-tlf="meny" hidden><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Speisekartenanalyse in FODMAPP: die Gerichte mit FODMAP-Niveau und ein Text für die Bedienung"><img src="../images/app/de/meny_kropp.webp?v=215" srcset="../images/app/de/meny_kropp.webp?v=215 600w, ../images/app/de/meny_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_kropp" data-stor data-alt="web_f210_alt_meny" alt="Speisekartenanalyse in FODMAPP: die Gerichte mit FODMAP-Niveau und ein Text für die Bedienung" width="430" height="4136" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/meny_bunn.webp?v=215" srcset="../images/app/de/meny_bunn.webp?v=215 600w, ../images/app/de/meny_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_bunn" data-stor alt="" width="430" height="148" loading="lazy" decoding="async"></div><div class="tlf-glass rad" style="--rad:54"></div><div class="tlf-topp"><img src="../images/app/de/meny_topp.webp?v=215" srcset="../images/app/de/meny_topp.webp?v=215 600w, ../images/app/de/meny_topp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="meny_topp" data-stor alt="" width="430" height="55" loading="lazy" decoding="async"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf" data-tlf="kjoleskap" hidden><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Kühlschrankanalyse in FODMAPP: die Lebensmittel mit FODMAP-Niveau und Rezeptvorschläge"><img src="../images/app/de/kjoleskap_kropp.webp?v=215" srcset="../images/app/de/kjoleskap_kropp.webp?v=215 600w, ../images/app/de/kjoleskap_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_kropp" data-stor data-alt="web_f210_alt_kjoleskap" alt="Kühlschrankanalyse in FODMAPP: die Lebensmittel mit FODMAP-Niveau und Rezeptvorschläge" width="430" height="5482" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/kjoleskap_bunn.webp?v=215" srcset="../images/app/de/kjoleskap_bunn.webp?v=215 600w, ../images/app/de/kjoleskap_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_bunn" data-stor alt="" width="430" height="148" loading="lazy" decoding="async"></div><div class="tlf-glass rad" style="--rad:54"></div><div class="tlf-topp"><img src="../images/app/de/kjoleskap_topp.webp?v=215" srcset="../images/app/de/kjoleskap_topp.webp?v=215 600w, ../images/app/de/kjoleskap_topp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kjoleskap_topp" data-stor alt="" width="430" height="55" loading="lazy" decoding="async"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><!-- /r210:kamera-tlf --></div><!-- r210:kamera-slutt --></div><!-- /r210:kamera-slutt -->
       <div class="tab-grid karusell">
         <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#bowl-food"/></svg></span><h3 data-i18n="cam1h">Gericht</h3><p data-i18n="cam1p">Fotografiere deinen Teller. Der Essensscanner erkennt die Zutaten, schätzt die Mengen und zeigt, welche niedrig, moderat und hoch in FODMAP sind, mit Austauschvorschlägen für ein niedrigeres Niveau.</p></div>
         <div class="tab-card reveal reveal-d2"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#book-open-text"/></svg></span><h3 data-i18n="cam3h">Speisekarte im Restaurant</h3><p data-i18n="cam3p">Fotografiere eine Speisekarte in beliebiger Sprache. Die Gerichte erscheinen in deiner Sprache mit FODMAP-Niveau, und unter „Zum Kellner“ bekommst du einen fertigen Text in der Sprache der Karte zum Vorzeigen.</p></div>
@@ -885,7 +697,7 @@
     <div id="tab-barcode" class="tab-panel">
       <p class="tab-desc" data-i18n="man_bc_sub">Richten Sie die Kamera auf den Barcode eines Produkts und erhalten Sie in Sekunden eine FODMAP-Bewertung der Zutaten.</p>
       <div class="fane-oppsett">
-        <div class="fane-scene"><figure class="tlf stlf" data-tlf="strekkode" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAP-Bewertung eines Produkts mit dem Barcode-Scanner"><img src="../images/app/de/strekkode_kropp.webp" srcset="../images/app/de/strekkode_kropp.webp 600w, ../images/app/de/strekkode_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_kropp" data-stor data-alt="web_f80_alt_strekkode" alt="FODMAP-Bewertung eines Produkts mit dem Barcode-Scanner" width="600" height="2714" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+        <div class="fane-scene"><figure class="tlf stlf" data-tlf="strekkode"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="FODMAP-Bewertung eines Produkts mit dem Barcode-Scanner"><img src="../images/app/de/strekkode_kropp.webp?v=215" srcset="../images/app/de/strekkode_kropp.webp?v=215 600w, ../images/app/de/strekkode_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_kropp" data-stor data-alt="web_f80_alt_strekkode" alt="FODMAP-Bewertung eines Produkts mit dem Barcode-Scanner" width="430" height="2655" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/strekkode_bunn.webp?v=215" srcset="../images/app/de/strekkode_bunn.webp?v=215 600w, ../images/app/de/strekkode_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_bunn" data-stor alt="" width="430" height="148" loading="lazy" decoding="async"></div><div class="tlf-glass rad" style="--rad:54"></div><div class="tlf-topp"><img src="../images/app/de/strekkode_topp.webp?v=215" srcset="../images/app/de/strekkode_topp.webp?v=215 600w, ../images/app/de/strekkode_topp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="strekkode_topp" data-stor alt="" width="430" height="55" loading="lazy" decoding="async"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
       <div class="tab-grid karusell">
         <div class="tab-card reveal"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#globe-simple"/></svg></span><h3 data-i18n="bc1h">Über 4,4 Millionen Produkte</h3><p data-i18n="bc1p">Der Barcode-Scanner nutzt Open Food Facts – eine der weltweit größten offenen Lebensmitteldatenbanken mit über 4,4 Millionen Produkten aus Ländern auf der ganzen Welt. Egal ob Sie zu Hause sind oder ins Ausland reisen, die Chancen sind groß, dass das Produkt bereits in der Datenbank vorhanden ist.</p></div>
         <div class="tab-card reveal reveal-d1"><span class="kort-ikon"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#chart-bar"/></svg></span><h3 data-i18n="bc2h">KI-gestützte Zutattenanalyse</h3><p data-i18n="bc2p">Wenn du den Barcode scannst, holt die App die Zutatenliste der Packung und bewertet jede Zutat, mit Portionsgröße und Alternativen mit niedrigerem Niveau.</p></div>
@@ -906,7 +718,7 @@
     </div>
     <div class="dagbok-grid karusell">
       <article class="dagbok-kort reveal reveal-d1" id="dagbok-logg">
-        <div class="dagbok-scene to"><figure class="tlf stlf tlf-bak" data-tlf="toalett" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/de/toalett_topp.webp" srcset="../images/app/de/toalett_topp.webp 600w, ../images/app/de/toalett_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="toalett_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Toiletteneintrag in FODMAPP mit der Bristol-Skala"><img src="../images/app/de/toalett_kropp.webp" srcset="../images/app/de/toalett_kropp.webp 600w, ../images/app/de/toalett_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="toalett_kropp" data-stor data-alt="web_f80_alt_toalett" alt="Toiletteneintrag in FODMAPP mit der Bristol-Skala" width="600" height="1173" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf tlf-foran" data-tlf="logg" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Symptomeintrag in FODMAPP mit Schmerzen, Stress und Symptomen"><img src="../images/app/de/logg_kropp.webp" srcset="../images/app/de/logg_kropp.webp 600w, ../images/app/de/logg_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="logg_kropp" data-stor data-alt="web_f80_alt_logg" alt="Symptomeintrag in FODMAPP mit Schmerzen, Stress und Symptomen" width="600" height="1973" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+        <div class="dagbok-scene to"><figure class="tlf stlf tlf-bak" data-tlf="toalett"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Toiletteneintrag in FODMAPP mit der Bristol-Skala"><img src="../images/app/de/toalett_kropp.webp?v=215" srcset="../images/app/de/toalett_kropp.webp?v=215 600w, ../images/app/de/toalett_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="toalett_kropp" data-stor data-alt="web_f80_alt_toalett" alt="Toiletteneintrag in FODMAPP mit der Bristol-Skala" width="430" height="1173" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/toalett_bunn.webp?v=215" srcset="../images/app/de/toalett_bunn.webp?v=215 600w, ../images/app/de/toalett_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="toalett_bunn" data-stor alt="" width="430" height="124" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf tlf-foran" data-tlf="logg"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Symptomeintrag in FODMAPP mit Schmerzen, Stress und Symptomen"><img src="../images/app/de/logg_kropp.webp?v=215" srcset="../images/app/de/logg_kropp.webp?v=215 600w, ../images/app/de/logg_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="logg_kropp" data-stor data-alt="web_f80_alt_logg" alt="Symptomeintrag in FODMAPP mit Schmerzen, Stress und Symptomen" width="430" height="1788" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/logg_bunn.webp?v=215" srcset="../images/app/de/logg_bunn.webp?v=215 600w, ../images/app/de/logg_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="logg_bunn" data-stor alt="" width="430" height="124" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
         <div class="dagbok-tekst">
         <span class="dagbok-merke" data-i18n="web_f80_logg_merke">Eintragen</span>
         <h3 data-i18n="web_f80_logg_h">In ein paar Minuten erledigt</h3>
@@ -920,7 +732,7 @@
         </div>
       </article>
       <article class="dagbok-kort reveal reveal-d2" id="dagbok-smerte">
-        <div class="dagbok-scene"><figure class="tlf stlf" data-tlf="dagbok" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Das Schmerztagebuch in FODMAPP mit Schmerzdurchschnitt, Eintragsserie und Kurve"><img src="../images/app/de/dagbok_kropp.webp" srcset="../images/app/de/dagbok_kropp.webp 600w, ../images/app/de/dagbok_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="dagbok_kropp" data-stor data-alt="web_f80_alt_dagbok" alt="Das Schmerztagebuch in FODMAPP mit Schmerzdurchschnitt, Eintragsserie und Kurve" width="600" height="4288" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+        <div class="dagbok-scene"><figure class="tlf stlf" data-tlf="dagbok"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Das Tagebuch in FODMAPP mit Kalender, den Einträgen des Tages und Kurven für Schmerz und Stress"><img src="../images/app/de/dagbok_kropp.webp?v=215" srcset="../images/app/de/dagbok_kropp.webp?v=215 600w, ../images/app/de/dagbok_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="dagbok_kropp" data-stor data-alt="web_f80_alt_dagbok" alt="Das Tagebuch in FODMAPP mit Kalender, den Einträgen des Tages und Kurven für Schmerz und Stress" width="430" height="4304" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/dagbok_bunn.webp?v=215" srcset="../images/app/de/dagbok_bunn.webp?v=215 600w, ../images/app/de/dagbok_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="dagbok_bunn" data-stor alt="" width="430" height="158" loading="lazy" decoding="async"></div><div class="tlf-glass rad"></div><div class="tlf-topp"><img src="../images/app/de/dagbok_topp.webp?v=215" srcset="../images/app/de/dagbok_topp.webp?v=215 600w, ../images/app/de/dagbok_topp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="dagbok_topp" data-stor alt="" width="430" height="127" loading="lazy" decoding="async"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
         <div class="dagbok-tekst">
         <span class="dagbok-merke" data-i18n="web_f80_dagbok_merke">Schmerztagebuch</span>
         <h3 data-i18n="web_f80_dagbok_h">Dein Tagebuch auf einen Blick</h3>
@@ -933,7 +745,7 @@
         </div>
       </article>
       <article class="dagbok-kort reveal reveal-d3" id="dagbok-monster">
-        <div class="dagbok-scene"><figure class="tlf stlf" data-tlf="analyse" data-start="0.373" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt"><img src="../images/app/de/analyse_kropp.webp" srcset="../images/app/de/analyse_kropp.webp 600w, ../images/app/de/analyse_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt" width="600" height="3480" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+        <div class="dagbok-scene"><figure class="tlf stlf" data-tlf="analyse"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt"><img src="../images/app/de/analyse_kropp.webp?v=215" srcset="../images/app/de/analyse_kropp.webp?v=215 600w, ../images/app/de/analyse_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_kropp" data-stor data-alt="web_f80_alt_analyse" alt="Die KI-Analyse in FODMAPP: was am häufigsten vor Beschwerden wiederkehrt" width="430" height="4642" loading="lazy" decoding="async"></div><div class="tlf-bunn"><img src="../images/app/de/analyse_bunn.webp?v=215" srcset="../images/app/de/analyse_bunn.webp?v=215 600w, ../images/app/de/analyse_bunn_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="analyse_bunn" data-stor alt="" width="430" height="158" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
         <div class="dagbok-tekst">
         <span class="dagbok-merke" data-i18n="web_f80_monster_merke">KI-Analyse</span>
         <h3 data-i18n="web_f80_monster_h">Sieh dir deine Übersicht an</h3>
@@ -955,7 +767,7 @@
         <ul class="toalett-filtre"><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#coins"/></svg><span data-i18n="web_f80_toa_f1">Kostenlos</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#wheelchair"/></svg><span data-i18n="web_f80_toa_f2">Rollstuhl</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#baby"/></svg><span data-i18n="web_f80_toa_f3">Wickeltisch</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#clock"/></svg><span data-i18n="web_f80_toa_f4">Jetzt geöffnet</span></li><li><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#star"/></svg><span data-i18n="web_f80_toa_f5">Favoriten</span></li></ul>
         <p class="toalett-kilde"><span data-i18n="web_f80_toa_kilde_html">Toilettendaten: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende</span><span class="kilde-skille" aria-hidden="true"> · </span><span data-i18n="web_f82_kart_kilde">Karte: Google</span></p>
       </div>
-      <div class="toalett-scene"><figure class="tlf stlf" data-tlf="kart" data-start-bunn="0.2342" style="--tlf-topp:#F8F0EA"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="tlf-topp"><img src="../images/app/de/kart_topp.webp" srcset="../images/app/de/kart_topp.webp 600w, ../images/app/de/kart_topp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die Toilettenkarte in FODMAPP mit Filtern und Toiletten in der Nähe"><img src="../images/app/de/kart_kropp.webp" srcset="../images/app/de/kart_kropp.webp 600w, ../images/app/de/kart_kropp_860.webp 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_kropp" data-stor data-alt="web_f80_alt_kart" alt="Die Toilettenkarte in FODMAPP mit Filtern und Toiletten in der Nähe" width="600" height="4267" loading="lazy" decoding="async"></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+      <div class="toalett-scene"><figure class="tlf stlf" data-tlf="kart"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Die Toilettenkarte in FODMAPP mit Filtern und Toiletten in der Nähe"><img src="../images/app/de/kart_kropp.webp?v=215" srcset="../images/app/de/kart_kropp.webp?v=215 600w, ../images/app/de/kart_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="kart_kropp" data-stor data-alt="web_f80_alt_kart" alt="Die Toilettenkarte in FODMAPP mit Filtern und Toiletten in der Nähe" width="430" height="932" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
     </div>
   </div></section>
 
@@ -983,10 +795,9 @@
   <section id="demo" class="demo-section"><div class="container text-center">
     <div class="reveal"><span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#device-mobile"/></svg><span data-i18n="demo_tag">Demo</span></span><h2 class="section-title" data-i18n="demo_title">FODMAPP in Aktion sehen</h2></div>
     <!-- r82:demo -->
-    <!-- Legg en ny video i videos/demo-ny.mp4 og data-paa på .demo-valg, så vises bryteren «Animasjon / Video» (se dsl/r80_data/nettside/README.md). -->
     <div class="demo-wrapper reveal reveal-d1">
-      <div class="demo-scene"><figure class="tlf stlf demo-tlf" data-tlf="demo" data-demo style="--tlf-topp:#FBF8F3"><div class="tlf-skjerm"><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div><div class="demo-flate" role="img" data-i18n-aria="web_f82_demo_alt" aria-label="Animation von FODMAPP mit Demodaten: Start, Scan eines Wok-Gerichts und eines Ketchups, das Schmerztagebuch, die KI-Analyse, die Toilettenkarte und der KI-Chat"><div class="demo-lerret"><div class="demo-skjerm" data-s="hjem"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/de/hjem_kropp.webp" srcset="../images/app/de/hjem_kropp.webp 600w, ../images/app/de/hjem_kropp_860.webp 860w" sizes="280px" data-app-bilde="hjem_kropp" data-stor alt="" width="600" height="1965" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="matrett"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/de/matrett_kropp.webp" srcset="../images/app/de/matrett_kropp.webp 600w, ../images/app/de/matrett_kropp_860.webp 860w" sizes="280px" data-app-bilde="matrett_kropp" data-stor alt="" width="600" height="3271" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="strekkode"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/de/strekkode_kropp.webp" srcset="../images/app/de/strekkode_kropp.webp 600w, ../images/app/de/strekkode_kropp_860.webp 860w" sizes="280px" data-app-bilde="strekkode_kropp" data-stor alt="" width="600" height="2714" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="dagbok"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/de/dagbok_kropp.webp" srcset="../images/app/de/dagbok_kropp.webp 600w, ../images/app/de/dagbok_kropp_860.webp 860w" sizes="280px" data-app-bilde="dagbok_kropp" data-stor alt="" width="600" height="4288" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="analyse"><div class="demo-kropp" style="top:0px;height:878px"><img src="../images/app/de/analyse_kropp.webp" srcset="../images/app/de/analyse_kropp.webp 600w, ../images/app/de/analyse_kropp_860.webp 860w" sizes="280px" data-app-bilde="analyse_kropp" data-stor alt="" width="600" height="3480" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="kart"><div class="demo-topp"><img src="../images/app/de/kart_topp.webp" srcset="../images/app/de/kart_topp.webp 600w, ../images/app/de/kart_topp_860.webp 860w" sizes="280px" data-app-bilde="kart_topp" data-stor alt="" width="600" height="116" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:83px;height:795px"><img src="../images/app/de/kart_kropp.webp" srcset="../images/app/de/kart_kropp.webp 600w, ../images/app/de/kart_kropp_860.webp 860w" sizes="280px" data-app-bilde="kart_kropp" data-stor alt="" width="600" height="4267" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="chat"><div class="demo-topp"><img src="../images/app/de/chat_topp.webp" srcset="../images/app/de/chat_topp.webp 600w, ../images/app/de/chat_topp_860.webp 860w" sizes="280px" data-app-bilde="chat_topp" data-stor alt="" width="600" height="127" loading="lazy" decoding="async"></div><div class="demo-kropp" style="top:91px;height:681px"><img src="../images/app/de/chat_kropp.webp" srcset="../images/app/de/chat_kropp.webp 600w, ../images/app/de/chat_kropp_860.webp 860w" sizes="280px" data-app-bilde="chat_kropp" data-stor alt="" width="600" height="1026" loading="lazy" decoding="async"></div><div class="demo-bunn"><img src="../images/app/de/chat_bunn.webp" srcset="../images/app/de/chat_bunn.webp 600w, ../images/app/de/chat_bunn_860.webp 860w" sizes="280px" data-app-bilde="chat_bunn" data-stor alt="" width="600" height="148" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-trykk"></div></div></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf demo-video-tlf" hidden><div class="tlf-skjerm"><video muted playsinline controls loop preload="none" data-src="../videos/demo-ny.mp4"></video></div></figure></div>
-      <div class="demo-kontroller"><button type="button" class="demo-knapp demo-pause" aria-pressed="false" data-tekst-pause="web_f82_demo_pause" data-tekst-spill="web_f82_demo_spill"><svg class="ikon-pause" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2.5" y="2" width="3.2" height="10" rx="1"/><rect x="8.3" y="2" width="3.2" height="10" rx="1"/></svg><svg class="ikon-spill" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" style="display:none"><path d="M3.5 1.8v10.4c0 .5.6.8 1 .5l8-5.2a.6.6 0 0 0 0-1L4.5 1.3c-.4-.3-1 0-1 .5z"/></svg><span>Pause</span></button><div class="demo-valg" role="group" hidden><button type="button" aria-pressed="true" data-demo-vis="anim" data-i18n="web_f82_demo_anim">Animation</button><button type="button" aria-pressed="false" data-demo-vis="video" data-i18n="web_f82_demo_video">Video</button></div></div>
+      <div class="demo-scene"><figure class="tlf stlf demo-tlf" data-tlf="demo" data-demo><div class="tlf-skjerm"><div class="demo-flate" role="img" data-i18n-aria="web_f82_demo_alt" aria-label="Animation von FODMAPP mit Demodaten: Start, Scan eines Wok-Gerichts und eines Ketchups, das Tagebuch, die KI-Analyse und der KI-Chat"><div class="demo-lerret"><div class="demo-skjerm" data-s="hjem"><div class="demo-kropp"><img src="../images/app/de/hjem_kropp.webp?v=215" srcset="../images/app/de/hjem_kropp.webp?v=215 600w, ../images/app/de/hjem_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="hjem_kropp" data-stor alt="" width="430" height="2060" loading="lazy" decoding="async"></div><div class="demo-glass rad"></div><div class="demo-topp"><img src="../images/app/de/hjem_topp.webp?v=215" srcset="../images/app/de/hjem_topp.webp?v=215 600w, ../images/app/de/hjem_topp_860.webp?v=215 860w" sizes="280px" data-app-bilde="hjem_topp" data-stor alt="" width="430" height="121" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="matrett"><div class="demo-kropp"><img src="../images/app/de/matrett_kropp.webp?v=215" srcset="../images/app/de/matrett_kropp.webp?v=215 600w, ../images/app/de/matrett_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="matrett_kropp" data-stor alt="" width="430" height="3216" loading="lazy" decoding="async"></div><div class="demo-glass rad" style="--rad:54"></div><div class="demo-topp"><img src="../images/app/de/matrett_topp.webp?v=215" srcset="../images/app/de/matrett_topp.webp?v=215 600w, ../images/app/de/matrett_topp_860.webp?v=215 860w" sizes="280px" data-app-bilde="matrett_topp" data-stor alt="" width="430" height="55" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="strekkode"><div class="demo-kropp"><img src="../images/app/de/strekkode_kropp.webp?v=215" srcset="../images/app/de/strekkode_kropp.webp?v=215 600w, ../images/app/de/strekkode_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="strekkode_kropp" data-stor alt="" width="430" height="2655" loading="lazy" decoding="async"></div><div class="demo-glass rad" style="--rad:54"></div><div class="demo-topp"><img src="../images/app/de/strekkode_topp.webp?v=215" srcset="../images/app/de/strekkode_topp.webp?v=215 600w, ../images/app/de/strekkode_topp_860.webp?v=215 860w" sizes="280px" data-app-bilde="strekkode_topp" data-stor alt="" width="430" height="55" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="dagbok"><div class="demo-kropp"><img src="../images/app/de/dagbok_kropp.webp?v=215" srcset="../images/app/de/dagbok_kropp.webp?v=215 600w, ../images/app/de/dagbok_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="dagbok_kropp" data-stor alt="" width="430" height="4304" loading="lazy" decoding="async"></div><div class="demo-glass rad"></div><div class="demo-topp"><img src="../images/app/de/dagbok_topp.webp?v=215" srcset="../images/app/de/dagbok_topp.webp?v=215 600w, ../images/app/de/dagbok_topp_860.webp?v=215 860w" sizes="280px" data-app-bilde="dagbok_topp" data-stor alt="" width="430" height="127" loading="lazy" decoding="async"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="analyse"><div class="demo-kropp"><img src="../images/app/de/analyse_kropp.webp?v=215" srcset="../images/app/de/analyse_kropp.webp?v=215 600w, ../images/app/de/analyse_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="analyse_kropp" data-stor alt="" width="430" height="4642" loading="lazy" decoding="async"></div><div class="demo-glass"></div><div class="demo-skygge"></div></div><div class="demo-skjerm" data-s="chat"><div class="demo-kropp"><img src="../images/app/de/chat_tom.webp?v=215" srcset="../images/app/de/chat_tom.webp?v=215 600w, ../images/app/de/chat_tom_860.webp?v=215 860w" sizes="280px" data-app-bilde="chat_tom" data-stor alt="" width="430" height="932" loading="lazy" decoding="async"><img src="../images/app/de/chat_kropp.webp?v=215" srcset="../images/app/de/chat_kropp.webp?v=215 600w, ../images/app/de/chat_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="chat_kropp" data-stor alt="" width="430" height="932" loading="lazy" decoding="async" class="demo-q"><img src="../images/app/de/chat_kropp.webp?v=215" srcset="../images/app/de/chat_kropp.webp?v=215 600w, ../images/app/de/chat_kropp_860.webp?v=215 860w" sizes="280px" data-app-bilde="chat_kropp" data-stor alt="" width="430" height="932" loading="lazy" decoding="async" class="demo-a"></div><div class="demo-glass"></div><div class="demo-skygge"></div></div><div class="demo-linje"><img src="../images/app/de/linje_tom.webp?v=215" srcset="../images/app/de/linje_tom.webp?v=215 600w, ../images/app/de/linje_tom_860.webp?v=215 860w" sizes="280px" data-app-bilde="linje_tom" data-stor alt="" width="430" height="158" loading="lazy" decoding="async"><div class="demo-markoer"></div><img src="../images/app/de/hjem_bunn.webp?v=215" srcset="../images/app/de/hjem_bunn.webp?v=215 600w, ../images/app/de/hjem_bunn_860.webp?v=215 860w" sizes="280px" data-app-bilde="hjem_bunn" data-stor alt="" width="430" height="158" loading="lazy" decoding="async" data-fane="hjem"><img src="../images/app/de/dagbok_bunn.webp?v=215" srcset="../images/app/de/dagbok_bunn.webp?v=215 600w, ../images/app/de/dagbok_bunn_860.webp?v=215 860w" sizes="280px" data-app-bilde="dagbok_bunn" data-stor alt="" width="430" height="158" loading="lazy" decoding="async" data-fane="dagbok"><img src="../images/app/de/analyse_bunn.webp?v=215" srcset="../images/app/de/analyse_bunn.webp?v=215 600w, ../images/app/de/analyse_bunn_860.webp?v=215 860w" sizes="280px" data-app-bilde="analyse_bunn" data-stor alt="" width="430" height="158" loading="lazy" decoding="async" data-fane="analyse"><img src="../images/app/de/chat_bunn.webp?v=215" srcset="../images/app/de/chat_bunn.webp?v=215 600w, ../images/app/de/chat_bunn_860.webp?v=215 860w" sizes="280px" data-app-bilde="chat_bunn" data-stor alt="" width="430" height="195" loading="lazy" decoding="async" data-fane="chat"><img src="../images/app/de/chat_bunn.webp?v=215" srcset="../images/app/de/chat_bunn.webp?v=215 600w, ../images/app/de/chat_bunn_860.webp?v=215 860w" sizes="280px" data-app-bilde="chat_bunn" data-stor alt="" width="430" height="195" loading="lazy" decoding="async" class="demo-felt"></div><div class="demo-valglag"><img src="../images/app/de/skannvalg.webp?v=215" srcset="../images/app/de/skannvalg.webp?v=215 600w, ../images/app/de/skannvalg_860.webp?v=215 860w" sizes="280px" data-app-bilde="skannvalg" data-stor alt="" width="430" height="932" loading="lazy" decoding="async"></div><div class="demo-trykk"></div></div></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Im Vollbild anzeigen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
+      <div class="demo-kontroller"><button type="button" class="demo-knapp demo-pause" aria-pressed="false" data-tekst-pause="web_f82_demo_pause" data-tekst-spill="web_f82_demo_spill"><svg class="ikon-pause" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="2.5" y="2" width="3.2" height="10" rx="1"/><rect x="8.3" y="2" width="3.2" height="10" rx="1"/></svg><svg class="ikon-spill" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true" style="display:none"><path d="M3.5 1.8v10.4c0 .5.6.8 1 .5l8-5.2a.6.6 0 0 0 0-1L4.5 1.3c-.4-.3-1 0-1 .5z"/></svg><span>Pause</span></button></div>
     </div>
     <!-- /r82:demo -->
   </div></section>
@@ -1157,238 +968,11 @@
     <div class="footer-bottom"><span>© 2026 FODMAPP · Telemark Software Solutions AS</span><a href="mailto:post@fodmapp.com">post@fodmapp.com</a></div>
   </footer>
 
-  <!-- rSpraak:kjoretid --><script>var currentLang="de",T={"de":{"web_f82_rull_hint":"Scrollen für mehr","web_f82_demo_pause":"Pause","web_f82_demo_spill":"Abspielen","web_f210_karusell_kort":"Karte","web_f210_karusell_neste":"Weiter","web_f210_karusell_forrige":"Zurück"}};</script><script src="../js/spraak.js"></script><!-- /rSpraak:kjoretid -->
-  <script>/* r82:tlf */
-    // Runde 82: scroll-telefoner med helsides app-skjermbilder og fullskjerm. Kilde:
-    // dsl/r80_data/nettside/r82.js (lag_nettside_82.py limer den inn og fyller inn språklista).
-    // Bildene ligger i images/app/<kode>/<skjerm>_<del>.webp (600 px) og <skjerm>_<del>_860.webp;
-    // språk uten egen komplett mappe bruker reservemappa. Erstatter runde 80-skriptet (r80:appbilder).
-    // Del 2: demoanimasjonen (figure[data-demo], r82:demo) kan også åpnes i fullskjerm; da tegner
-    // animasjonen i kopien (window.fodmappDemo.vis/skjul).
-    var APP_BILDE_SPRAAK=["ar", "da", "de", "en", "es", "fi", "fr", "hi", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt", "ru", "sv", "th", "tr", "zh-Hans", "zh-Hant"],APP_BILDE_RESERVE="en";
-    function settAppBilder(lang){var k=APP_BILDE_SPRAAK.indexOf(lang)>=0?lang:APP_BILDE_RESERVE;var t=(typeof T==='object'&&T[lang])||{};
-      document.querySelectorAll('img[data-app-bilde]').forEach(function(img){var b='../images/app/'+k+'/'+img.getAttribute('data-app-bilde');
-        if(img.hasAttribute('data-stor')){var ss=b+'.webp 600w, '+b+'_860.webp 860w';if(img.getAttribute('srcset')!==ss)img.setAttribute('srcset',ss)}
-        if(img.getAttribute('src')!==b+'.webp')img.setAttribute('src',b+'.webp');var a=img.getAttribute('data-alt');if(a&&t[a])img.alt=t[a]});
-      document.querySelectorAll('[data-i18n-aria]').forEach(function(el){var a=t[el.getAttribute('data-i18n-aria')];if(a)el.setAttribute('aria-label',a)});
-      document.querySelectorAll('figure.stlf').forEach(function(f){var r=f.querySelector('.tlf-kropp'),i=r&&r.querySelector('img');if(i)r.setAttribute('aria-label',i.alt)});
-      var full=document.getElementById('tlfFull'),fi=full&&full.querySelector('.tlf-kropp img'),fd=full&&full.querySelector('.demo-flate');
-      if(full&&!full.hidden){if(fi)full.setAttribute('aria-label',fi.alt);else if(fd)full.setAttribute('aria-label',fd.getAttribute('aria-label')||'')}
-      if(window.fodmappDemo)window.fodmappDemo.spraak()}
-    function visFane(n){var b=document.querySelector('.feature-tab[data-fane="'+n+'"]');if(b&&typeof switchTab==='function')switchTab(n,b)}
-    (function(){if(typeof applyLang==='function'){var opprinnelig=applyLang;applyLang=function(l){opprinnelig(l);settAppBilder(l)}}settAppBilder(typeof currentLang==='string'?currentLang:'en')})();
-    (function(){
-      var KLIPP='.hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.demo-scene',STOR='(max-width:600px) 92vw, 440px';
-      var full=null,aapen=null,klon=null,forrigeFokus=null,iHistorikk=false,planlagt=false;
-      function kropp(f){return f&&f.querySelector('.tlf-kropp')}
-      function bilde(f){return f&&f.querySelector('.tlf-kropp img')}
-      function rullUten(el,y){var s=el.style.scrollBehavior;el.style.scrollBehavior='auto';el.scrollTop=y;el.style.scrollBehavior=s}
-      // Startposisjon: data-start = andel av kroppen øverst; data-start-bunn = andel av kroppen som skal stå
-      // ved underkanten av det synlige (beholderens underkant, eller telefonens i fullskjerm).
-      function startY(f,k,c){var i=bilde(f),h=i?i.offsetHeight:0,sb=parseFloat(f.getAttribute('data-start-bunn')||'0');
-        if(sb>0){var kb=k.getBoundingClientRect(),u=c?Math.min(kb.bottom,c.getBoundingClientRect().bottom):kb.bottom;return Math.max(0,sb*h-(u-kb.top))}
-        return parseFloat(f.getAttribute('data-start')||'0')*h}
-      // Hvor mye av rullefeltet som ligger under beholderens underkant (telefonen går ut av bildet),
-      // og startposisjonen (mønsteroversikten ved lista, toalettkartet med kartets underkant synlig).
-      // Hele piksler: kroppens høyde og innholdets høyde rundes slik at enden av rullefeltet er et helt tall.
-      // Ellers blir en brøkdel av en piksel igjen å rulle, og nettleseren lar ikke en ny bevegelse gå
-      // videre til siden når telefonen er rullet helt ned.
-      function tilpass(){planlagt=false;
-        document.querySelectorAll('figure.stlf').forEach(function(f){if(f.closest('#tlfFull'))return;var k=kropp(f);if(!k||!k.getClientRects().length)return;
-          k.style.flex='';var kh=k.getBoundingClientRect().height,khi=Math.floor(kh+.001);if(kh-khi>.001)k.style.flex='0 0 '+khi+'px';
-          var c=f.closest(KLIPP),s=0;if(c){s=k.getBoundingClientRect().bottom-c.getBoundingClientRect().bottom;s=s>0?Math.ceil(s+16):0}
-          var ib=bilde(f),ih=ib?ib.getBoundingClientRect().height:0;s=+(s+(Math.ceil(ih-.001)-ih)).toFixed(4);
-          if(k.style.getPropertyValue('--tlf-skjult')!==s+'px')k.style.setProperty('--tlf-skjult',s+'px');
-          var i=bilde(f),h=i?i.offsetHeight:0;
-          if(f.hasAttribute('data-startet')&&f._h&&h&&Math.abs(h-f._h)>1){var r=h/f._h;rullUten(k,k.scrollTop*r);f.setAttribute('data-startet',String(Math.round(parseFloat(f.getAttribute('data-startet'))*r)))}
-          if(h)f._h=h; // ny bredde (f.eks. snudd nettbrett): samme sted i appen, ikke samme antall piksler
-          if(!f.hasAttribute('data-startet')&&k.clientHeight>0){var y=startY(f,k,c);if(y>0)rullUten(k,y);f.setAttribute('data-startet',String(Math.round(k.scrollTop)))}})}
-      function planlegg(){if(planlagt)return;planlagt=true;requestAnimationFrame(tilpass)}
-      function fokuserbare(){return Array.prototype.filter.call(full.querySelectorAll('button,[tabindex="0"]'),function(el){return el.getClientRects().length>0})}
-      function aapne(f){full=full||document.getElementById('tlfFull');if(aapen||!full)return;
-        forrigeFokus=document.activeElement;var erDemo=f.hasAttribute('data-demo');
-        var k0=kropp(f),i0=bilde(f),andel=(k0&&i0&&i0.offsetHeight)?k0.scrollTop/i0.offsetHeight:0;
-        var urort=!k0||Math.abs(k0.scrollTop-parseFloat(f.getAttribute('data-startet')||'0'))<2; // ikke rullet: start som i appen
-        klon=f.cloneNode(true);klon.classList.remove('tlf-bak','tlf-foran');klon.removeAttribute('data-startet');
-        var vis=klon.querySelector('.tlf-vis');if(vis)vis.remove();
-        klon.querySelectorAll('img').forEach(function(i){i.setAttribute('loading','eager');if(i.hasAttribute('srcset'))i.setAttribute('sizes',STOR)});
-        var plass=full.querySelector('.tlf-full-plass');plass.innerHTML='';plass.appendChild(klon);
-        var etikett=(i0&&i0.alt)||'';if(erDemo){var fd=f.querySelector('.demo-flate');etikett=(fd&&fd.getAttribute('aria-label'))||''}
-        full.setAttribute('aria-label',etikett);full.hidden=false;document.documentElement.classList.add('tlf-full-aapen');aapen=f;
-        if(erDemo){if(window.fodmappDemo)window.fodmappDemo.vis(klon);var lk=full.querySelector('.tlf-full-lukk');if(lk)lk.focus({preventScroll:true})}
-        else{var k1=kropp(klon);k1.style.removeProperty('--tlf-skjult');k1.style.flex='';var i1=bilde(klon);rullUten(k1,urort?startY(klon,k1,null):andel*(i1?i1.offsetHeight:0));k1.focus({preventScroll:true})}
-        try{history.scrollRestoration='manual';history.pushState({tlfFull:1},'');iHistorikk=true}catch(e){iHistorikk=false}}
-      function lukk(fraTilbake){if(!aapen)return;var f=aapen;aapen=null;
-        if(klon&&klon.hasAttribute('data-demo')&&window.fodmappDemo)window.fodmappDemo.skjul(klon);
-        full.hidden=true;document.documentElement.classList.remove('tlf-full-aapen');full.querySelector('.tlf-full-plass').innerHTML='';klon=null;
-        if(iHistorikk){iHistorikk=false;if(!fraTilbake){try{history.back()}catch(e){}}}
-        var m=(forrigeFokus&&forrigeFokus!==document.body&&document.contains(forrigeFokus))?forrigeFokus:(kropp(f)||f.querySelector('.tlf-vis'));if(m&&m.focus)m.focus({preventScroll:true})}
-      window.tlfAapne=aapne;window.tlfLukk=function(){lukk(false)};
-      document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest)return;
-        if(t.closest('#tlfFull')){if(!t.closest('figure.stlf'))lukk(false);return}
-        var f=t.closest('figure.stlf');if(f){e.preventDefault();aapne(f)}});
-      document.addEventListener('keydown',function(e){if(!aapen)return;
-        if(e.key==='Escape'||e.key==='Esc'){e.preventDefault();lukk(false);return}
-        if(e.key==='Tab'){var l=fokuserbare();if(!l.length)return;var i=l.indexOf(document.activeElement);e.preventDefault();
-          l[e.shiftKey?(i<=0?l.length-1:i-1):(i<0||i>=l.length-1?0:i+1)].focus()}});
-      document.addEventListener('focusin',function(e){if(aapen&&full&&!full.contains(e.target)){var l=fokuserbare();if(l.length)l[0].focus()}});
-      window.addEventListener('popstate',function(){setTimeout(function(){try{history.scrollRestoration='auto'}catch(e){}},50);if(aapen){iHistorikk=false;lukk(true)}});
-      // Musehjul: når en liten telefon er rullet til enden (eller toppen), går hjulet videre til siden med
-      // en gang, også midt i en bevegelse (nettleseren holder ellers bevegelsen låst til telefonen).
-      // Ikke i fullskjerm (der stopper telefonen ved enden).
-      function hjul(e){var k=e.currentTarget;if(e.ctrlKey||k.closest('#tlfFull'))return;var dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?innerHeight:1);
-        if(!dy||Math.abs(e.deltaX)>Math.abs(dy))return;var maks=k.scrollHeight-k.clientHeight;
-        if(dy>0?k.scrollTop>=maks-1:k.scrollTop<=1){e.preventDefault();window.scrollBy({top:dy,left:0,behavior:'instant'})}}
-      document.querySelectorAll('figure.stlf .tlf-kropp').forEach(function(k){k.addEventListener('wheel',hjul,{passive:false})});
-      // Klippebeholderne skal aldri rulle (r82.css: overflow:clip). Reserve for nettlesere uten clip: når en
-      // telefonkropp eller ⤢ får tastaturfokus, setter vi beholderen tilbake, så telefonen beholder toppen.
-      document.querySelectorAll(KLIPP).forEach(function(c){c.addEventListener('scroll',function(){if(c.scrollTop||c.scrollLeft){c.scrollTop=0;c.scrollLeft=0}})});
-      if('ResizeObserver' in window){var ro=new ResizeObserver(planlegg);document.querySelectorAll('figure.stlf .tlf-kropp').forEach(function(k){ro.observe(k)});document.querySelectorAll(KLIPP).forEach(function(c){ro.observe(c)})}
-      window.addEventListener('resize',planlegg);window.addEventListener('load',planlegg);
-      if(document.fonts&&document.fonts.ready)document.fonts.ready.then(planlegg);
-      planlegg();
-    })();
-    // Runde 89 (Fredrik 5. okt): hint om at bildet i telefonen kan scrolles. En liten merkelapp midt på hver
-    // scroll-telefon (ikke demoen, ikke fullskjerm-kopien) som forsvinner når brukeren ruller, drar eller trykker
-    // i den telefonen. Bare brukerhandlinger teller: startposisjonene (data-start) settes med scrollTop.
-    (function(){
-      var N="web_f82_rull_hint";  // doble anførselstegn: lag_nettside_82.py sjekker at nøkkelen brukes
-      function tekst(){var l=typeof currentLang==='string'?currentLang:'nb',t=(typeof T==='object'&&(T[l]||T.nb))||{};return t[N]||'Scroll for å se mer'}
-      var PIL='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v11M4.8 5.7 8 2.5l3.2 3.2M4.8 10.3 8 13.5l3.2-3.2"/></svg>';
-      document.querySelectorAll('figure.stlf').forEach(function(f){
-        if(f.closest('#tlfFull')||f.hasAttribute('data-demo'))return;
-        var s=f.querySelector('.tlf-skjerm'),k=f.querySelector('.tlf-kropp');if(!s||!k||s.querySelector('.tlf-rull-hint'))return;
-        var h=document.createElement('span');h.className='tlf-rull-hint';h.setAttribute('aria-hidden','true');
-        h.innerHTML=PIL+'<span data-i18n="'+N+'"></span>';h.lastChild.textContent=tekst();s.appendChild(h);
-        function skjul(){h.classList.add('skjult')}
-        ['wheel','touchstart','pointerdown','keydown'].forEach(function(ev){k.addEventListener(ev,skjul,{passive:true,once:true})});
-        f.addEventListener('click',skjul);
-      });
-    })();
-  </script>
-  <script>/* r82:demo */
-    // Runde 82 del 2: demoanimasjon av appen i «Se FODMAPP i aksjon» (erstatter den gamle demovideoen). Kilde:
-    // dsl/r80_data/nettside/r82_demo.js (lag_nettside_82.py limer den inn og fyller inn KONF).
-    // Lett, skriptet JS/CSS-animasjon av helsidesbildene (images/app/<kode>/<skjerm>_<del>.webp) i samme
-    // telefonramme med statuslinje som de andre telefonene: Hjem -> trykk på woken (matrettsresultatet)
-    // -> tilbake -> trykk på ketchupen (strekkoderesultatet) -> smertedagbok -> mønsteroversikt ->
-    // toalettkart -> AI-chat, og i løkke (ca. 40 s). Står stille når seksjonen ikke er synlig, når fanen
-    // er skjult og ved prefers-reduced-motion (da vises et stillbilde; «Spill av» starter den likevel).
-    // Pauseknappen under telefonen (WCAG 2.2.2). Telefonen kan åpnes i fullskjerm som de andre (r82.js
-    // kaller fodmappDemo.vis/skjul med kopien). Finnes videos/demo-ny.mp4 (fetch HEAD), vises bryteren
-    // «Animasjon / Video», og videoen spilles i en telefon nr. 2 på samme sted.
-    // Koordinatene i MANUS er appens logiske px (430 bred; appflaten er 878 høy, under statuslinja).
-    // 20. okt 2026 (2.1.0): «Dagens skanninger» har woken øverst (y 632) og ketchupen under (702) når Hjem
-    // er rullet til bunnen (530); analysen rulles til «Går oftest igjen før plager» (900).
-    (function(){
-      var KONF={"video": "../videos/demo-ny.mp4", "skjermer": {"hjem": {"farge": "#FBF8F3", "topp": 0, "kropp": 1408.0, "bunn": 0}, "matrett": {"farge": "#F8F0EA", "topp": 0, "kropp": 2344.0, "bunn": 0}, "strekkode": {"farge": "#F8F0EA", "topp": 0, "kropp": 1945.0, "bunn": 0}, "dagbok": {"farge": "#F8F0EA", "topp": 0, "kropp": 3073.0, "bunn": 0}, "analyse": {"farge": "#F8F0EA", "topp": 0, "kropp": 2494.0, "bunn": 0}, "kart": {"farge": "#F8F0EA", "topp": 83.0, "kropp": 3058.33, "bunn": 0}, "chat": {"farge": "#F8F0EA", "topp": 91.0, "kropp": 735.0, "bunn": 106.0}}};
-      var fig=document.querySelector('figure[data-demo]');if(!fig)return;
-      var B=430,H=878,S=KONF.skjermer;
-      // [handling, ...]: vis <skjerm> <y> | vent <s> | rull <s> <y> | trykk <x> <y> | inn <skjerm> <y> | ut | tone <skjerm> <y>
-      var MANUS=[
-        ['vis','hjem',0],['vent',1.2],['rull',2.2,760],['vent',.4],
-        ['trykk',215,632],['inn','matrett',0],['vent',1.5],['rull',2.2,640],['vent',1.6],['ut'],
-        ['vent',.3],['trykk',215,702],['inn','strekkode',0],['vent',1.4],['rull',2.0,560],['vent',1.4],['ut'],
-        ['rull',1.1,300],['trykk',314,132],['inn','dagbok',0],['vent',.9],['rull',1.8,600],['vent',1.2],['ut'],
-        ['rull',.7,420],['trykk',215,576],['inn','analyse',0],['vent',.8],['rull',2.2,900],['vent',2.0],['ut'],
-        ['trykk',314,431],['inn','kart',0],['vent',1.0],['rull',1.8,560],['vent',1.6],['ut'],
-        ['trykk',115,431],['inn','chat',0],['vent',2.2],['tone','hjem',0]];
-      var VAR={trykk:.55,inn:.45,ut:.4,tone:.7};
-      function maksY(s){var k=S[s];return Math.max(0,k.kropp-(H-k.topp-k.bunn))}
-      function kopi(st){return st.map(function(e){return {s:e.s,y:e.y}})}
-      // Segmenter med starttid, varighet og tilstanden før (stabelen av skjermer)
-      var SEG=[],T0=0,stabel=[];
-      MANUS.forEach(function(m){var g={h:m[0],t0:T0,d:0,foer:kopi(stabel),m:m};
-        if(m[0]==='vis'){stabel=[{s:m[1],y:Math.min(m[2],maksY(m[1]))}]}
-        else if(m[0]==='vent'){g.d=m[1]}
-        else if(m[0]==='rull'){g.d=m[1];g.fra=stabel[stabel.length-1].y;g.til=Math.min(m[2],maksY(stabel[stabel.length-1].s));stabel[stabel.length-1].y=g.til}
-        else if(m[0]==='trykk'){g.d=VAR.trykk}
-        else if(m[0]==='inn'){g.d=VAR.inn;stabel.push({s:m[1],y:Math.min(m[2],maksY(m[1]))})}
-        else if(m[0]==='ut'){g.d=VAR.ut;stabel.pop()}
-        else if(m[0]==='tone'){g.d=VAR.tone;stabel=[{s:m[1],y:m[2]}]}
-        g.etter=kopi(stabel);T0+=g.d;SEG.push(g)});
-      var TOT=T0,STILL=0;
-      for(var i=0;i<SEG.length;i++){if(SEG[i].h==='inn'&&SEG[i].m[1]==='matrett'){STILL=SEG[i].t0+SEG[i].d+.6;break}}
-      function myk(p){return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2}       // inn og ut
-      function ut3(p){return 1-Math.pow(1-p,3)}
-      function tilstand(t){var g=SEG[SEG.length-1];for(var i=0;i<SEG.length;i++){if(t<SEG[i].t0+SEG[i].d||(SEG[i].d===0&&t<=SEG[i].t0)){g=SEG[i];break}}
-        var p=g.d?Math.min(1,Math.max(0,(t-g.t0)/g.d)):1,st={stabel:kopi(g.foer.length?g.foer:g.etter),o:null,ring:null};
-        if(g.h==='vis'){st.stabel=kopi(g.etter)}
-        else if(g.h==='rull'){st.stabel[st.stabel.length-1].y=g.fra+(g.til-g.fra)*myk(p)}
-        else if(g.h==='trykk'){st.ring={x:g.m[1],y:g.m[2],p:p}}
-        else if(g.h==='inn'){st.stabel=kopi(g.etter);st.o={h:'inn',p:ut3(p)}}
-        else if(g.h==='ut'){st.o={h:'ut',p:myk(p)}}
-        else if(g.h==='tone'){st.o={h:'tone',p:p,til:kopi(g.etter)}}
-        else if(g.h==='vent'){}
-        return st}
-      // Instanser: telefonen på siden, og kopien i fullskjerm
-      var inst=[];
-      function lagInstans(f){var i={f:f,flate:f.querySelector('.demo-flate'),lerret:f.querySelector('.demo-lerret'),ring:f.querySelector('.demo-trykk'),sk:{}};
-        f.querySelectorAll('.demo-skjerm').forEach(function(el){i.sk[el.getAttribute('data-s')]={el:el,img:el.querySelector('.demo-kropp img'),skygge:el.querySelector('.demo-skygge')}});
-        skaler(i);if('ResizeObserver' in window){i.ro=new ResizeObserver(function(){skaler(i)});i.ro.observe(i.flate)}return i}
-      function skaler(i){var w=i.flate.clientWidth;if(w)i.lerret.style.setProperty('--demo-k',String(w/B))}
-      function sett(e,x,y,z,o){e.el.style.visibility='visible';e.el.style.transform='translate3d('+x.toFixed(2)+'px,0,0)';e.el.style.zIndex=z;e.el.style.opacity=o;
-        if(e.img)e.img.style.transform='translate3d(0,'+(-y).toFixed(2)+'px,0)'}
-      function tegnI(i,st){var vist={},topp=st.stabel[st.stabel.length-1],under=st.stabel[st.stabel.length-2],farge=S[topp.s].farge;
-        Object.keys(i.sk).forEach(function(n){i.sk[n].skygge.style.opacity=0});
-        if(st.o&&st.o.h==='inn'){var p=st.o.p;sett(i.sk[topp.s],B*(1-p),topp.y,2,1);vist[topp.s]=1;
-          if(under){sett(i.sk[under.s],-.28*B*p,under.y,1,1);i.sk[under.s].skygge.style.opacity=(.12*p).toFixed(3);vist[under.s]=1;if(p<.5)farge=S[under.s].farge}}
-        else if(st.o&&st.o.h==='ut'){var q=st.o.p;sett(i.sk[topp.s],B*q,topp.y,2,1);vist[topp.s]=1;
-          if(under){sett(i.sk[under.s],-.28*B*(1-q),under.y,1,1);i.sk[under.s].skygge.style.opacity=(.12*(1-q)).toFixed(3);vist[under.s]=1;if(q>=.5)farge=S[under.s].farge}}
-        else if(st.o&&st.o.h==='tone'){var ny=st.o.til[0];sett(i.sk[topp.s],0,topp.y,1,1);vist[topp.s]=1;
-          if(ny.s!==topp.s){sett(i.sk[ny.s],0,ny.y,2,st.o.p.toFixed(3));vist[ny.s]=1}else{i.sk[topp.s].img.style.transform='translate3d(0,'+(-(topp.y*(1-st.o.p)+ny.y*st.o.p)).toFixed(2)+'px,0)'}
-          if(st.o.p>=.5)farge=S[ny.s].farge}
-        else{sett(i.sk[topp.s],0,topp.y,1,1);vist[topp.s]=1}
-        Object.keys(i.sk).forEach(function(n){if(!vist[n])i.sk[n].el.style.visibility='hidden'});
-        if(i.f.style.getPropertyValue('--tlf-topp')!==farge)i.f.style.setProperty('--tlf-topp',farge);
-        var r=i.ring;if(st.ring){var p2=st.ring.p,o=p2<.18?p2/.18:Math.max(0,1-(p2-.18)/.82);r.style.left=st.ring.x+'px';r.style.top=st.ring.y+'px';
-          r.style.transform='scale('+(.55+.7*p2).toFixed(3)+')';r.style.opacity=(.95*o).toFixed(3)}else if(r.style.opacity!=='0')r.style.opacity='0'}
-      var t=0,siste=null,spiller=false,raf=0,synlig=false,fullAapen=false,brukerPause=false,brukerStart=false,video=false;
-      function tegn(){var st=tilstand(t);inst.forEach(function(i){tegnI(i,st)})}
-      function ramme(ts){if(siste!==null)t=(t+Math.min(.1,(ts-siste)/1000))%TOT;siste=ts;tegn();raf=requestAnimationFrame(ramme)}
-      var mq=window.matchMedia?matchMedia('(prefers-reduced-motion: reduce)'):null;
-      function redusert(){return !!(mq&&mq.matches)}
-      var knapp=document.querySelector('.demo-pause');
-      function tekst(k,s){var l=(typeof currentLang==='string'&&typeof T==='object'&&T[currentLang])||{};return l[k]||s}
-      function oppdaterKnapp(){if(!knapp)return;var sp=knapp.querySelector('span'),k=spiller?knapp.getAttribute('data-tekst-pause'):knapp.getAttribute('data-tekst-spill');
-        sp.textContent=tekst(k,spiller?'Pause':'Spill av');knapp.setAttribute('aria-pressed',spiller?'false':'true');
-        knapp.querySelector('.ikon-pause').style.display=spiller?'':'none';knapp.querySelector('.ikon-spill').style.display=spiller?'none':''}
-      function oppdater(){var skal=!video&&!brukerPause&&(!redusert()||brukerStart)&&!document.hidden&&(synlig||fullAapen);
-        if(skal&&!spiller){spiller=true;siste=null;raf=requestAnimationFrame(ramme)}
-        else if(!skal&&spiller){spiller=false;cancelAnimationFrame(raf)}
-        fig.setAttribute('data-spiller',spiller?'1':'0');oppdaterKnapp()}
-      inst.push(lagInstans(fig));
-      if(redusert())t=STILL;
-      tegn();
-      if(knapp)knapp.addEventListener('click',function(){if(spiller){brukerPause=true}else{brukerPause=false;if(redusert())brukerStart=true}oppdater()});
-      if(mq){var lytt=function(){if(redusert()&&!brukerStart){t=STILL;tegn()}oppdater()};if(mq.addEventListener)mq.addEventListener('change',lytt);else if(mq.addListener)mq.addListener(lytt)}
-      document.addEventListener('visibilitychange',oppdater);
-      if('IntersectionObserver' in window){new IntersectionObserver(function(e){synlig=e[e.length-1].isIntersecting;oppdater()},{threshold:.2}).observe(fig)}else{synlig=true;oppdater()}
-      // Ny video (valgfri): bryteren vises bare hvis videos/demo-ny.mp4 finnes
-      var valg=document.querySelector('.demo-valg'),vt=document.querySelector('.demo-video-tlf'),ve=vt&&vt.querySelector('video'),sjekket=false;
-      function sjekkVideo(){if(sjekket||!valg||!ve||!window.fetch||!valg.hasAttribute('data-paa'))return;sjekket=true;
-        fetch(KONF.video,{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)valg.hidden=false}).catch(function(){})}
-      function velg(v){video=v==='video';valg.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-demo-vis')===v?'true':'false')});
-        fig.hidden=video;vt.hidden=!video;if(knapp)knapp.hidden=video;
-        if(video){if(!ve.getAttribute('src'))ve.setAttribute('src',ve.getAttribute('data-src'));var pr=ve.play();if(pr&&pr.catch)pr.catch(function(){})}else{ve.pause()}
-        oppdater()}
-      if(valg){valg.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-demo-vis]');if(b)velg(b.getAttribute('data-demo-vis'))});
-        if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){io.disconnect();sjekkVideo()}},{rootMargin:'600px 0px'});io.observe(fig)}else sjekkVideo()}
-      window.fodmappDemo={
-        vis:function(k){inst.push(lagInstans(k));fullAapen=true;tegn();oppdater()},
-        skjul:function(k){inst=inst.filter(function(i){if(i.f===k){if(i.ro)i.ro.disconnect();return false}return true});fullAapen=false;oppdater()},
-        spraak:oppdaterKnapp,
-        tid:function(){return t},spiller:function(){return spiller},varighet:TOT,still:STILL,
-        sett:function(x){t=((+x||0)%TOT+TOT)%TOT;tegn()},   // for kontroll og forhåndsvisning
-        pause:function(){brukerPause=true;oppdater()}};
-      oppdaterKnapp();
-    })();
-  </script>
+  <!-- rSpraak:kjoretid --><script>var currentLang="de",T={"de":{"web_f82_rull_hint":"Scrollen für mehr","web_f82_demo_pause":"Pause","web_f82_demo_spill":"Abspielen","web_f210_karusell_kort":"Karte","web_f210_karusell_neste":"Weiter","web_f210_karusell_forrige":"Zurück"}};</script><script src="../js/spraak.js?v=215"></script><!-- /rSpraak:kjoretid -->
+  <script src="../js/app-skjermer.js?v=215"></script><script src="../js/tlf.js?v=215"></script><script src="../js/demo.js?v=215"></script>
   <script>
+    function visFane(n){var b=document.querySelector('.feature-tab[data-fane="'+n+'"]');if(b)switchTab(n,b)}
     function switchTab(name,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.feature-tab').forEach(b=>b.classList.remove('active'));document.getElementById('tab-'+name).classList.add('active');btn.classList.add('active');document.querySelectorAll('.feature-tab').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)))}
-    // Lightbox
-    function openFullscreen(img){document.getElementById('lightbox-img').src=img.src;document.getElementById('lightbox').style.display='flex'}
-    function closeFullscreen(){document.getElementById('lightbox').style.display='none'}
     // FAQ
     document.querySelectorAll('.faq-item').forEach(item=>{item.addEventListener('click',()=>{document.querySelectorAll('.faq-item').forEach(i=>{if(i!==item)i.classList.remove('active')});item.classList.toggle('active')})});
     // Scroll reveal. threshold MUST stay 0: it is the ratio of the visible area
@@ -1446,8 +1030,8 @@
       });
     })();
   </script>
-  <script src="../js/r210.js"></script>
-  <script src="../js/insta.js"></script>
-<script src="../js/puss.js"></script>
+  <script src="../js/r210.js?v=215"></script>
+  <script src="../js/insta.js?v=215"></script>
+<script src="../js/puss.js?v=215"></script>
 </body>
 </html>

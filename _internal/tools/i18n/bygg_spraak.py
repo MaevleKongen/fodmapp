@@ -33,6 +33,11 @@ SIDER = ['index.html', 'manual.html', 'about.html', 'delete.html', 'privacypolic
 # Skal det på, gjør det som et eget, målt valg: sett True, bygg, kjør kontroll_nettleser.mjs med --auto.
 AUTO_SPRAAK = False
 
+# Står bak alle CSS-, JS- og appbildeadressene og delingsbildet (?v=215). Øk den når innholdet i en slik fil endres: filene har
+# samme navn og ligger 4 timer i mellomlager hos Cloudflare og i nettleseren, og HTML-en bare 10 minutter. Da slipper gammelt og
+# nytt å blandes. Dette er det eneste stedet den settes (lag_bilder.py i fodmapp-repoet leser den herfra).
+VERSJON = '215'
+
 # App Store-land og Play (hl, gl) per språk. Alle er sjekket mot itunes.apple.com/lookup (resultCount 1) 2. nov 2026.
 LAND = {
     'id': ('id', 'id', 'ID'), 'da': ('dk', 'da', 'DK'), 'de': ('de', 'de', 'DE'), 'es': ('es', 'es', 'ES'),
@@ -255,11 +260,26 @@ def finn_slutt(m, navn, start):
     raise SystemExit(f'fant ikke sluttag for <{navn}> ved {start}')
 
 
-def app_bilde_mappe(kode, html_tekst):
-    m = re.search(r'APP_BILDE_SPRAAK=(\[[^\]]*\]),APP_BILDE_RESERVE="([^"]+)"', html_tekst)
-    if not m:
-        return None
-    return kode if kode in json.loads(m.group(1)) else m.group(2)
+def versjoner(s):
+    """Setter ?v=VERSJON på egne CSS- og JS-filer, appbildene og delingsbildet. f(f(x)) = f(x). Logo, ikoner og Instagram-bildene
+    står uten: de byttes ikke på samme navn."""
+    v = r'(?:\?v=[\w.-]*)?'
+    s = re.sub(r'((?:href|src)="(?:\.\./)?(?:css|js)/[\w.-]+\.(?:css|js))' + v + '"', rf'\g<1>?v={VERSJON}"', s)
+    s = re.sub(r'(images/app/[\w-]+/[\w-]+\.webp)' + v, rf'\g<1>?v={VERSJON}', s)
+    return re.sub(r'(images/og[\w/-]*\.(?:png|jpg))' + v, rf'\g<1>?v={VERSJON}', s)
+
+
+def app_bilde_mappe(kode):
+    """Språkene med egne appskjermer er nøklene i js/app-skjermer.js (lages av lag_bilder.py); de andre får engelsk."""
+    global APP_SKJERMER
+    if APP_SKJERMER is None:
+        s = (ROT / 'js' / 'app-skjermer.js').read_text(encoding='utf-8')
+        start = 'window.FODMAPP_SKJERMER='
+        APP_SKJERMER = set(json.loads(s[s.index(start) + len(start):].strip().rstrip(';')))
+    return kode if kode in APP_SKJERMER else 'en'
+
+
+APP_SKJERMER = None
 
 
 def bilde_attrs(attrs, mappe):
@@ -277,7 +297,7 @@ def gjengi(s, kode, t, bare_attr=False):
     bare_attr: rotsiden. Der står den engelske teksten fra før, bare attributtene må fylles inn."""
     tt = t[kode]
     m = maskert(s)
-    mappe = app_bilde_mappe(kode, s)
+    mappe = app_bilde_mappe(kode)
     biter = []  # (start, slutt, ny)
     for tagg in TAGG.finditer(m):
         navn, a0 = tagg.group(1), tagg.group(2)
@@ -316,7 +336,7 @@ def gjengi(s, kode, t, bare_attr=False):
 
 
 def tlf_etikett(s):
-    """Telefonenes aria-label er bildets alt-tekst (settAppBilder gjør det samme når siden kjører)."""
+    """Telefonenes aria-label er bildets alt-tekst."""
     def en(m):
         i = re.search(r'''<img\b[^>]*?\salt="([^"]*)"''', s[m.end():m.end() + 600])
         return m.group(1) + (i.group(1) if i else m.group(2)) + m.group(3)
@@ -341,11 +361,6 @@ def rens_rot(s, side, langs, t):
     """Rotsiden, engelsk: bytter hode, språkvelger og skript, teksten røres ikke. f(f(x)) = f(x)."""
     nl = '\r\n' if '\r\n' in s else '\n'
     s = re.sub(r'<html\b[^>]*>', '<html lang="en" dir="ltr">', s, count=1)
-    # Interne merknader i kildekoden skal ikke gjenta det gamle videoslagordet på 23 språksider (roboter leser kildekoden).
-    s = s.replace('(videos/demo.mp4, «EAT WITHOUT PAIN», MDR)', '(videos/demo.mp4)').replace('videos/demo.mp4 med «EAT WITHOUT PAIN», som', 'videos/demo.mp4, som')
-    # Den gamle videoen er slettet (rStjerner, 3. nov 2026): kommentarene skal ikke peke på den.
-    s = s.replace('Den gamle demovideoen (videos/demo.mp4) er skjult i runde 82; fila er ikke slettet. ', '')
-    s = re.sub(r'\(erstatter den gamle demovideoen\r?\n\s*// videos/demo\.mp4, som er skjult; fila er ikke slettet\)', '(erstatter den gamle demovideoen)', s)
     s = gjengi(s, 'en', t, bare_attr=True)
     # Hodet: enten markørene fra forrige bygg, eller de gamle canonical/hreflang-linjene.
     if HODE_A in s:
@@ -380,7 +395,7 @@ def rens_rot(s, side, langs, t):
                        lambda m: m.group(1) + json_ld('en', side, t, langs) + m.group(2), s, count=1, flags=re.S)
         if n != 1:
             raise SystemExit('index.html: fant ikke strukturerte data')
-    return anmeldelser(s, 'en')
+    return versjoner(anmeldelser(s, 'en'))
 
 
 def sett_meta(s, attributt, navn, verdi):
@@ -424,19 +439,13 @@ def spraakside(rot, kode, side, langs, t):
         if n != 1:
             raise SystemExit(f'{kode}/{side}: fant ikke strukturerte data')
     s = anmeldelser(s, kode)
-    return til_undermappe(s, kode, side)
+    return versjoner(til_undermappe(s, kode, side))
 
 
 def til_undermappe(s, kode, side):
     """Siden ligger én mappe ned: stier til filer må starte med ../. Lenker mellom sidene er relative og blir i språket."""
     s = re.sub(r'''((?:src|href|data-src|poster)=")((?:images|css|js|videos|rapport)/)''', r'\1../\2', s)
     s = re.sub(r'(srcset=")([^"]*)"', lambda m: m.group(1) + re.sub(r'(^|,\s*)(images/)', r'\1../\2', m.group(2)) + '"', s)
-    # Skriptene bygger to stier selv
-    n1 = s.count("'images/app/'")
-    s = s.replace("'images/app/'", "'../images/app/'")
-    s = s.replace('"video": "videos/demo-ny.mp4"', '"video": "../videos/demo-ny.mp4"')
-    if side == 'index.html' and n1 != 1:
-        raise SystemExit(f'{kode}: ventet én \'images/app/\' i skriptet, fant {n1}')
     # /xx/ er den kanoniske adressen, ikke /xx/index.html
     s = s.replace('href="index.html#', 'href="./#').replace('href="index.html"', 'href="./"')
     if re.search(r'''(?<!\.\./)(?<![\w/.:-])(?:images|videos|rapport)/[\w./-]+\.(?:png|webp|jpe?g|mp4|pdf|svg)''', maskert(s)):

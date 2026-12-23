@@ -1,0 +1,149 @@
+/* Telefonene på forsiden (2.1.5). Ligger etter css/r210.css og før css/puss.css.
+   Rammen er en vanlig telefon: skjermen er 430 x 932 logiske px, og --p er én slik px. Alle mål inne i skjermen er
+   de samme tallene som i appkoden (lib/fodmapp/design). Bredden på telefonen settes med --tlf-w (--sw og --hw per sted).
+   Lagene i skjermen, nedenfra: .tlf-kropp (ruller, hele skjermen) · .tlf-bunn (bunnlinja, gjennomsiktig rundt) ·
+   .tlf-status med glasset som kommer når det rulles (--glass 0–1, js/tlf.js) · .tlf-topp (raden i glasset) · klokka.
+   Hele telefonen vises alle steder, også bunnlinja. HTML-en til telefonene lages av lag_bilder.py (se README der). */
+
+.tlf{--tlf-w:250px;--p:calc(var(--tlf-w)*.94/430);position:relative;flex:0 0 auto;width:var(--tlf-w);margin:0;padding:calc(var(--tlf-w)*.03);background:#1B211D;border-radius:calc(var(--tlf-w)*.165);box-shadow:0 2px 6px rgba(20,30,24,.14),0 26px 54px -18px rgba(20,40,28,.42),inset 0 0 0 1.5px rgba(255,255,255,.10);cursor:zoom-in}
+.tlf-skjerm{position:relative;isolation:isolate;overflow:hidden;height:calc(var(--p)*932);border-radius:calc(var(--tlf-w)*.135);background:#F7F5F0}
+.tlf-skjerm::before{content:'';position:absolute;z-index:6;top:calc(var(--p)*11);left:50%;width:calc(var(--p)*126);height:calc(var(--p)*33);transform:translateX(-50%);background:#1B211D;border-radius:999px;pointer-events:none}
+.tlf-skjerm img{display:block;width:100%;height:auto;-webkit-user-drag:none;user-select:none}
+
+.tlf-kropp{position:absolute;inset:0;z-index:1;overflow-x:hidden;overflow-y:auto;overscroll-behavior:auto;scroll-behavior:smooth;touch-action:pan-y;scrollbar-width:none;outline:none}
+.tlf-kropp::-webkit-scrollbar{display:none}
+.tlf-kropp:focus-visible{box-shadow:inset 0 0 0 3px var(--green)}
+.tlf-bunn{position:absolute;z-index:2;left:0;right:0;bottom:0;pointer-events:none}
+.tlf-topp{position:absolute;z-index:4;left:0;right:0;top:0;pointer-events:none;opacity:var(--glass,0)}
+
+/* Statuslinja er gjennomsiktig. Glasset bak: FdGlass (74 % dekkevne, blur 22, metning 1,7, kant 1 px). */
+.tlf-status{position:absolute;z-index:5;left:0;right:0;top:0;height:calc(var(--p)*54);display:grid;grid-template-columns:minmax(0,1fr) calc(var(--p)*142) minmax(0,1fr);align-items:center;padding:calc(var(--p)*5.5) calc(var(--p)*20) 0;color:#1C1C1C;font:600 calc(var(--p)*21.5)/1 -apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI','DM Sans',system-ui,sans-serif;letter-spacing:-.01em;font-variant-numeric:tabular-nums;direction:ltr;user-select:none;pointer-events:none;transition:color .2s}
+.lys .tlf-status{color:#fff}
+.tlf-glass{position:absolute;z-index:3;left:0;right:0;top:0;height:calc(var(--p)*54);background:#F7F5F0;opacity:var(--glass,0);pointer-events:none;border-radius:calc(var(--tlf-w)*.135) calc(var(--tlf-w)*.135) 0 0}
+.tlf-glass.rad{height:calc(var(--p)*var(--rad,100));background:none;-webkit-backdrop-filter:blur(calc(var(--p)*22)) saturate(1.7);backdrop-filter:blur(calc(var(--p)*22)) saturate(1.7)} /* fargen og kanten ligger i raden (_topp), her er bare uskarpheten. Uten rad: siden er kuttet under statuslinja, som i appen */
+.stlf:not(.rullet) .tlf-glass{display:none}
+.tlf-klokke{grid-column:1;justify-self:center}
+.tlf-ikoner{grid-column:3;justify-self:center;display:flex;align-items:center;gap:calc(var(--p)*6.4)}
+.tlf-ikoner svg{display:block;height:calc(var(--p)*16.5);width:auto}
+.tlf-ikoner .tlf-batteri{height:calc(var(--p)*19)}
+
+/* Forstørr-knappen i hjørnet av telefonen (åpner fullskjerm) */
+.tlf-vis{--ute:calc(var(--tlf-w)*-.03);position:absolute;z-index:4;top:var(--ute);right:var(--ute);width:32px;height:32px;padding:0;border:1px solid rgba(229,225,218,.95);border-radius:50%;background:rgba(255,255,255,.94);color:var(--green-dark);display:flex;align-items:center;justify-content:center;cursor:zoom-in;box-shadow:0 4px 12px rgba(28,28,28,.16);opacity:.9;transition:opacity .2s,transform .2s var(--ease)}
+.tlf-vis svg{width:15px;height:15px;display:block}
+.tlf-vis:focus-visible{opacity:1;outline:3px solid var(--green);outline-offset:2px}
+/* Telefonparet i helten: knappene på hver sin ytterside (i RTL står den første til høyre) */
+.helt-tlf .tlf:first-child .tlf-vis,[dir=rtl] .helt-tlf .tlf:last-child .tlf-vis{right:auto;left:var(--ute)}
+[dir=rtl] .helt-tlf .tlf:first-child .tlf-vis{right:var(--ute);left:auto}
+
+/* «Scroll for å se mer»: forsvinner når man ruller, drar eller trykker i telefonen */
+.tlf-rull-hint{position:absolute;z-index:7;left:50%;top:calc(var(--p)*366);transform:translateX(-50%);display:inline-flex;align-items:center;gap:.4em;padding:.42em .85em .42em .62em;border-radius:999px;background:rgba(27,33,29,.8);color:#fff;font:600 clamp(11px,calc(var(--p)*23),14px)/1.2 'DM Sans',system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap;pointer-events:none;box-shadow:0 6px 18px rgba(20,25,21,.25);transition:opacity .45s ease,transform .45s ease}
+.tlf-rull-hint svg{width:1.15em;height:1.15em;flex:none;animation:tlfRullPil 1.6s ease-in-out infinite}
+.tlf-rull-hint.skjult{opacity:0;transform:translate(-50%,6px)}
+.tlf-full .tlf-rull-hint,.helt-tlf .tlf:last-child .tlf-rull-hint,.dagbok-scene.to .tlf-bak .tlf-rull-hint{display:none}
+@keyframes tlfRullPil{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+
+/* ── Stedene telefonene står. Beholderne kan aldri rulle selv (tastaturfokus): overflow:clip ── */
+.hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.demo-scene{overflow:hidden;overflow:clip}
+
+.hero-visual{min-height:0}
+.helt-tlf{--hw:min(250px,40vw);position:relative;z-index:1;display:flex;justify-content:center;align-items:flex-start;width:100%;height:calc(var(--hw)*2.21)}
+.helt-tlf .tlf{--tlf-w:var(--hw);transition:scale .5s var(--ease)}
+.helt-tlf .tlf:first-child{rotate:-5deg;translate:14px 0;z-index:2;animation:float 7s ease-in-out infinite}
+.helt-tlf .tlf:last-child{rotate:4deg;translate:-14px calc(var(--hw)*.11);animation:float 7s ease-in-out infinite 1.6s}
+.helt-tlf .tlf:hover{scale:1.03;z-index:5}
+[dir=rtl] .helt-tlf .tlf:first-child{rotate:5deg;translate:-14px 0}
+[dir=rtl] .helt-tlf .tlf:last-child{rotate:-4deg;translate:14px calc(var(--hw)*.11)}
+
+/* Merkelappene i helten ligger over bunnlinja, ikke oppå den */
+.hero-visual .chip-db{bottom:27%}
+.hero-visual .chip-lang{bottom:36%}
+
+.fane-scene,.dagbok-scene,.toalett-scene,.demo-scene{--pt:1.8rem;position:relative;display:flex;justify-content:center;align-items:flex-start;padding:var(--pt) 0}
+.fane-scene .tlf,.dagbok-scene .tlf,.toalett-scene .tlf,.demo-scene .tlf{--tlf-w:var(--sw)}
+.fane-scene,.demo-scene{border:1px solid var(--border);border-radius:var(--radius);background:radial-gradient(circle at 50% 40%,rgba(107,175,125,.20),transparent 62%),linear-gradient(180deg,var(--green-light) 0%,#F5F9F6 100%)}
+.fane-scene{--sw:250px;position:sticky;top:100px}
+.dagbok-scene{--sw:224px;height:calc(var(--pt)*2 + var(--sw)*2.0974);border-bottom:1px solid var(--border);background:radial-gradient(circle at 50% 40%,rgba(107,175,125,.20),transparent 62%),linear-gradient(180deg,var(--green-light) 0%,#F5F9F6 100%)}
+.dagbok-kort:nth-child(2) .dagbok-scene{background:radial-gradient(circle at 50% 40%,rgba(200,133,92,.18),transparent 62%),linear-gradient(180deg,var(--terra-light) 0%,#FDF7F2 100%)}
+/* To skrå telefoner: bredden følger kortet (cqw), så den fremste aldri går ut over kortkanten. Høyden på kortet er som de andre. */
+.dagbok-kort{container-type:inline-size}
+.dagbok-scene.to{--to:min(var(--sw),60cqw);align-items:center}
+.dagbok-scene.to .tlf-bak{--tlf-w:calc(var(--to)*.87);position:absolute;top:50%;left:calc(50% - var(--to)*.17);translate:0 calc(-50% + var(--to)*.085);rotate:4deg}
+.dagbok-scene.to .tlf-foran{--tlf-w:calc(var(--to)*.973);translate:-27% 0;rotate:-3deg;z-index:1}
+.toalett-scene{--sw:250px;--pt:2.6rem}
+
+/* ── Demoen (js/demo.js): samme ramme, der .demo-flate fyller skjermen ── */
+.demo-wrapper{flex-direction:column;align-items:center;gap:1rem}
+.demo-scene{--sw:280px;--pt:2rem;width:min(100%,440px)}
+.demo-flate{position:absolute;inset:0;z-index:1;overflow:hidden}
+.demo-lerret{position:absolute;left:0;top:0;width:430px;height:932px;transform-origin:0 0;transform:scale(var(--demo-k,.6))}
+.demo-lerret img{position:absolute;left:0;top:0;width:430px;max-width:none;height:auto;cursor:inherit}
+.demo-skjerm{position:absolute;inset:0;overflow:hidden;visibility:hidden;background:#F7F5F0;will-change:transform,opacity}
+.demo-skjerm[data-s="matrett"],.demo-skjerm[data-s="strekkode"]{background:#FBF8F3}
+.demo-kropp{position:absolute;left:0;top:0;width:430px;will-change:transform}
+.demo-glass{position:absolute;left:0;right:0;top:0;height:54px;background:#F7F5F0}
+.demo-glass.rad{height:calc(var(--rad,100)*1px);background:none;-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7)}
+.demo-topp{position:absolute;left:0;top:0;width:430px}
+.demo-skygge{position:absolute;inset:0;background:#141C17;opacity:0;pointer-events:none}
+.demo-linje{position:absolute;left:0;bottom:0;width:430px;height:932px;z-index:5;pointer-events:none;isolation:isolate}
+.demo-linje img{top:auto;bottom:0}
+.demo-markoer{position:absolute;opacity:0;border-radius:28px;background:linear-gradient(180deg,#F7FAF8,#E3EEE6);box-shadow:0 0 0 1px rgba(31,66,48,.07),0 4px 10px -4px rgba(31,66,48,.4),inset 0 -2px 0 rgba(31,66,48,.08);mix-blend-mode:multiply;will-change:transform}
+.demo-valglag{position:absolute;inset:0;z-index:6;opacity:0;visibility:hidden}
+.demo-trykk{position:absolute;left:0;top:0;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:3px solid rgba(45,90,61,.85);background:rgba(107,175,125,.28);opacity:0;pointer-events:none;z-index:7}
+.demo-kontroller{display:flex;justify-content:center}
+.demo-knapp{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 1rem;border:1px solid var(--border);border-radius:2rem;background:var(--white);color:var(--green-dark);font:600 .86rem/1.2 'DM Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.demo-knapp:hover{border-color:var(--green-glow,#6BAF7D)}
+.demo-knapp:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.demo-knapp svg{width:14px;height:14px;display:block}
+
+/* ── Fullskjerm: samme telefon, så stor som det er plass til ── */
+html.tlf-full-aapen,html.tlf-full-aapen body{overflow:hidden}
+.tlf-full{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:58px 12px 14px;overscroll-behavior:contain}
+.tlf-full[hidden]{display:none}
+.tlf-full-bak{position:absolute;inset:0;background:rgba(10,14,11,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);touch-action:none;animation:tlfFade .25s ease}
+.tlf-full-plass{position:relative;z-index:1;display:flex;justify-content:center}
+.tlf-full .tlf{--ledig:72px;--tlf-w:min(calc((100vh - var(--ledig))/2.0974),calc(100vw - 24px),470px);cursor:default;box-shadow:0 40px 120px rgba(0,0,0,.55),inset 0 0 0 1.5px rgba(255,255,255,.14);animation:tlfInn .3s var(--ease)}
+@supports(height:100dvh){.tlf-full .tlf{--tlf-w:min(calc((100dvh - var(--ledig))/2.0974),calc(100vw - 24px),470px)}}
+.tlf-full .tlf-kropp{overscroll-behavior:contain}
+.tlf-full-lukk{position:absolute;z-index:2;top:8px;right:12px;width:44px;height:44px;border:none;border-radius:50%;background:rgba(255,255,255,.96);color:#1C1C1C;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .2s var(--ease)}
+.tlf-full-lukk:hover{transform:scale(1.06)}
+.tlf-full-lukk:focus-visible{outline:3px solid var(--green-glow,#6BAF7D);outline-offset:3px}
+.tlf-full-lukk svg{width:20px;height:20px}
+@keyframes tlfFade{from{opacity:0}to{opacity:1}}
+@keyframes tlfInn{from{opacity:0;transform:scale(.96) translateY(12px)}to{opacity:1;transform:none}}
+@media(min-width:700px){
+  .tlf-full{padding:24px}
+  .tlf-full .tlf{--ledig:48px}
+  .tlf-full-lukk{top:20px;right:24px;width:48px;height:48px}
+}
+
+@media(hover:hover){.stlf:hover .tlf-vis,.tlf-vis:hover{opacity:1;transform:scale(1.08)}}
+/* Berøringsskjerm: telefonene stjeler ikke rullingen. Et trykk åpner bildet i fullskjerm, og der kan man rulle i det. */
+@media(hover:none) and (pointer:coarse){
+  .stlf .tlf-kropp{overflow:hidden;touch-action:auto}
+  .tlf-full .stlf .tlf-kropp{overflow-x:hidden;overflow-y:auto;touch-action:pan-y}
+  .tlf-rull-hint{display:none}
+}
+@media(max-width:900px){
+  .fane-scene{--sw:226px;--pt:1.5rem;position:relative;top:auto}
+  .toalett-scene{--sw:224px;--pt:1.5rem;padding-bottom:2.2rem}
+  /* Knappen sitter på hjørnet av rammen, som på PC, så den ikke dekker noe på skjermen. Trykkflaten er 46 px (::after). Bare én synlig knapp per telefonpar */
+  .tlf-vis{--ute:-14px;width:36px;height:36px;border:0;opacity:1;background:rgba(255,255,255,.96);box-shadow:0 2px 6px rgba(20,40,28,.2),0 8px 20px -4px rgba(20,40,28,.4)}
+  .tlf-vis::after{content:"";position:absolute;inset:-5px;border-radius:50%}
+  /* Helten fyller bredden: der sitter knappen på hjørnet inn mot den andre telefonen, ellers går den ut av skjermen */
+  .helt-tlf .tlf-vis{--ute:-17px}
+  .helt-tlf .tlf:first-child .tlf-vis{left:auto;right:var(--ute)}
+  [dir=rtl] .helt-tlf .tlf:first-child .tlf-vis{right:auto;left:var(--ute)}
+  .helt-tlf .tlf:last-child .tlf-vis,.dagbok-scene.to .tlf-bak .tlf-vis{--ute:4px}   /* vises bare ved tastaturfokus: innenfor rammen, ellers klippes den */
+  .helt-tlf .tlf:last-child .tlf-vis:not(:focus-visible),.dagbok-scene.to .tlf-bak .tlf-vis:not(:focus-visible){opacity:0;pointer-events:none}
+}
+@media(max-width:768px){.helt-tlf .tlf{animation:none!important}}
+@media(max-width:600px){
+  .dagbok-scene{--sw:200px;--pt:1.6rem}
+  .hero-visual{padding-bottom:1.6rem}
+  .demo-scene{--sw:236px;--pt:1.6rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .tlf-kropp{scroll-behavior:auto}
+  .tlf-full-bak,.tlf-full .tlf,.tlf-rull-hint svg{animation:none}
+  .tlf-status,.tlf-rull-hint{transition:none}
+}
