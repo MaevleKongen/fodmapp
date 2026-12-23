@@ -356,8 +356,8 @@
     /* Telefonene: css/tlf.css */
     .chip-lang{top:auto;bottom:9%;left:-9%;right:auto}
 
-    /* Funksjoner: åtte kort, fire kolonner */
-    .features-grid.f80{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+    /* Funksjoner: ni kort, tre kolonner */
+    .features-grid.f80{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
     .features-grid.f80 .feature-card{display:flex;flex-direction:column;padding:2rem 1.55rem 1.6rem}
     .features-grid.f80 .feature-card h3{font-size:1.1rem}
     .features-grid.f80 .feature-card p{font-size:.9rem;line-height:1.7}
@@ -419,8 +419,8 @@
     .nav-bar .logo{flex-shrink:0}
     @media(min-width:769px) and (max-width:900px){nav,.btn-nav{display:none}.btn-mobile-download,.hamburger{display:flex}}
     @media(min-width:901px) and (max-width:1100px){nav a{padding:.4rem .5rem;font-size:.85rem}nav a[href="about.html"],nav a[href="manual.html"]{display:none}}
+    @media(max-width:1000px){.features-grid.f80{gap:1rem}.features-grid.f80 .feature-card{padding:1.6rem 1.2rem 1.3rem}}
     @media(max-width:1120px){
-      .features-grid.f80{grid-template-columns:repeat(2,minmax(0,1fr))}
       .fane-oppsett .tab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
     @media(max-width:1000px){
@@ -602,31 +602,37 @@
         <p data-i18n="f1p">Få svar om lavFODMAP-mat, oppskrifter og ukemenyer. Chatten foreslår spørsmål ut fra skanningene og måltidene dine.</p>
         <a class="feature-link" href="#features-detail" onclick="visFane('chat')" data-i18n="web_f80_lenke_chat">Se chatten</a>
       </div>
-      <div class="feature-card reveal reveal-d4">
+      <div class="feature-card reveal reveal-d1">
+        <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+        <h3 data-i18n="web_215_nae_navn">Næring og mål</h3>
+        <p data-i18n="web_215_nae_kort_p">Se kalorier, protein, karbohydrater, fett og fiber i maten du skanner, og følg dine egne mål. Valgfritt: slås på i Innstillinger.</p>
+        <a class="feature-link" href="#naering" data-i18n="web_215_nae_lenke">Se Næring og mål</a>
+      </div>
+      <div class="feature-card reveal reveal-d2">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
         <h3 data-i18n="web_f80_f_toalett_h">Toalettkart</h3>
         <p data-i18n="web_f80_f_toalett_p">Finn toaletter i nærheten, filtrer på gratis, rullestol, stellerom og åpent nå, og lagre favorittene dine. Toalettdata fra OpenStreetMap.</p>
         <a class="feature-link" href="#toalettkart" data-i18n="web_f80_lenke_toalett">Se toalettkartet</a>
       </div>
-      <div class="feature-card reveal reveal-d1">
+      <div class="feature-card reveal reveal-d3">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17.5" rx="2"/><path d="M9 3.5v2h6v-2"/><path d="M9 11h6"/><path d="M9 15h4"/></svg></div>
         <h3 data-i18n="web_f80_f_logg_h">Logging</h3>
         <p data-i18n="web_f80_f_logg_p">Logg symptomer med smerte fra 0 til 10 og stress, toalettbesøk med Bristol-skalaen og måltidene dine. Det tar bare et par minutter.</p>
         <a class="feature-link" href="#dagbok" data-i18n="web_f80_lenke_logg">Se loggingen</a>
       </div>
-      <div class="feature-card reveal reveal-d2">
+      <div class="feature-card reveal reveal-d1">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></svg></div>
         <h3 data-i18n="web_f80_f_dagbok_h">Dagbok</h3>
         <p data-i18n="web_f80_f_dagbok_p">Se smerte og stress per uke, måned eller år, med kurver, smertekalender og antall dager på rad du har logget.</p>
         <a class="feature-link" href="#dagbok" data-i18n="web_f80_lenke_dagbok">Se dagboken</a>
       </div>
-      <div class="feature-card reveal reveal-d3">
+      <div class="feature-card reveal reveal-d2">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3.5-3.5 3 3L19 8"/></svg></div>
         <h3 data-i18n="web_f80_f_monster_h">AI-analyse</h3>
         <p data-i18n="web_f80_f_monster_p">AI-analysen gir et sammendrag av loggene dine, og appen teller hva som oftest går igjen før plager.</p>
         <a class="feature-link" href="#dagbok" data-i18n="web_f80_lenke_monster">Se AI-analysen</a>
       </div>
-      <div class="feature-card reveal reveal-d4">
+      <div class="feature-card reveal reveal-d3">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
         <h3 data-i18n="web_f80_f_rapport_h">Symptom- og matrapport</h3>
         <p data-i18n="web_f80_f_rapport_p">Lag en PDF-rapport av dine egne registreringer, klar til å dele, skrive ut eller lagre.</p>
@@ -758,6 +764,21 @@
         <a class="feature-link" href="#rapport" data-i18n="web_f80_monster_lenke">Del symptom- og matrapporten</a>
         </div>
       </article>
+    </div>
+    <div class="toalett-panel naering-panel reveal" id="naering">
+      <div class="toalett-tekst">
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#target"/></svg><span data-i18n="web_215_nae_navn">Næring og mål</span></span>
+        <h2 class="section-title" data-i18n="web_215_nae_title">Se <em>næringen</em> i maten</h2>
+        <p data-i18n="web_215_nae_p">Vil du følge med på mer enn FODMAP, kan appen også vise næringen i maten du skanner. Det er valgfritt, og du slår det på i Innstillinger.</p>
+        <ul class="dagbok-liste">
+          <li data-i18n="web_215_nae_l1">Kalorier, protein, karbohydrater, fett og fiber på varer du skanner, og anslag fra AI på retter</li>
+          <li data-i18n="web_215_nae_l2">Egne mål per dag: velg hva du vil følge, og om målet er minst eller høyst</li>
+          <li data-i18n="web_215_nae_l3">Dagen i dag og de siste 7 dagene i samme oversikt</li>
+          <li data-i18n="web_215_nae_l4">Hvor mange av måltidene som er ultraprosesserte, altså sterkt bearbeidet mat med ingredienser du sjelden har på kjøkkenet</li>
+        </ul>
+        <p class="toalett-kilde" data-i18n="web_215_nae_note">Bryterne ligger under «Visning» i Innstillinger: «Næring og mål» og «Ultraprosessert og tilsetningsstoffer». Tallene for varer kommer fra Open Food Facts.</p>
+      </div>
+      <div class="naering-scene"><figure class="tlf stlf tlf-v" data-tlf="naeringsmaal"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="«Mine næringsmål» i FODMAPP, der du setter egne mål per dag"><img src="../images/app/nb/naeringsmaal_kropp.webp?v=215" srcset="../images/app/nb/naeringsmaal_kropp.webp?v=215 600w, ../images/app/nb/naeringsmaal_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="naeringsmaal_kropp" data-stor data-alt="web_215_alt_naeringsmaal" alt="«Mine næringsmål» i FODMAPP, der du setter egne mål per dag" width="430" height="932" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Vis i fullskjerm"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf tlf-h" data-tlf="matrettnaering"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Næring i en matrett i FODMAPP, anslått av AI ut fra bildet"><img src="../images/app/nb/matrettnaering_kropp.webp?v=215" srcset="../images/app/nb/matrettnaering_kropp.webp?v=215 600w, ../images/app/nb/matrettnaering_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrettnaering_kropp" data-stor data-alt="web_215_alt_matrettnaering" alt="Næring i en matrett i FODMAPP, anslått av AI ut fra bildet" width="430" height="932" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Vis i fullskjerm"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf tlf-m" data-tlf="naering"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="Siden «Næring og mål» i FODMAPP med kalorier, protein, karbohydrater, fett og fiber for i dag"><img src="../images/app/nb/naering_kropp.webp?v=215" srcset="../images/app/nb/naering_kropp.webp?v=215 600w, ../images/app/nb/naering_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="naering_kropp" data-stor data-alt="web_215_alt_naering" alt="Siden «Næring og mål» i FODMAPP med kalorier, protein, karbohydrater, fett og fiber for i dag" width="430" height="2270" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="Vis i fullskjerm"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
     </div>
     <div class="toalett-panel reveal" id="toalettkart">
       <div class="toalett-tekst">

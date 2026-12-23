@@ -48,7 +48,7 @@
     var dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?innerHeight:1);
     if(dy>0?k.scrollTop>=k.scrollHeight-k.clientHeight-1:k.scrollTop<=1){e.preventDefault();window.scrollBy({top:dy,left:0,behavior:'instant'})}},{passive:false})});
   // Reserve for nettlesere uten overflow:clip: beholderen skal ikke flytte seg når noe i telefonen får fokus.
-  d.querySelectorAll('.hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.demo-scene').forEach(function(c){c.addEventListener('scroll',function(){if(c.scrollTop||c.scrollLeft){c.scrollTop=0;c.scrollLeft=0}})});
+  d.querySelectorAll('.hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.naering-scene,.demo-scene').forEach(function(c){c.addEventListener('scroll',function(){if(c.scrollTop||c.scrollLeft){c.scrollTop=0;c.scrollLeft=0}})});
 
   // ── Fullskjerm ──
   var full=d.getElementById('tlfFull'),aapen=null,klon=null,forrige=null,iHistorikk=false;

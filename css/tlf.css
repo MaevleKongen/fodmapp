@@ -39,11 +39,11 @@
 .tlf-rull-hint{position:absolute;z-index:7;left:50%;top:calc(var(--p)*366);transform:translateX(-50%);display:inline-flex;align-items:center;gap:.4em;padding:.42em .85em .42em .62em;border-radius:999px;background:rgba(27,33,29,.8);color:#fff;font:600 clamp(11px,calc(var(--p)*23),14px)/1.2 'DM Sans',system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap;pointer-events:none;box-shadow:0 6px 18px rgba(20,25,21,.25);transition:opacity .45s ease,transform .45s ease}
 .tlf-rull-hint svg{width:1.15em;height:1.15em;flex:none;animation:tlfRullPil 1.6s ease-in-out infinite}
 .tlf-rull-hint.skjult{opacity:0;transform:translate(-50%,6px)}
-.tlf-full .tlf-rull-hint,.helt-tlf .tlf:last-child .tlf-rull-hint,.dagbok-scene.to .tlf-bak .tlf-rull-hint{display:none}
+.tlf-full .tlf-rull-hint,.helt-tlf .tlf:last-child .tlf-rull-hint,.dagbok-scene.to .tlf-bak .tlf-rull-hint,.naering-scene .tlf:not(.tlf-m) .tlf-rull-hint{display:none}
 @keyframes tlfRullPil{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
 
 /* ── Stedene telefonene står. Beholderne kan aldri rulle selv (tastaturfokus): overflow:clip ── */
-.hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.demo-scene{overflow:hidden;overflow:clip}
+.hero-wrap,.fane-scene,.dagbok-scene,.toalett-scene,.naering-scene,.demo-scene{overflow:hidden;overflow:clip}
 
 .hero-visual{min-height:0}
 .helt-tlf{--hw:min(250px,40vw);position:relative;z-index:1;display:flex;justify-content:center;align-items:flex-start;width:100%;height:calc(var(--hw)*2.21)}
@@ -70,6 +70,30 @@
 .dagbok-scene.to .tlf-bak{--tlf-w:calc(var(--to)*.87);position:absolute;top:50%;left:calc(50% - var(--to)*.17);translate:0 calc(-50% + var(--to)*.085);rotate:4deg}
 .dagbok-scene.to .tlf-foran{--tlf-w:calc(var(--to)*.973);translate:-27% 0;rotate:-3deg;z-index:1}
 .toalett-scene{--sw:250px;--pt:2.6rem}
+
+/* ── Næring og mål: panelet er som toalettkartets, speilvendt på PC. Tre telefoner i vifte, næringssiden foran ── */
+.naering-panel{margin-bottom:1.5rem}
+.naering-panel::before{right:auto;left:-160px;top:-60px;background:radial-gradient(circle,rgba(200,133,92,.15),transparent 68%)}
+.naering-panel .dagbok-liste{margin:0 0 1.5rem;max-width:34rem;text-align:start}
+.naering-scene{--sw:min(232px,34.6cqw);--pt:3rem;position:relative;display:flex;justify-content:center;align-items:center;padding:var(--pt) 0 4.4rem;container-type:inline-size}
+.naering-scene .tlf{--tlf-w:var(--sw)}
+.naering-scene .tlf-m{z-index:2}
+.naering-scene .tlf-v,.naering-scene .tlf-h{--ut:min(calc(var(--sw)*.9),calc(50cqw - var(--sw)*.505));--tlf-w:calc(var(--sw)*.9);position:absolute;top:50%;left:calc(50% - var(--tlf-w)/2);z-index:1}
+.naering-scene .tlf-v{translate:calc(var(--ut)*-1) -48%;rotate:-3deg}
+.naering-scene .tlf-h{translate:var(--ut) -48%;rotate:3deg}
+.naering-scene .tlf-v .tlf-vis{right:auto;left:var(--ute)}
+.naering-scene .tlf-rull-hint{top:calc(var(--p)*842)}   /* nederst, så den ikke dekker tallene */
+[dir=rtl] .naering-panel::before{left:auto;right:-160px}
+@media(min-width:901px){
+  .naering-panel{grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);align-items:center}
+  .naering-panel .naering-scene{order:-1;margin-inline:-4.4rem -2rem;padding-inline:2rem}   /* luft på sidene, så skyggene ikke klippes */
+}
+@media(max-width:900px){
+  .naering-scene{--sw:224px;--pt:1.5rem;padding-bottom:2.4rem;margin:0 -1.6rem}
+  .naering-panel .dagbok-liste{margin-inline:auto}
+}
+@media(max-width:760px){.naering-scene{margin:0 -1.25rem}}
+@media(max-width:600px){.naering-scene{--sw:196px}}
 
 /* ── Demoen (js/demo.js): samme ramme, der .demo-flate fyller skjermen ── */
 .demo-wrapper{flex-direction:column;align-items:center;gap:1rem}
@@ -133,8 +157,8 @@ html.tlf-full-aapen,html.tlf-full-aapen body{overflow:hidden}
   .helt-tlf .tlf-vis{--ute:-17px}
   .helt-tlf .tlf:first-child .tlf-vis{left:auto;right:var(--ute)}
   [dir=rtl] .helt-tlf .tlf:first-child .tlf-vis{right:auto;left:var(--ute)}
-  .helt-tlf .tlf:last-child .tlf-vis,.dagbok-scene.to .tlf-bak .tlf-vis{--ute:4px}   /* vises bare ved tastaturfokus: innenfor rammen, ellers klippes den */
-  .helt-tlf .tlf:last-child .tlf-vis:not(:focus-visible),.dagbok-scene.to .tlf-bak .tlf-vis:not(:focus-visible){opacity:0;pointer-events:none}
+  .helt-tlf .tlf:last-child .tlf-vis,.dagbok-scene.to .tlf-bak .tlf-vis,.naering-scene .tlf:not(.tlf-m) .tlf-vis{--ute:4px}   /* vises bare ved tastaturfokus: innenfor rammen, ellers klippes den */
+  .helt-tlf .tlf:last-child .tlf-vis:not(:focus-visible),.dagbok-scene.to .tlf-bak .tlf-vis:not(:focus-visible),.naering-scene .tlf:not(.tlf-m) .tlf-vis:not(:focus-visible){opacity:0;pointer-events:none}
 }
 @media(max-width:768px){.helt-tlf .tlf{animation:none!important}}
 @media(max-width:600px){

@@ -356,8 +356,8 @@
     /* Telefonene: css/tlf.css */
     .chip-lang{top:auto;bottom:9%;left:-9%;right:auto}
 
-    /* Funksjoner: åtte kort, fire kolonner */
-    .features-grid.f80{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+    /* Funksjoner: ni kort, tre kolonner */
+    .features-grid.f80{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
     .features-grid.f80 .feature-card{display:flex;flex-direction:column;padding:2rem 1.55rem 1.6rem}
     .features-grid.f80 .feature-card h3{font-size:1.1rem}
     .features-grid.f80 .feature-card p{font-size:.9rem;line-height:1.7}
@@ -419,8 +419,8 @@
     .nav-bar .logo{flex-shrink:0}
     @media(min-width:769px) and (max-width:900px){nav,.btn-nav{display:none}.btn-mobile-download,.hamburger{display:flex}}
     @media(min-width:901px) and (max-width:1100px){nav a{padding:.4rem .5rem;font-size:.85rem}nav a[href="about.html"],nav a[href="manual.html"]{display:none}}
+    @media(max-width:1000px){.features-grid.f80{gap:1rem}.features-grid.f80 .feature-card{padding:1.6rem 1.2rem 1.3rem}}
     @media(max-width:1120px){
-      .features-grid.f80{grid-template-columns:repeat(2,minmax(0,1fr))}
       .fane-oppsett .tab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
     @media(max-width:1000px){
@@ -602,31 +602,37 @@
         <p data-i18n="f1p">احصل على إجابات عن أطعمة low FODMAP والوصفات وقوائم الطعام الأسبوعية. تقترح الدردشة أسئلة بناءً على عمليات المسح ووجباتك.</p>
         <a class="feature-link" href="#features-detail" onclick="visFane('chat')" data-i18n="web_f80_lenke_chat">اطّلع على الدردشة</a>
       </div>
-      <div class="feature-card reveal reveal-d4">
+      <div class="feature-card reveal reveal-d1">
+        <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+        <h3 data-i18n="web_215_nae_navn">التغذية والأهداف</h3>
+        <p data-i18n="web_215_nae_kort_p">اطّلع على السعرات والبروتين والكربوهيدرات والدهون والألياف في الطعام الذي تمسحه، وتابع أهدافك الخاصة. اختياري: تفعّله من «إعدادات».</p>
+        <a class="feature-link" href="#naering" data-i18n="web_215_nae_lenke">اطّلع على التغذية والأهداف</a>
+      </div>
+      <div class="feature-card reveal reveal-d2">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
         <h3 data-i18n="web_f80_f_toalett_h">خريطة دورات المياه</h3>
         <p data-i18n="web_f80_f_toalett_p">اعثر على دورات المياه القريبة، وصفِّ النتائج: مجانية، للكراسي المتحركة، فيها طاولة لتغيير الحفاضات، مفتوحة الآن، واحفظ مفضلاتك. بيانات دورات المياه من OpenStreetMap.</p>
         <a class="feature-link" href="#toalettkart" data-i18n="web_f80_lenke_toalett">اطّلع على خريطة دورات المياه</a>
       </div>
-      <div class="feature-card reveal reveal-d1">
+      <div class="feature-card reveal reveal-d3">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17.5" rx="2"/><path d="M9 3.5v2h6v-2"/><path d="M9 11h6"/><path d="M9 15h4"/></svg></div>
         <h3 data-i18n="web_f80_f_logg_h">التسجيل</h3>
         <p data-i18n="web_f80_f_logg_p">سجّل الأعراض مع الألم من 0 إلى 10 والتوتر، وزيارات الحمام مع مقياس Bristol، ووجباتك. لا يستغرق الأمر سوى دقيقتين.</p>
         <a class="feature-link" href="#dagbok" data-i18n="web_f80_lenke_logg">اطّلع على التسجيل</a>
       </div>
-      <div class="feature-card reveal reveal-d2">
+      <div class="feature-card reveal reveal-d1">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></svg></div>
         <h3 data-i18n="web_f80_f_dagbok_h">اليوميات</h3>
         <p data-i18n="web_f80_f_dagbok_p">اطّلع على الألم والتوتر أسبوعيًا أو شهريًا أو سنويًا، مع منحنيات وتقويم للألم وعدد أيام التسجيل المتتالية.</p>
         <a class="feature-link" href="#dagbok" data-i18n="web_f80_lenke_dagbok">اطّلع على اليوميات</a>
       </div>
-      <div class="feature-card reveal reveal-d3">
+      <div class="feature-card reveal reveal-d2">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l3.5-3.5 3 3L19 8"/></svg></div>
         <h3 data-i18n="web_f80_f_monster_h">تحليل الذكاء الاصطناعي</h3>
         <p data-i18n="web_f80_f_monster_p">يقدّم «تحليل الذكاء الاصطناعي» ملخصًا لسجلاتك، ويعدّ التطبيق ما يتكرر أكثر قبل الأعراض.</p>
         <a class="feature-link" href="#dagbok" data-i18n="web_f80_lenke_monster">اطّلع على تحليل الذكاء الاصطناعي</a>
       </div>
-      <div class="feature-card reveal reveal-d4">
+      <div class="feature-card reveal reveal-d3">
         <div class="feature-medallion"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
         <h3 data-i18n="web_f80_f_rapport_h">تقرير الأعراض والطعام</h3>
         <p data-i18n="web_f80_f_rapport_p">أنشئ تقرير PDF من تسجيلاتك الخاصة، جاهزًا للمشاركة أو الطباعة أو الحفظ.</p>
@@ -758,6 +764,21 @@
         <a class="feature-link" href="#rapport" data-i18n="web_f80_monster_lenke">شارك تقرير الأعراض والطعام</a>
         </div>
       </article>
+    </div>
+    <div class="toalett-panel naering-panel reveal" id="naering">
+      <div class="toalett-tekst">
+        <span class="section-tag"><svg class="ik" aria-hidden="true" focusable="false"><use href="../images/ikoner.svg#target"/></svg><span data-i18n="web_215_nae_navn">التغذية والأهداف</span></span>
+        <h2 class="section-title" data-i18n="web_215_nae_title">اطّلع على <em>القيمة الغذائية</em> لطعامك</h2>
+        <p data-i18n="web_215_nae_p">هل تريد متابعة ما هو أكثر من FODMAP؟ يمكن للتطبيق أيضًا عرض القيمة الغذائية للطعام الذي تمسحه. هذا اختياري، وتفعّله من «إعدادات».</p>
+        <ul class="dagbok-liste">
+          <li data-i18n="web_215_nae_l1">السعرات والبروتين والكربوهيدرات والدهون والألياف في المنتجات التي تمسحها، وتقديرات الذكاء الاصطناعي للأطباق</li>
+          <li data-i18n="web_215_nae_l2">أهدافك اليومية الخاصة: اختر ما تريد متابعته، وما إذا كان الهدف حدًّا أدنى أو حدًّا أقصى</li>
+          <li data-i18n="web_215_nae_l3">اليوم وآخر 7 أيام في نظرة واحدة</li>
+          <li data-i18n="web_215_nae_l4">كم وجبة من وجباتك فائقة المعالجة، أي طعام معالَج بدرجة كبيرة يحتوي على مكونات نادرًا ما توجد في مطبخك</li>
+        </ul>
+        <p class="toalett-kilde" data-i18n="web_215_nae_note">تجد المفتاحين ضمن «العرض» في «إعدادات»: «التغذية والأهداف» و«فائقة المعالجة والمواد المضافة». أرقام المنتجات من Open Food Facts.</p>
+      </div>
+      <div class="naering-scene"><figure class="tlf stlf tlf-v" data-tlf="naeringsmaal"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="«أهدافي الغذائية» في FODMAPP، حيث تحدد أهدافك اليومية الخاصة"><img src="../images/app/ar/naeringsmaal_kropp.webp?v=215" srcset="../images/app/ar/naeringsmaal_kropp.webp?v=215 600w, ../images/app/ar/naeringsmaal_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="naeringsmaal_kropp" data-stor data-alt="web_215_alt_naeringsmaal" alt="«أهدافي الغذائية» في FODMAPP، حيث تحدد أهدافك اليومية الخاصة" width="430" height="932" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf tlf-h" data-tlf="matrettnaering"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="القيمة الغذائية لطبق في FODMAPP، بتقدير الذكاء الاصطناعي من الصورة"><img src="../images/app/ar/matrettnaering_kropp.webp?v=215" srcset="../images/app/ar/matrettnaering_kropp.webp?v=215 600w, ../images/app/ar/matrettnaering_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="matrettnaering_kropp" data-stor data-alt="web_215_alt_matrettnaering" alt="القيمة الغذائية لطبق في FODMAPP، بتقدير الذكاء الاصطناعي من الصورة" width="430" height="932" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure><figure class="tlf stlf tlf-m" data-tlf="naering"><div class="tlf-skjerm"><div class="tlf-kropp" tabindex="0" role="region" aria-label="صفحة «التغذية والأهداف» في FODMAPP مع السعرات والبروتين والكربوهيدرات والدهون والألياف لهذا اليوم"><img src="../images/app/ar/naering_kropp.webp?v=215" srcset="../images/app/ar/naering_kropp.webp?v=215 600w, ../images/app/ar/naering_kropp_860.webp?v=215 860w" sizes="(max-width:600px) 200px, 250px" data-app-bilde="naering_kropp" data-stor data-alt="web_215_alt_naering" alt="صفحة «التغذية والأهداف» في FODMAPP مع السعرات والبروتين والكربوهيدرات والدهون والألياف لهذا اليوم" width="430" height="2270" loading="lazy" decoding="async"></div><div class="tlf-glass"></div><div class="tlf-status" aria-hidden="true"><span class="tlf-klokke">20:30</span><span class="tlf-ikoner"><svg class="tlf-dekning" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="7.6" width="3" height="4.4" rx="1"/><rect x="4.6" y="5.1" width="3" height="6.9" rx="1"/><rect x="9.2" y="2.6" width="3" height="9.4" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg><svg class="tlf-wifi" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 4.4a9.3 9.3 0 0 1 13 0"/><path d="M4.2 7.1a5.4 5.4 0 0 1 7.6 0"/><circle cx="8" cy="10.2" r="1.45" fill="currentColor" stroke="none"/></svg><svg class="tlf-batteri" viewBox="0 0 27 13" fill="currentColor"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.6" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".4"/><rect x="2.3" y="2.3" width="17" height="8.4" rx="2.1"/><path d="M25 4.4v4.2c.9-.3 1.4-1.1 1.4-2.1s-.5-1.8-1.4-2.1z" opacity=".45"/></svg></span></div></div><button type="button" class="tlf-vis" data-i18n-aria="web_f82_aapne" aria-label="عرض بملء الشاشة"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9"/></svg></button></figure></div>
     </div>
     <div class="toalett-panel reveal" id="toalettkart">
       <div class="toalett-tekst">

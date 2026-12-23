@@ -107,6 +107,8 @@ nav a:hover{color:var(--green-dark);background:var(--green-light)}
 .tip-card:hover::before{opacity:1}
 .tip-card h3{font-family:'DM Sans',sans-serif;font-size:1.08rem;font-weight:700;margin-bottom:.5rem}
 .tip-card p{color:var(--slate);font-size:.92rem;line-height:1.72}
+.tip-card p+p{margin-top:.6rem}
+@media(max-width:760px){.tip-card p+p{margin-top:-.2rem}}
 
 /* Legal card (privacy policy) */
 .privacy-section{padding:0 0 5rem}
