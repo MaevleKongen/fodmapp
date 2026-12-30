@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fodmapp.com/sitemap.xml
+Sitemap: https://fodmapp.com/sitemap-guider.xml

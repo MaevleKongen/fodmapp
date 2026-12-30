@@ -48,6 +48,16 @@ Each language has the same six pages as complete HTML in that language, for exam
 - [日本語](https://fodmapp.com/ja/)
 - [한국어](https://fodmapp.com/ko/)
 
+## Guides
+
+The guides exist in every language, for example https://fodmapp.com/guide/de/.
+
+- [Scan a restaurant menu and see the FODMAP level of each dish](https://fodmapp.com/guide/restaurant-menu-scanner/): Snap a menu in any language. The dishes appear in your language with their FODMAP level, and under “To the waiter” you get a ready-made note in the menu's language to show.
+- [What can I use instead of onion and garlic?](https://fodmapp.com/guide/onion-garlic-substitutes/): Garlic oil and green spring onion add flavor.
+- [How do I read an ingredient list for FODMAPs?](https://fodmapp.com/guide/read-ingredient-list/): The list goes from most to least. If it starts with wheat, there's a lot of wheat in the product. If wheat comes near the very end, there's only a little.
+- [What are FODMAPs?](https://fodmapp.com/guide/what-is-fodmap/): FODMAPs are carbohydrates that are hard to absorb.
+
 ## Sitemap
 
 - https://fodmapp.com/sitemap.xml
+- https://fodmapp.com/sitemap-guider.xml

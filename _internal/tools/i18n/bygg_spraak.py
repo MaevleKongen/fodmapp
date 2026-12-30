@@ -75,6 +75,22 @@ HODE_A, HODE_B = '<!-- rSpraak:hode -->', '<!-- /rSpraak:hode -->'
 KJOR_A, KJOR_B = '<!-- rSpraak:kjoretid -->', '<!-- /rSpraak:kjoretid -->'
 
 
+# Søketitler på forsiden (SEO, 30. des 2026): inneholder ordet «app», som folk søker med. Engelsk er uendret (kontroll).
+SEO_FORSIDE = json.loads((ROT / '_internal/tools/seo/nye_tekster.json').read_text(encoding='utf-8'))['forside']
+SEO_LAER = {k: v['L431'] for k, v in json.loads((ROT / '_internal/tools/seo/laer.json').read_text(encoding='utf-8')).items()}
+
+
+def guidelenke(s, kode):
+    """Lenken til /guide/ i bunnteksten (guidene bygges av _internal/tools/seo/bygg_guider.py). f(f(x)) = f(x)."""
+    s = re.sub(r'<a class="ft-guide"[^>]*>.*?</a>', '', s)
+    a = f'<a class="ft-guide" href="/guide/{sti(kode)}">{html.escape(SEO_LAER[kode])}</a>'
+    i = s.index('<footer')
+    m = re.search(r'<h4 data-i18n="ft_pages">.*?</h4>', s[i:])
+    if not m:
+        return s
+    return s[:i + m.end()] + a + s[i + m.end():]
+
+
 def les_i18n():
     src = (ROT / 'js' / 'i18n.js').read_text(encoding='utf-8').replace('\r\n', '\n')
     langs = [dict(code=c, flag=f, name=n) for c, f, n in
@@ -129,7 +145,8 @@ def kort(s, n=200):
 def tittel(kode, side, t):
     v = ren_tekst(t[kode][META[side][0]]).rstrip('.。।')
     if side == 'index.html':
-        return f'FODMAPP – {v}'
+        ny = SEO_FORSIDE.get(kode)
+        return f'{ny} | FODMAPP' if ny else f'FODMAPP – {v}'
     return v if 'FODMAPP' in v else f'{v} – FODMAPP'
 
 
@@ -530,7 +547,14 @@ def llms(langs, t, rot):
           'Each language has the same six pages as complete HTML in that language, for example '
           f'{side_url("nb", "manual.html")}.', '']
     d += [f'- [{l["name"]}]({side_url(l["code"], "index.html")})' for l in langs if l['code'] != 'en']
-    d += ['', '## Sitemap', '', f'- {DOMENE}/sitemap.xml']
+    laer = json.loads((ROT / '_internal/tools/seo/laer.json').read_text(encoding='utf-8'))['en']
+    meny = json.loads((ROT / '_internal/tools/seo/nye_tekster.json').read_text(encoding='utf-8'))['meny']['en']
+    d += ['', '## Guides', '', 'The guides exist in every language, for example https://fodmapp.com/guide/de/.', '',
+          f'- [{meny}]({DOMENE}/guide/restaurant-menu-scanner/): {ren_tekst(en["cam3p"])}',
+          f'- [{laer["L154"]}]({DOMENE}/guide/onion-garlic-substitutes/): {laer["L169"]}',
+          f'- [{laer["L175"]}]({DOMENE}/guide/read-ingredient-list/): {laer["L174"]}',
+          f'- [{laer["L023"]}]({DOMENE}/guide/what-is-fodmap/): {laer["L046"]}']
+    d += ['', '## Sitemap', '', f'- {DOMENE}/sitemap.xml', f'- {DOMENE}/sitemap-guider.xml']
     return '\n'.join(d) + '\n'
 
 
@@ -550,12 +574,12 @@ def main():
         kilde = (ROT / side).read_bytes().decode('utf-8')
         ny = rens_rot(kilde, side, langs, t)
         rot[side] = ny
-        filer[side] = ny
+        filer[side] = guidelenke(ny, 'en')
     for l in langs:
         if l['code'] == 'en':
             continue
         for side in SIDER:
-            filer[sti(l['code']) + side] = spraakside(rot[side], l['code'], side, langs, t)
+            filer[sti(l['code']) + side] = guidelenke(spraakside(rot[side], l['code'], side, langs, t), l['code'])
     for side in SIDER:
         f = '' if side == 'index.html' else side
         filer['en/' + side] = stub('../' + f if f else '../', f'{DOMENE}/{f}', lagre='en')
