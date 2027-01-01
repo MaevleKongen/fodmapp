@@ -36,7 +36,7 @@ AUTO_SPRAAK = False
 # Står bak alle CSS-, JS- og appbildeadressene og delingsbildet (?v=215). Øk den når innholdet i en slik fil endres: filene har
 # samme navn og ligger 4 timer i mellomlager hos Cloudflare og i nettleseren, og HTML-en bare 10 minutter. Da slipper gammelt og
 # nytt å blandes. Dette er det eneste stedet den settes (lag_bilder.py i fodmapp-repoet leser den herfra).
-VERSJON = '215'
+VERSJON = '215g'
 
 # App Store-land og Play (hl, gl) per språk. Alle er sjekket mot itunes.apple.com/lookup (resultCount 1) 2. nov 2026.
 LAND = {

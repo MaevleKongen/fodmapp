@@ -38,7 +38,8 @@ LIK_OK_ALLE = {
     # ord som er like på språket (vurdert ett og ett; alle har en oversettelse i i18n.js som tilfeldigvis er lik)
     'FAQ', '✦ FAQ', 'Pause', 'Video', 'Menu', 'Tips', '✦ Tips', 'Demo', '▶ Demo', 'Logging', '📝 Logging', 'Filters', '🎛️ Filters', 'Contact', '✉ Contact',
     'Barcode', 'Scan', 'Animation', 'Download', 'Feedback', '17. Force majeure', '17. Contact', 'Manual', 'Legal', 'Pages', 'Name', 'EU', 'Marketing.',
-    'Version 2.1', 'Version 2.2', 'Version 2.3', 'Version 2.4', 'Website:', 'Email:', 'Email', 'd) Images', 'AI Chat', '💬 AI Chat', 'E-mail',
+    'Version 2.1', 'Version 2.2', 'Version 2.3', 'Version 2.4', 'Website:', 'Email:', 'Email', 'd) Images', 'AI Chat', '💬 AI Chat', 'E-mail', 'Broccoli',
+    'Vibration', 'Home',   # manualen 28. des 2026: Vibration (da, de, fr, sv), Home er fanens navn i appen (it, nl)
 }
 
 # Språk -> (App Store-land, Google Play-land). Egen tabell, uavhengig av byggeskriptet.
