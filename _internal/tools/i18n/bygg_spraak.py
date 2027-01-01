@@ -549,10 +549,12 @@ def llms(langs, t, rot):
     d += [f'- [{l["name"]}]({side_url(l["code"], "index.html")})' for l in langs if l['code'] != 'en']
     laer = json.loads((ROT / '_internal/tools/seo/laer.json').read_text(encoding='utf-8'))['en']
     meny = json.loads((ROT / '_internal/tools/seo/nye_tekster.json').read_text(encoding='utf-8'))['meny']['en']
+    sam = json.loads((ROT / '_internal/tools/seo/sammenligning.json').read_text(encoding='utf-8'))['en']
     d += ['', '## Guides', '', 'The guides exist in every language, for example https://fodmapp.com/guide/de/.', '',
           f'- [{meny}]({DOMENE}/guide/restaurant-menu-scanner/): {ren_tekst(en["cam3p"])}',
           f'- [{laer["L154"]}]({DOMENE}/guide/onion-garlic-substitutes/): {laer["L169"]}',
           f'- [{laer["L175"]}]({DOMENE}/guide/read-ingredient-list/): {laer["L174"]}',
+          f'- [{sam["h"]}]({DOMENE}/guide/best-fodmap-app/): {sam["inn"]}',
           f'- [{laer["L023"]}]({DOMENE}/guide/what-is-fodmap/): {laer["L046"]}']
     d += ['', '## Sitemap', '', f'- {DOMENE}/sitemap.xml', f'- {DOMENE}/sitemap-guider.xml']
     return '\n'.join(d) + '\n'

@@ -49,7 +49,11 @@ GUIDER = [
         ('kort', 'L037', ['L038']),
         ('kort', 'L206', ['L207']),
     ]),
+    # Fredriks ja 1. jan 2027 til å nevne Monash, andre apper og prisen, BARE på denne siden. Fakta fra App Store per land:
+    # sjekk mot dsl/seo/verktoy/apper_per_land.py før teksten endres.
+    dict(slug='best-fodmap-app', h='sam:h', d='sam:inn', dato='2027-01-01', blokker=[('p', 'sam:inn'), ('sammenligning',)]),
 ]
+SAMMENLIGNING = json.loads((HER / 'sammenligning.json').read_text(encoding='utf8'))
 FORBUDT = re.compile(r'monash|\btrigger|eliminer|eliminat|reintrod|gjeninnf|trygg for deg|konfidens|safe for you', re.I)
 
 STIL = '''*{box-sizing:border-box;margin:0;padding:0}
@@ -84,7 +88,9 @@ main{padding:1.2rem 0 3rem}
 .cta h2{color:#fff;font-size:1.6rem}.cta p{margin-top:.6rem;color:#DDEBE1;max-width:62ch}
 .vid{margin-top:2.6rem}.vid ul{list-style:none;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .vid a{display:block;height:100%;padding:1.1rem 1.2rem;background:#fff;border:1px solid #ECE6DB;border-radius:1rem;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(31,66,48,.06)}
-.vid a:hover{border-color:#4D7C5B}a:focus-visible{outline:3px solid #C8855C;outline-offset:3px;border-radius:6px}
+.vid a:hover{border-color:#4D7C5B}a:focus-visible,.tab:focus-visible{outline:3px solid #C8855C;outline-offset:3px;border-radius:6px}
+.tab{overflow-x:auto}.tab table{width:100%;border-collapse:collapse;font-size:.98rem;min-width:640px;line-height:1.5}.tab th,.tab td{text-align:start;padding:.75rem .7rem;border-top:1px solid #EFEAE0;vertical-align:top}.tab thead th{border-top:0;color:#5F6B7A;font-size:.88rem}.tab tbody th{color:#2D5A3D}
+.svar{list-style:none}.svar li{display:flex;flex-wrap:wrap;gap:.2rem 1rem;justify-content:space-between;padding:.7rem 0;border-top:1px solid #EFEAE0}.svar li:first-child{border-top:0}.svar b{color:#2D5A3D}
 footer{background:#1F4230;color:#C9D8CE;padding:2.2rem 0;font-size:.94rem}footer a{color:#fff;display:inline-block;padding:.4rem 0;margin-inline-end:1.1rem}
 .spraak{margin:.8rem 0}.spraak a{color:#C9D8CE;font-size:.9rem}'''
 
@@ -96,6 +102,8 @@ def finn(ref, kode, t, laer, ny):
     if ref.startswith('web:'):
         # Noen engelske menytekster står bare i rot-HTML-en
         return b.ren_tekst(t[kode].get(ref[4:]) or {'nav_manual': 'Manual', 'ft_priv': 'Privacy Policy'}[ref[4:]])
+    if ref.startswith('sam:'):
+        return SAMMENLIGNING[kode][ref[4:]]
     if ref.startswith('ny:'):
         return ny[ref[3:]][kode]
     return laer[kode][ref]
@@ -115,6 +123,9 @@ def bane(kode, slug=''):
 
 def merker(kode, kampanje):
     apple, play = b.butikk_urler(kode)
+    if kampanje == 'best-fodmap-app':  # knappene må gå til samme butikk som prisene på siden (appen er ikke i App Store i Kina)
+        apple = apple.replace('/pt/', '/br/').replace('/cn/', '/sg/')
+        play = play.replace('hl=pt-PT&gl=PT', 'hl=pt-BR&gl=BR').replace('gl=CN', 'gl=SG')
     k = f'{kampanje}_{kode.lower()}'
     play += '&referrer=' + urllib.parse.quote(f'utm_source=fodmapp.com&utm_medium=guide&utm_campaign={k}', safe='')
     if APPLE_PT:
@@ -122,6 +133,19 @@ def merker(kode, kampanje):
     am, pm = b.MERKE.get(kode, ('en-us', 'en')) if isinstance(b.MERKE, dict) else ('en-us', 'en')
     return (f'<div class="merker"><a class="a" href="{b.attr(apple)}" rel="noopener"><img src="{b.APPLE_MERKE.format(am)}" alt="App Store" width="138" height="46"></a>'
             f'<a class="g" href="{b.attr(play)}" rel="noopener"><img src="{b.PLAY_MERKE.format(pm)}" alt="Google Play" width="176" height="68"></a></div>')
+
+
+def sammenligning(kode):
+    d, e = SAMMENLIGNING[kode], html.escape
+    P = lambda a: ''.join(f'<p>{e(x)}</p>' for x in a)
+    K = lambda h, i: f'<section class="kort"><h2>{e(h)}</h2>{i}</section>'
+    svar = ''.join(f'<li><span>{e(x)}</span><b>{e(y)}</b></li>' for x, y in d['kort'][1])
+    tab = ('<section class="kort tab" tabindex="0"><table><thead><tr>' + ''.join(f'<th scope="col">{e(x)}</th>' for x in d['kol'])
+           + '</tr></thead><tbody>' + ''.join(f'<tr><th scope="row">{e(r[0])}</th>' + ''.join(f'<td>{e(x)}</td>' for x in r[1:]) + '</tr>' for r in d['rad'])
+           + '</tbody></table></section>')
+    sp = ''.join(f'<div><dt>{e(x)}</dt><dd>{e(y)}</dd></div>' for x, y in d['sp'][1])
+    return [K(d['kort'][0], f'<ul class="svar">{svar}</ul>'), K(d['om'][0], P(d['om'][1])), tab, *[K(n, P(p)) for n, p in d['app']],
+            K(d['sp'][0], f'<dl>{sp}</dl>'), f'<p>{e(d["slutt"])}</p>']
 
 
 def telefon(kode, navn, alt):
@@ -157,8 +181,8 @@ def side(kode, g, langs, t, laer, ny):
     org = {'@type': 'Organization', 'name': 'Telemark Software Solutions AS', 'url': b.DOMENE + '/'}
     if g:
         ld.append({'@context': 'https://schema.org', '@type': 'Article', 'headline': h, 'description': d, 'inLanguage': kode,
-                   'mainEntityOfPage': url, 'image': f'{b.DOMENE}/{b.og_bilde(kode)}', 'datePublished': PUBLISERT,
-                   'dateModified': g.get('endret', PUBLISERT), 'author': org, 'publisher': org})
+                   'mainEntityOfPage': url, 'image': f'{b.DOMENE}/{b.og_bilde(kode)}', 'datePublished': g.get('dato', PUBLISERT),
+                   'dateModified': g.get('endret', g.get('dato', PUBLISERT)), 'author': org, 'publisher': org})
     ldt = json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     kropp, tlf, ingress = [], '', d
     for bl in (g['blokker'] if g else []):
@@ -169,13 +193,15 @@ def side(kode, g, langs, t, laer, ny):
         elif bl[0] == 'liste':
             kropp.append(f'<section class="kort"><h2>{e(F(bl[1]))}</h2><dl>' + ''.join(
                 '<div>' + (f'<dt>{e(F(x))}</dt>' if x else '') + f'<dd>{e(F(y))}</dd></div>' for x, y in bl[2]) + '</dl></section>')
+        elif bl[0] == 'sammenligning':
+            kropp += sammenligning(kode)
         elif bl[0] == 'bilde':
             tlf = telefon(kode, g['bilde'], h)
     andre = [x for x in GUIDER if x is not g]
     videre = (f'<nav class="vid" aria-label="{b.attr(laert)}">' + (f'<h2>{e(laert)}</h2>' if g else '') + '<ul>' + ''.join(
         f'<li><a href="{bane(kode, x["slug"])}">{e(F(x["h"]))}</a></li>' for x in andre) + '</ul></nav>')
-    cta = (f'<section class="cta"><h2>{e(F("web:cam3h") if slug != "read-ingredient-list" else F("L409"))}</h2><p>{e(F("web:cam_sub"))}</p>'
-           f'<p>{e(F("web:man210_plus_p"))}</p>{merker(kode, slug or "guide")}</section>')
+    cta = (f'<section class="cta"><h2>{e(F("web:cam3h") if slug != "read-ingredient-list" else F("L409"))}</h2>' + ('' if slug == 'best-fodmap-app' else f'<p>{e(F("web:cam_sub"))}</p>')
+           + f'<p>{e(F("web:man210_plus_p"))}</p>{merker(kode, slug or "guide")}</section>')
     man = F('web:nav_manual')
     return f'''<!DOCTYPE html>
 <html lang="{kode}" dir="{rtl}">
@@ -218,10 +244,10 @@ def alle_filer():
             k = l['code']
             s = side(k, g, langs, t, laer, ny)
             m = FORBUDT.search(b.ren_tekst(s))
-            if m:
+            if m and slug != 'best-fodmap-app':
                 raise SystemExit(f'{k} {slug}: forbudt ord «{m.group(0)}»')
             filer[bane(k, slug).lstrip('/') + 'index.html'] = s
-            sm.append(f'<url><loc>{b.DOMENE}{bane(k, slug)}</loc><lastmod>{(g or {}).get("endret", PUBLISERT)}</lastmod>' + ''.join(
+            sm.append(f'<url><loc>{b.DOMENE}{bane(k, slug)}</loc><lastmod>{(g or {}).get("endret", (g or {}).get("dato", PUBLISERT))}</lastmod>' + ''.join(
                 f'<xhtml:link rel="alternate" hreflang="{a["code"]}" href="{b.DOMENE}{bane(a["code"], slug)}"/>' for a in langs)
                 + f'<xhtml:link rel="alternate" hreflang="x-default" href="{b.DOMENE}{bane("en", slug)}"/></url>')
     filer['sitemap-guider.xml'] = '\n'.join(sm + ['</urlset>']) + '\n'

@@ -1,0 +1,2876 @@
+{
+ "da": {
+  "h": "Hvilken FODMAP-app passer til dig?",
+  "inn": "Der findes ikke én app, der er bedst for alle. Vil du slå én fødevare op, så vælg en fødevareliste. Køber du meget færdigmad, så vælg en stregkodescanner. Spiser du ude eller laver mad selv, så vælg en app, der læser billeder og menukort.",
+  "om": [
+   "Hvem står bag denne side?",
+   [
+    "Vi laver FODMAPP, så vi er ikke neutrale. Derfor bygger alt om de andre apps på det, de selv skriver i App Store, og vi siger det, når en anden app passer bedre.",
+    "Oplysningerne er hentet 1. januar 2027 fra den danske App Store. Priser og funktioner kan have ændret sig."
+   ]
+  ],
+  "kort": [
+   "Kort svar",
+   [
+    [
+     "Slå fødevarer op hos forskerne bag diæten",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Finde varer og fødevarer, der er testet i laboratorium",
+     "FODMAP Friendly"
+    ],
+    [
+     "Scanne stregkoder i butikken",
+     "Noba eller FODMAPP"
+    ],
+    [
+     "Have en enkel fødevareliste gratis",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Tage et billede af menukortet, tallerkenen eller køleskabet",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Pris",
+   "Dansk",
+   "Det, den er lavet til"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "69 kr at downloade",
+    "Nej, engelsk",
+    "Fødevareliste med trafiklys, certificerede varer, over 70 opskrifter, dagbog"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "Nej, engelsk",
+    "Laboratorietestede fødevarer, certificerede varer, over 200 opskrifter"
+   ],
+   [
+    "Noba",
+    "Gratis at downloade. Premium fra 69 kr om måneden",
+    "Nej, engelsk",
+    "Stregkodescanner, vurdering af fødevarer, symptomlog"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "Nej, engelsk",
+    "Søgbar liste med over 750 fødevarer"
+   ],
+   [
+    "FODMAPP",
+    "14 dage gratis, derefter 75 kr om måneden eller 429 kr om året",
+    "Ja",
+    "Scanner mad, menukort, buffet, køleskab og stregkode. Maddagbog og AI-chat"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Appen kommer fra forskerne ved Monash University, som udviklede lavFODMAP-diæten. Du slår en fødevare op og ser FODMAP-indholdet som et trafiklys.",
+     "Vælg den, når du vil have svaret direkte fra kilden, én fødevare ad gangen."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organisationen tester fødevarer i laboratorium og certificerer produkter. Appen viser den største portion, der er inden for grænsen, og har en opskriftsbygger.",
+     "Vælg den, når du vil se testede tal og lave dine egne opskrifter. Appen er på engelsk."
+    ]
+   ],
+   [
+    "Noba",
+    [
+     "Noba oplyser, at over 100.000 bruger appen. Du scanner stregkoden og ser, om varen har lavt FODMAP-indhold.",
+     "Vælg den, når det meste af din mad er pakket, og du er tilfreds med engelsk."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "En enkel liste med over 750 fødevarer, lavet af en, der selv har IBS. Du ser, hvilke FODMAP-grupper der er i hver fødevare.",
+     "Vælg den, når du bare har brug for en liste og ikke vil betale."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Ret kameraet mod retten, menukortet, buffeten eller køleskabet, og se FODMAP-niveauet for hver ingrediens, ret og vare. Tag et billede af et menukort på et hvilket som helst sprog. Retterne vises på dit sprog med FODMAP-niveau, og under »Til tjeneren« får du en færdig tekst på menukortets sprog, som du kan vise frem.",
+     "Af de apps, der er på denne side, er FODMAPP den eneste, som oplyser, at den læser menukort fra et billede. Den findes på 23 sprog. FODMAPP bruger avanceret AI, der vurderer FODMAP-indholdet ud fra etableret forskning. AI kan tage fejl og bør bruges sammen med faglig rådgivning, ikke som erstatning for den.",
+     "Vælg den, når du spiser ude, laver mad selv eller vil samle mad og mave ét sted."
+    ]
+   ]
+  ],
+  "sp": [
+   "Almindelige spørgsmål",
+   [
+    [
+     "Er Monash-appen gratis?",
+     "Nej. Den koster 69 kr i den danske App Store."
+    ],
+    [
+     "Findes der en FODMAP-app på dansk?",
+     "Ja, FODMAPP er på dansk. De andre apps på denne side er ikke."
+    ],
+    [
+     "Kan jeg bruge flere apps?",
+     "Ja. En fødevareliste til opslag og en scanner til hverdagen fungerer godt sammen."
+    ],
+    [
+     "Hvad med Fast FODMAP, Spoonful og Fig?",
+     "De findes ikke i den danske App Store."
+    ]
+   ]
+  ],
+  "slutt": "Er du i tvivl om, hvad du bør spise, så tal med din læge eller en klinisk diætist. Det kan en app ikke erstatte."
+ },
+ "sv": {
+  "h": "Vilken FODMAP-app passar dig?",
+  "inn": "Det finns inte en app som är bäst för alla. Vill du slå upp ett enda livsmedel, välj en livsmedelslista. Köper du mycket färdigmat, välj en streckkodsskanner. Äter du ute eller lagar mat själv, välj en app som läser bilder och menyer.",
+  "om": [
+   "Vem står bakom den här sidan?",
+   [
+    "Vi gör FODMAPP, så vi är inte neutrala. Därför bygger allt om de andra apparna på det de själva skriver i App Store, och vi säger till när en annan app passar bättre.",
+    "Uppgifterna hämtades den 1 januari 2027 från svenska App Store. Priser och funktioner kan ha ändrats."
+   ]
+  ],
+  "kort": [
+   "Kort svar",
+   [
+    [
+     "Slå upp livsmedel hos forskarna bakom dieten",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Hitta varor och livsmedel som är testade i laboratorium",
+     "FODMAP Friendly"
+    ],
+    [
+     "Skanna streckkoder i butiken",
+     "Noba eller FODMAPP"
+    ],
+    [
+     "Ha en enkel livsmedelslista gratis",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Fota menyn, tallriken eller kylskåpet",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Pris",
+   "Svenska",
+   "Det den är gjord för"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "99 kr att ladda ner",
+    "Nej, engelska",
+    "Livsmedelslista med trafikljus, certifierade varor, över 70 recept, dagbok"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "Nej, engelska",
+    "Laboratorietestade livsmedel, certifierade varor, över 200 recept"
+   ],
+   [
+    "Noba",
+    "Gratis att ladda ner. Premium från 99 kr per månad",
+    "Nej, engelska",
+    "Streckkodsskanner, bedömning av livsmedel, symtomlogg"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "Nej, engelska",
+    "Sökbar lista med över 750 livsmedel"
+   ],
+   [
+    "FODMAPP",
+    "14 dagar gratis, sedan 109 kr per månad eller 639 kr per år",
+    "Ja",
+    "Skannar mat, meny, buffé, kylskåp och streckkod. Matdagbok och AI-chatt"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Appen kommer från forskarna vid Monash University, som utvecklade lågFODMAP-dieten. Du slår upp ett livsmedel och ser FODMAP-innehållet som ett trafikljus.",
+     "Välj den när du vill ha svaret direkt från källan, ett livsmedel i taget."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organisationen testar livsmedel i laboratorium och certifierar produkter. Appen visar största portionen som är inom gränsen och har en receptbyggare.",
+     "Välj den när du vill se testade värden och göra egna recept. Appen är på engelska."
+    ]
+   ],
+   [
+    "Noba",
+    [
+     "Noba uppger att över 100 000 använder appen. Du skannar streckkoden och ser om varan har lite FODMAP.",
+     "Välj den när det mesta du äter är förpackat och engelska går bra."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "En enkel lista med över 750 livsmedel, gjord av en person som själv har IBS. Du ser vilka FODMAP-grupper som finns i varje livsmedel.",
+     "Välj den när du bara behöver en lista och inte vill betala."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Rikta kameran mot rätten, menyn, buffén eller kylskåpet och se FODMAP-nivån för varje ingrediens, rätt och vara. Fota en meny på vilket språk som helst. Rätterna visas på ditt språk med FODMAP-nivå, och under ”Till servitören” får du en färdig text på menyns språk som du kan visa upp.",
+     "Av apparna på den här sidan är FODMAPP den enda som uppger att den läser menyer från en bild. Den finns på 23 språk. FODMAPP använder avancerad AI som bedömer FODMAP-innehållet utifrån etablerad forskning. AI kan göra fel och bör användas tillsammans med professionell rådgivning, inte som ersättning för den.",
+     "Välj den när du äter ute, lagar mat själv eller vill samla mat och mage på ett ställe."
+    ]
+   ]
+  ],
+  "sp": [
+   "Vanliga frågor",
+   [
+    [
+     "Är Monash-appen gratis?",
+     "Nej. Den kostar 99 kr i svenska App Store."
+    ],
+    [
+     "Finns det en FODMAP-app på svenska?",
+     "Ja, FODMAPP finns på svenska. Det gör inte de andra apparna på den här sidan."
+    ],
+    [
+     "Kan jag använda flera appar?",
+     "Ja. En livsmedelslista att slå upp i och en skanner till vardagen fungerar bra tillsammans."
+    ],
+    [
+     "Hur är det med Fast FODMAP, Spoonful och Fig?",
+     "De finns inte i svenska App Store."
+    ]
+   ]
+  ],
+  "slutt": "Är du osäker på vad du bör äta, prata med läkare eller dietist. Det kan en app inte ersätta."
+ },
+ "de": {
+  "h": "Welche FODMAP-App passt zu dir?",
+  "inn": "Die eine beste App für alle gibt es nicht. Willst du ein einzelnes Lebensmittel nachschlagen, nimm eine Lebensmittelliste. Kaufst du viele Fertigprodukte, nimm einen Barcode-Scanner. Isst du auswärts oder kochst selbst, nimm eine App, die Fotos und Speisekarten liest.",
+  "om": [
+   "Wer steht hinter dieser Seite?",
+   [
+    "Wir machen FODMAPP und sind deshalb nicht neutral. Darum stammt alles über die anderen Apps aus ihren eigenen Angaben im App Store, und wir sagen es, wenn eine andere App besser passt.",
+    "Die Angaben stammen vom 1. Januar 2027 aus dem deutschen App Store. Preise und Funktionen können sich geändert haben."
+   ]
+  ],
+  "kort": [
+   "Kurze Antwort",
+   [
+    [
+     "Lebensmittel bei den Forschenden hinter der Diät nachschlagen",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Im Labor getestete Lebensmittel und zertifizierte Produkte finden",
+     "FODMAP Friendly"
+    ],
+    [
+     "Barcodes im Supermarkt scannen",
+     "FODMAPP"
+    ],
+    [
+     "Eine einfache Lebensmittelliste kostenlos nutzen",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Speisekarte, Teller oder Kühlschrank fotografieren",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Preis",
+   "Deutsch",
+   "Wofür sie gemacht ist"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "8,99 € für den Download",
+    "Ja",
+    "Lebensmittelliste mit Ampelsystem, zertifizierte Produkte, über 70 Rezepte, Tagebuch"
+   ],
+   [
+    "FODMAP Friendly",
+    "Kostenlos",
+    "Nein, Englisch",
+    "Im Labor getestete Lebensmittel, zertifizierte Produkte, über 200 Rezepte"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Kostenlos",
+    "Nein, Englisch",
+    "Durchsuchbare Liste mit über 750 Lebensmitteln"
+   ],
+   [
+    "FODMAPP",
+    "14 Tage kostenlos, danach 9,49 € im Monat oder 56,99 € im Jahr",
+    "Ja",
+    "Scannt Essen, Speisekarte, Buffet, Kühlschrank und Barcode. Ernährungstagebuch und KI-Chat"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Die App kommt von den Forschenden der Monash University, die die Low-FODMAP-Diät entwickelt haben. Du schlägst ein Lebensmittel nach und siehst den FODMAP-Gehalt als Ampel.",
+     "Nimm sie, wenn du die Antwort direkt von der Quelle willst, ein Lebensmittel nach dem anderen."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Die Organisation testet Lebensmittel im Labor und zertifiziert Produkte. Die App zeigt die größte Portion, die noch im Rahmen liegt, und hat einen Rezept-Baukasten.",
+     "Nimm sie, wenn du getestete Werte sehen und eigene Rezepte erstellen willst. Die App ist auf Englisch."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Eine einfache Liste mit über 750 Lebensmitteln, erstellt von einem Menschen, der selbst Reizdarm hat. Du siehst, welche FODMAP-Gruppen in jedem Lebensmittel stecken.",
+     "Nimm sie, wenn du nur eine Liste brauchst und nichts bezahlen willst."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Richte die Kamera auf Gericht, Speisekarte, Buffet oder Kühlschrank und sieh das FODMAP-Niveau jeder Zutat, jedes Gerichts und Produkts. Fotografiere eine Speisekarte in beliebiger Sprache. Die Gerichte erscheinen in deiner Sprache mit FODMAP-Niveau, und unter „Zum Kellner“ bekommst du einen fertigen Text in der Sprache der Karte zum Vorzeigen.",
+     "Von den Apps auf dieser Seite gibt nur FODMAPP an, Speisekarten von einem Foto zu lesen. Es gibt sie in 23 Sprachen. FODMAPP nutzt fortschrittliche KI, die den FODMAP-Gehalt auf Grundlage etablierter Forschung bewertet. KI kann sich irren und sollte ergänzend zu fachlichem Rat genutzt werden, nicht als Ersatz dafür.",
+     "Nimm sie, wenn du auswärts isst, selbst kochst oder Essen und Bauch an einem Ort festhalten willst."
+    ]
+   ]
+  ],
+  "sp": [
+   "Häufige Fragen",
+   [
+    [
+     "Ist die Monash-App kostenlos?",
+     "Nein. Sie kostet 8,99 € im deutschen App Store."
+    ],
+    [
+     "Gibt es eine FODMAP-App auf Deutsch?",
+     "Ja. Monash FODMAP Diet und FODMAPP gibt es beide auf Deutsch."
+    ],
+    [
+     "Kann ich mehrere Apps nutzen?",
+     "Ja. Eine Lebensmittelliste zum Nachschlagen und ein Scanner für den Alltag ergänzen sich gut."
+    ],
+    [
+     "Was ist mit Fast FODMAP, Spoonful und Fig?",
+     "Sie sind im deutschen App Store nicht erhältlich."
+    ]
+   ]
+  ],
+  "slutt": "Wenn du unsicher bist, was du essen solltest, sprich mit deiner Ärztin, deinem Arzt oder einer Ernährungsfachkraft. Eine App ersetzt das nicht."
+ },
+ "fr": {
+  "h": "Quelle application FODMAP vous convient ?",
+  "inn": "Aucune application n’est la meilleure pour tout le monde. Pour vérifier un aliment, choisissez une liste d’aliments. Si vous achetez beaucoup de produits emballés, choisissez un scanner de codes-barres. Si vous mangez au restaurant ou cuisinez vous-même, choisissez une application qui lit les photos et les menus.",
+  "om": [
+   "Qui est derrière cette page ?",
+   [
+    "Nous créons FODMAPP, nous ne sommes donc pas neutres. C’est pourquoi tout ce qui concerne les autres applications vient de leur propre page App Store, et nous le disons quand une autre application convient mieux.",
+    "Informations relevées le 1er janvier 2027 sur l’App Store français. Les prix et les fonctions ont pu changer."
+   ]
+  ],
+  "kort": [
+   "En bref",
+   [
+    [
+     "Chercher un aliment auprès des chercheurs à l’origine du régime",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Trouver des aliments testés en laboratoire et des produits certifiés",
+     "FODMAP Friendly"
+    ],
+    [
+     "Scanner les codes-barres au magasin",
+     "FODMAPP"
+    ],
+    [
+     "Avoir une liste d’aliments simple et gratuite",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Photographier le menu, l’assiette ou le frigo",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Application",
+   "Prix",
+   "Français",
+   "Ce pour quoi elle est faite"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "8,99 € au téléchargement",
+    "Oui",
+    "Guide des aliments avec feu tricolore, produits certifiés, plus de 70 recettes, journal"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratuit",
+    "Non, en anglais",
+    "Aliments testés en laboratoire, produits certifiés, plus de 200 recettes"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratuit",
+    "Non, en anglais",
+    "Liste de plus de 750 aliments avec recherche"
+   ],
+   [
+    "FODMAPP",
+    "14 jours gratuits, puis 9,49 € par mois ou 56,99 € par an",
+    "Oui",
+    "Scanne les plats, menus, buffets, frigos et codes-barres. Journal alimentaire et chat IA"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "L’application vient des chercheurs de l’université Monash, qui ont mis au point le régime pauvre en FODMAP. Vous cherchez un aliment et voyez sa teneur en FODMAP sous forme de feu tricolore.",
+     "Choisissez-la si vous voulez la réponse directement à la source, un aliment à la fois."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "L’organisation teste des aliments en laboratoire et certifie des produits. L’application indique la portion maximale et propose un outil pour composer des recettes.",
+     "Choisissez-la si vous voulez voir des valeurs testées et créer vos propres recettes. L’application est en anglais."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Une liste simple de plus de 750 aliments, créée par une personne qui a elle-même le SII. Vous voyez quels groupes de FODMAP contient chaque aliment.",
+     "Choisissez-la si une liste vous suffit et que vous ne voulez pas payer."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Pointez l’appareil photo vers le plat, le menu, le buffet ou le frigo, et voyez le niveau FODMAP de chaque ingrédient, plat et produit. Photographiez un menu dans n’importe quelle langue. Les plats s’affichent dans votre langue avec leur niveau FODMAP, et dans « Au serveur » vous obtenez un message tout prêt dans la langue du menu, à montrer.",
+     "Parmi les applications de cette page, FODMAPP est la seule qui indique lire les menus à partir d’une photo. Elle existe en 23 langues. FODMAPP utilise une IA avancée qui évalue la teneur en FODMAP à partir de recherches établies. L'IA peut se tromper et doit être utilisée en complément d'un avis professionnel, pas à sa place.",
+     "Choisissez-la si vous mangez au restaurant, cuisinez vous-même ou voulez noter repas et ventre au même endroit."
+    ]
+   ]
+  ],
+  "sp": [
+   "Questions fréquentes",
+   [
+    [
+     "L’application Monash est-elle gratuite ?",
+     "Non. Elle coûte 8,99 € sur l’App Store français."
+    ],
+    [
+     "Existe-t-il une application FODMAP en français ?",
+     "Oui. Monash FODMAP Diet et FODMAPP existent toutes deux en français."
+    ],
+    [
+     "Puis-je utiliser plusieurs applications ?",
+     "Oui. Une liste d’aliments pour vérifier et un scanner au quotidien se complètent bien."
+    ],
+    [
+     "Et Fast FODMAP, Spoonful et Fig ?",
+     "Elles ne sont pas proposées sur l’App Store français."
+    ]
+   ]
+  ],
+  "slutt": "Si vous ne savez pas quoi manger, parlez-en à votre médecin ou à un diététicien. Une application ne les remplace pas."
+ },
+ "es": {
+  "h": "¿Qué app de FODMAP te conviene?",
+  "inn": "Ninguna app es la mejor para todo el mundo. Para consultar un alimento, elige una lista de alimentos. Si compras muchos productos envasados, elige un escáner de códigos de barras. Si comes fuera o cocinas en casa, elige una app que lea fotos y cartas.",
+  "om": [
+   "¿Quién está detrás de esta página?",
+   [
+    "Nosotros hacemos FODMAPP, así que no somos neutrales. Por eso todo lo que decimos de las otras apps sale de su propia página del App Store, y avisamos cuando otra app encaja mejor.",
+    "Datos consultados el 1 de enero de 2027 en el App Store de España. Los precios y las funciones pueden haber cambiado."
+   ]
+  ],
+  "kort": [
+   "Respuesta breve",
+   [
+    [
+     "Consultar alimentos con los investigadores que crearon la dieta",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Encontrar alimentos probados en laboratorio y productos certificados",
+     "FODMAP Friendly"
+    ],
+    [
+     "Escanear códigos de barras en la tienda",
+     "Noba o FODMAPP"
+    ],
+    [
+     "Tener una lista de alimentos sencilla y gratis",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Hacer una foto a la carta, al plato o a la nevera",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Precio",
+   "Español",
+   "Para qué está hecha"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "8,99 € por descargarla",
+    "Sí",
+    "Guía de alimentos con semáforo, productos certificados, más de 70 recetas, diario"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "No, en inglés",
+    "Alimentos probados en laboratorio, productos certificados, más de 200 recetas"
+   ],
+   [
+    "Noba",
+    "Descarga gratis. Premium desde 12,99 € al mes",
+    "No, en inglés",
+    "Escáner de códigos de barras, valoración de alimentos, registro de síntomas"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "No, en inglés",
+    "Lista con buscador y más de 750 alimentos"
+   ],
+   [
+    "FODMAPP",
+    "14 días gratis y después 9,49 € al mes o 56,99 € al año",
+    "Sí",
+    "Escanea platos, cartas, bufés, neveras y códigos de barras. Diario de comidas y chat con IA"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "La app viene de los investigadores de la Universidad de Monash, que desarrollaron la dieta baja en FODMAP. Buscas un alimento y ves su contenido de FODMAP como un semáforo.",
+     "Elígela si quieres la respuesta directa de la fuente, alimento por alimento."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "La organización prueba alimentos en laboratorio y certifica productos. La app muestra la ración máxima e incluye un creador de recetas.",
+     "Elígela si quieres ver valores probados y crear tus propias recetas. La app está en inglés."
+    ]
+   ],
+   [
+    "Noba",
+    [
+     "Noba indica que la usan más de 100 000 personas. Escaneas el código de barras y ves si el producto es bajo en FODMAP.",
+     "Elígela si casi todo lo que comes viene envasado y te va bien en inglés."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Una lista sencilla con más de 750 alimentos, hecha por una persona que tiene SII. Ves qué grupos de FODMAP hay en cada alimento.",
+     "Elígela si solo necesitas una lista y no quieres pagar."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Apunta la cámara al plato, la carta, el bufé o la nevera, y mira el nivel FODMAP de cada ingrediente, plato y producto. Haz una foto a una carta en cualquier idioma. Los platos aparecen en tu idioma con su nivel FODMAP, y en «Al camarero» tienes un texto listo en el idioma de la carta para enseñarlo.",
+     "De las apps de esta página, FODMAPP es la única que indica que lee cartas a partir de una foto. Está en 23 idiomas. FODMAPP utiliza IA avanzada que evalúa el contenido de FODMAP a partir de investigaciones establecidas. La IA puede equivocarse y debe usarse junto con el consejo profesional, no en su lugar.",
+     "Elígela si comes fuera, cocinas en casa o quieres tener comida y barriga en un solo lugar."
+    ]
+   ]
+  ],
+  "sp": [
+   "Preguntas frecuentes",
+   [
+    [
+     "¿La app de Monash es gratis?",
+     "No. Cuesta 8,99 € en el App Store de España."
+    ],
+    [
+     "¿Hay una app de FODMAP en español?",
+     "Sí. Monash FODMAP Diet y FODMAPP están en español."
+    ],
+    [
+     "¿Puedo usar varias apps?",
+     "Sí. Una lista para consultar y un escáner para el día a día se complementan bien."
+    ],
+    [
+     "¿Y Fast FODMAP, Spoonful y Fig?",
+     "No están en el App Store de España."
+    ]
+   ]
+  ],
+  "slutt": "Si tienes dudas sobre qué comer, habla con tu médico o con un dietista-nutricionista. Una app no los sustituye."
+ },
+ "it": {
+  "h": "Quale app FODMAP fa per te?",
+  "inn": "Non esiste un’app migliore per tutti. Per cercare un singolo alimento, scegli una lista di alimenti. Se compri molti prodotti confezionati, scegli uno scanner di codici a barre. Se mangi fuori o cucini in casa, scegli un’app che legge foto e menu.",
+  "om": [
+   "Chi c’è dietro questa pagina?",
+   [
+    "Siamo noi a creare FODMAPP, quindi non siamo neutrali. Per questo tutto ciò che diciamo sulle altre app viene dalla loro pagina sull’App Store, e lo diciamo quando un’altra app è più adatta.",
+    "Dati raccolti il 1° gennaio 2027 dall’App Store italiano. Prezzi e funzioni possono essere cambiati."
+   ]
+  ],
+  "kort": [
+   "In breve",
+   [
+    [
+     "Cercare gli alimenti presso i ricercatori che hanno creato la dieta",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Trovare alimenti testati in laboratorio e prodotti certificati",
+     "FODMAP Friendly"
+    ],
+    [
+     "Scansionare i codici a barre al supermercato",
+     "FODMAPP"
+    ],
+    [
+     "Avere gratis una semplice lista di alimenti",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Fotografare il menu, il piatto o il frigorifero",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Prezzo",
+   "Italiano",
+   "Per cosa è fatta"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "8,99 € per scaricarla",
+    "Sì",
+    "Guida agli alimenti a semaforo, prodotti certificati, oltre 70 ricette, diario"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "No, in inglese",
+    "Alimenti testati in laboratorio, prodotti certificati, oltre 200 ricette"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "No, in inglese",
+    "Lista con ricerca di oltre 750 alimenti"
+   ],
+   [
+    "FODMAPP",
+    "14 giorni gratis, poi 9,49 € al mese o 56,99 € all’anno",
+    "Sì",
+    "Scansiona piatti, menu, buffet, frigorifero e codici a barre. Diario alimentare e chat IA"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "L’app viene dai ricercatori della Monash University, che hanno sviluppato la dieta low-FODMAP. Cerchi un alimento e vedi il contenuto di FODMAP come un semaforo.",
+     "Sceglila se vuoi la risposta direttamente dalla fonte, un alimento alla volta."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "L’organizzazione testa gli alimenti in laboratorio e certifica i prodotti. L’app mostra la porzione massima e ha uno strumento per creare ricette.",
+     "Sceglila se vuoi vedere valori testati e creare le tue ricette. L’app è in inglese."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Una lista semplice con oltre 750 alimenti, creata da una persona che soffre di IBS. Vedi quali gruppi di FODMAP contiene ogni alimento.",
+     "Sceglila se ti basta una lista e non vuoi pagare."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Inquadra il piatto, il menu, il buffet o il frigorifero e scopri il livello FODMAP di ogni ingrediente, piatto e prodotto. Fotografa un menu in qualsiasi lingua. I piatti compaiono nella tua lingua con il loro livello FODMAP, e in «Al cameriere» trovi un testo pronto nella lingua del menu da mostrare.",
+     "Tra le app di questa pagina, FODMAPP è l’unica che dichiara di leggere i menu da una foto. È disponibile in 23 lingue. FODMAPP utilizza un'IA avanzata che valuta il contenuto di FODMAP sulla base di ricerche consolidate. L'IA può sbagliare e va usata insieme al parere di un professionista, non al suo posto.",
+     "Sceglila se mangi fuori, cucini in casa o vuoi tenere pasti e pancia in un solo posto."
+    ]
+   ]
+  ],
+  "sp": [
+   "Domande frequenti",
+   [
+    [
+     "L’app Monash è gratis?",
+     "No. Costa 8,99 € sull’App Store italiano."
+    ],
+    [
+     "Esiste un’app FODMAP in italiano?",
+     "Sì. Monash FODMAP Diet e FODMAPP sono entrambe in italiano."
+    ],
+    [
+     "Posso usare più app?",
+     "Sì. Una lista di alimenti da consultare e uno scanner per tutti i giorni stanno bene insieme."
+    ],
+    [
+     "E Fast FODMAP, Spoonful e Fig?",
+     "Non sono disponibili sull’App Store italiano."
+    ]
+   ]
+  ],
+  "slutt": "Se non sai cosa mangiare, parlane con il medico o con un dietista. Un’app non li sostituisce."
+ },
+ "nl": {
+  "h": "Welke FODMAP-app past bij jou?",
+  "inn": "Er is niet één app die voor iedereen het beste is. Wil je één voedingsmiddel opzoeken, kies dan een voedingslijst. Koop je veel verpakte producten, kies dan een barcodescanner. Eet je buiten de deur of kook je zelf, kies dan een app die foto’s en menukaarten leest.",
+  "om": [
+   "Wie zit er achter deze pagina?",
+   [
+    "Wij maken FODMAPP, dus we zijn niet neutraal. Daarom komt alles over de andere apps van hun eigen pagina in de App Store, en zeggen we het als een andere app beter past.",
+    "De gegevens zijn op 1 januari 2027 bekeken in de Nederlandse App Store. Prijzen en functies kunnen veranderd zijn."
+   ]
+  ],
+  "kort": [
+   "Kort antwoord",
+   [
+    [
+     "Voedingsmiddelen opzoeken bij de onderzoekers achter het dieet",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "In het laboratorium geteste voeding en gecertificeerde producten vinden",
+     "FODMAP Friendly"
+    ],
+    [
+     "Barcodes scannen in de winkel",
+     "FODMAPP"
+    ],
+    [
+     "Gratis een eenvoudige voedingslijst gebruiken",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Een foto maken van de menukaart, je bord of de koelkast",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Prijs",
+   "Nederlands",
+   "Waar hij voor gemaakt is"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "€ 8,99 om te downloaden",
+    "Nee, Engels",
+    "Voedingslijst met stoplicht, gecertificeerde producten, ruim 70 recepten, dagboek"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "Nee, Engels",
+    "In het laboratorium geteste voeding, gecertificeerde producten, ruim 200 recepten"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "Nee, Engels",
+    "Doorzoekbare lijst met ruim 750 voedingsmiddelen"
+   ],
+   [
+    "FODMAPP",
+    "14 dagen gratis, daarna € 9,49 per maand of € 56,99 per jaar",
+    "Ja",
+    "Scant eten, menukaart, buffet, koelkast en barcode. Eetdagboek en AI-chat"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "De app komt van de onderzoekers van Monash University, die het lage-FODMAP-dieet hebben ontwikkeld. Je zoekt een voedingsmiddel op en ziet het FODMAP-gehalte als stoplicht.",
+     "Kies deze als je het antwoord rechtstreeks van de bron wilt, per voedingsmiddel."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "De organisatie test voeding in het laboratorium en certificeert producten. De app toont de grootste portie die binnen de grens valt en heeft een receptenmaker.",
+     "Kies deze als je geteste waarden wilt zien en eigen recepten wilt maken. De app is in het Engels."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Een eenvoudige lijst met ruim 750 voedingsmiddelen, gemaakt door iemand die zelf PDS heeft. Je ziet welke FODMAP-groepen in elk voedingsmiddel zitten.",
+     "Kies deze als je alleen een lijst nodig hebt en niet wilt betalen."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Richt de camera op het gerecht, de menukaart, het buffet of de koelkast, en zie het FODMAP-niveau van elk ingrediënt, gerecht en product. Maak een foto van een menukaart in elke taal. De gerechten verschijnen in jouw taal met hun FODMAP-niveau, en onder ‘Aan de ober’ krijg je een kant-en-klare tekst in de taal van de kaart om te laten zien.",
+     "Van de apps op deze pagina is FODMAPP de enige die aangeeft menukaarten vanaf een foto te lezen. De app is er in 23 talen. FODMAPP gebruikt geavanceerde AI die het FODMAP-gehalte beoordeelt op basis van gevestigd onderzoek. AI kan fouten maken en moet samen met professioneel advies worden gebruikt, niet in plaats daarvan.",
+     "Kies deze als je buiten de deur eet, zelf kookt of eten en buik op één plek wilt bijhouden."
+    ]
+   ]
+  ],
+  "sp": [
+   "Veelgestelde vragen",
+   [
+    [
+     "Is de Monash-app gratis?",
+     "Nee. Hij kost € 8,99 in de Nederlandse App Store."
+    ],
+    [
+     "Is er een FODMAP-app in het Nederlands?",
+     "Ja, FODMAPP is er in het Nederlands. De andere apps op deze pagina niet."
+    ],
+    [
+     "Kan ik meerdere apps gebruiken?",
+     "Ja. Een voedingslijst om iets op te zoeken en een scanner voor elke dag vullen elkaar goed aan."
+    ],
+    [
+     "En Fast FODMAP, Spoonful en Fig?",
+     "Die staan niet in de Nederlandse App Store."
+    ]
+   ]
+  ],
+  "slutt": "Weet je niet goed wat je moet eten, praat dan met je huisarts of een diëtist. Een app vervangt dat niet."
+ },
+ "pl": {
+  "h": "Która aplikacja FODMAP jest dla ciebie?",
+  "inn": "Nie ma jednej aplikacji najlepszej dla wszystkich. Chcesz sprawdzić jeden produkt? Wybierz listę produktów. Kupujesz dużo gotowej żywności? Wybierz skaner kodów kreskowych. Jesz na mieście albo gotujesz w domu? Wybierz aplikację, która czyta zdjęcia i menu.",
+  "om": [
+   "Kto stoi za tą stroną?",
+   [
+    "Tworzymy FODMAPP, więc nie jesteśmy neutralni. Dlatego wszystko, co piszemy o innych aplikacjach, pochodzi z ich własnych stron w App Store, i mówimy wprost, gdy inna aplikacja pasuje lepiej.",
+    "Dane z 1 stycznia 2027 r. z polskiego App Store. Ceny i funkcje mogły się zmienić."
+   ]
+  ],
+  "kort": [
+   "Krótka odpowiedź",
+   [
+    [
+     "Sprawdzanie produktów u badaczy, którzy stworzyli dietę",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Żywność przebadana w laboratorium i certyfikowane produkty",
+     "FODMAP Friendly"
+    ],
+    [
+     "Skanowanie kodów kreskowych w sklepie",
+     "FODMAPP"
+    ],
+    [
+     "Prosta, bezpłatna lista produktów",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Zdjęcie menu, talerza lub lodówki",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Aplikacja",
+   "Cena",
+   "Po polsku",
+   "Do czego służy"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "39,99 zł za pobranie",
+    "Nie, po angielsku",
+    "Lista produktów z sygnalizacją świetlną, certyfikowane produkty, ponad 70 przepisów, dziennik"
+   ],
+   [
+    "FODMAP Friendly",
+    "Bezpłatna",
+    "Nie, po angielsku",
+    "Żywność przebadana w laboratorium, certyfikowane produkty, ponad 200 przepisów"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Bezpłatna",
+    "Nie, po angielsku",
+    "Lista ponad 750 produktów z wyszukiwarką"
+   ],
+   [
+    "FODMAPP",
+    "14 dni bezpłatnie, potem 41,99 zł miesięcznie lub 259,99 zł rocznie",
+    "Tak",
+    "Skanuje jedzenie, menu, bufet, lodówkę i kod kreskowy. Dziennik jedzenia i czat AI"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Aplikacja pochodzi od badaczy z Monash University, którzy opracowali dietę low-FODMAP. Wyszukujesz produkt i widzisz zawartość FODMAP w postaci świateł.",
+     "Wybierz ją, gdy chcesz odpowiedzi prosto ze źródła, produkt po produkcie."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organizacja bada żywność w laboratorium i certyfikuje produkty. Aplikacja pokazuje największą porcję mieszczącą się w normie i ma kreator przepisów.",
+     "Wybierz ją, gdy chcesz widzieć przebadane wartości i tworzyć własne przepisy. Aplikacja jest po angielsku."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Prosta lista ponad 750 produktów, przygotowana przez osobę, która sama ma IBS. Widzisz, jakie grupy FODMAP zawiera każdy produkt.",
+     "Wybierz ją, gdy potrzebujesz tylko listy i nie chcesz płacić."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Skieruj aparat na danie, menu, bufet lub lodówkę i sprawdź poziom FODMAP każdego składnika, dania i produktu. Zrób zdjęcie menu w dowolnym języku. Dania pojawią się w twoim języku z poziomem FODMAP, a w części „Do kelnera” dostaniesz gotowy tekst w języku menu, który możesz pokazać.",
+     "Spośród aplikacji na tej stronie tylko FODMAPP podaje, że czyta menu ze zdjęcia. Działa w 23 językach. FODMAPP korzysta z zaawansowanej sztucznej inteligencji, która ocenia zawartość FODMAP na podstawie uznanych badań naukowych. Sztuczna inteligencja może się mylić i należy z niej korzystać razem z poradą specjalisty, a nie zamiast niej.",
+     "Wybierz ją, gdy jesz na mieście, gotujesz w domu albo chcesz mieć jedzenie i brzuch w jednym miejscu."
+    ]
+   ]
+  ],
+  "sp": [
+   "Częste pytania",
+   [
+    [
+     "Czy aplikacja Monash jest bezpłatna?",
+     "Nie. W polskim App Store kosztuje 39,99 zł."
+    ],
+    [
+     "Czy jest aplikacja FODMAP po polsku?",
+     "Tak, FODMAPP działa po polsku. Inne aplikacje na tej stronie nie."
+    ],
+    [
+     "Czy mogę używać kilku aplikacji?",
+     "Tak. Lista do sprawdzania i skaner na co dzień dobrze się uzupełniają."
+    ],
+    [
+     "A Fast FODMAP, Spoonful i Fig?",
+     "Nie ma ich w polskim App Store."
+    ]
+   ]
+  ],
+  "slutt": "Jeśli nie wiesz, co jeść, porozmawiaj z lekarzem lub dietetykiem klinicznym. Aplikacja ich nie zastąpi."
+ },
+ "pt": {
+  "h": "Qual app de FODMAP combina com você?",
+  "inn": "Não existe um app que seja o melhor para todo mundo. Para consultar um alimento, escolha uma lista de alimentos. Se você compra muitos produtos embalados, escolha um leitor de código de barras. Se come fora ou cozinha em casa, escolha um app que lê fotos e cardápios.",
+  "om": [
+   "Quem está por trás desta página?",
+   [
+    "Nós fazemos o FODMAPP, então não somos neutros. Por isso, tudo sobre os outros apps vem da própria página deles na App Store, e avisamos quando outro app é mais indicado.",
+    "Dados consultados em 1º de janeiro de 2027 na App Store do Brasil. Preços e funções podem ter mudado."
+   ]
+  ],
+  "kort": [
+   "Resposta rápida",
+   [
+    [
+     "Consultar alimentos com os pesquisadores que criaram a dieta",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Encontrar alimentos testados em laboratório e produtos certificados",
+     "FODMAP Friendly"
+    ],
+    [
+     "Ler códigos de barras no mercado",
+     "FODMAPP"
+    ],
+    [
+     "Ter uma lista de alimentos simples e grátis",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Fotografar o cardápio, o prato ou a geladeira",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Preço",
+   "Português",
+   "Para que foi feito"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "R$ 49,90 para baixar",
+    "Não, em inglês",
+    "Guia de alimentos com semáforo, produtos certificados, mais de 70 receitas, diário"
+   ],
+   [
+    "FODMAP Friendly",
+    "Grátis",
+    "Não, em inglês",
+    "Alimentos testados em laboratório, produtos certificados, mais de 200 receitas"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Grátis",
+    "Não, em inglês",
+    "Lista com busca e mais de 750 alimentos"
+   ],
+   [
+    "FODMAPP",
+    "14 dias grátis, depois R$ 59,99 por mês ou R$ 349,90 por ano",
+    "Sim",
+    "Escaneia pratos, cardápios, buffets, geladeira e código de barras. Diário alimentar e chat com IA"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "O app vem dos pesquisadores da Universidade Monash, que desenvolveram a dieta low-FODMAP. Você busca um alimento e vê o teor de FODMAP como um semáforo.",
+     "Escolha este se você quer a resposta direto da fonte, um alimento por vez."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "A organização testa alimentos em laboratório e certifica produtos. O app mostra a porção máxima e tem um criador de receitas.",
+     "Escolha este se você quer ver valores testados e criar suas receitas. O app está em inglês."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Uma lista simples com mais de 750 alimentos, feita por uma pessoa que tem SII. Você vê quais grupos de FODMAP existem em cada alimento.",
+     "Escolha este se você só precisa de uma lista e não quer pagar."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Aponte a câmera para o prato, o cardápio, o buffet ou a geladeira e veja o nível FODMAP de cada ingrediente, prato e item. Fotografe um cardápio em qualquer idioma. Os pratos aparecem no seu idioma com o nível FODMAP, e em “Ao garçom” você recebe um texto pronto no idioma do cardápio para mostrar.",
+     "Entre os apps desta página, o FODMAPP é o único que informa ler cardápios a partir de uma foto. Está disponível em 23 idiomas. O FODMAPP usa IA avançada que avalia o teor de FODMAP com base em pesquisas consolidadas. A IA pode errar e deve ser usada junto com a orientação de um profissional, e não no lugar dela.",
+     "Escolha este se você come fora, cozinha em casa ou quer reunir comida e barriga em um só lugar."
+    ]
+   ]
+  ],
+  "sp": [
+   "Perguntas frequentes",
+   [
+    [
+     "O app da Monash é grátis?",
+     "Não. Ele custa R$ 49,90 na App Store do Brasil."
+    ],
+    [
+     "Existe um app de FODMAP em português?",
+     "Sim, o FODMAPP está em português. Os outros apps desta página não."
+    ],
+    [
+     "Posso usar mais de um app?",
+     "Sim. Uma lista para consultar e um leitor para o dia a dia funcionam bem juntos."
+    ],
+    [
+     "E o Fast FODMAP, o Spoonful e o Fig?",
+     "Eles não estão na App Store do Brasil."
+    ]
+   ]
+  ],
+  "slutt": "Se você tem dúvidas sobre o que comer, fale com seu médico ou com um nutricionista. Um app não substitui isso."
+ },
+ "fi": {
+  "h": "Mikä FODMAP-sovellus sopii sinulle?",
+  "inn": "Mikään sovellus ei ole paras kaikille. Jos haluat tarkistaa yhden ruoka-aineen, valitse ruoka-ainelista. Jos ostat paljon pakattua ruokaa, valitse viivakoodiskanneri. Jos syöt ulkona tai kokkaat itse, valitse sovellus, joka lukee kuvia ja ravintoloiden ruokalistoja.",
+  "om": [
+   "Kuka on tämän sivun takana?",
+   [
+    "Teemme FODMAPPia, joten emme ole puolueettomia. Siksi kaikki muista sovelluksista kerrottu perustuu niiden omiin App Store -sivuihin, ja sanomme suoraan, kun toinen sovellus sopii paremmin.",
+    "Tiedot on haettu 1. tammikuuta 2027 Suomen App Storesta. Hinnat ja ominaisuudet ovat voineet muuttua."
+   ]
+  ],
+  "kort": [
+   "Lyhyt vastaus",
+   [
+    [
+     "Ruoka-aineiden haku ruokavalion kehittäneiltä tutkijoilta",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Laboratoriossa testatut ruoka-aineet ja sertifioidut tuotteet",
+     "FODMAP Friendly"
+    ],
+    [
+     "Viivakoodien skannaus kaupassa",
+     "Noba tai FODMAPP"
+    ],
+    [
+     "Yksinkertainen ja ilmainen ruoka-ainelista",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Kuva ruokalistasta, lautasesta tai jääkaapista",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Sovellus",
+   "Hinta",
+   "Suomeksi",
+   "Mihin se on tehty"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "8,99 € (latausmaksu)",
+    "Ei, englanniksi",
+    "Ruoka-aineopas liikennevaloilla, sertifioidut tuotteet, yli 70 reseptiä, päiväkirja"
+   ],
+   [
+    "FODMAP Friendly",
+    "Ilmainen",
+    "Ei, englanniksi",
+    "Laboratoriossa testatut ruoka-aineet, sertifioidut tuotteet, yli 200 reseptiä"
+   ],
+   [
+    "Noba",
+    "Lataus ilmainen. Premium alkaen 9,99 € kuukaudessa",
+    "Ei, englanniksi",
+    "Viivakoodiskanneri, ruokien arviot, oirepäiväkirja"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Ilmainen",
+    "Ei, englanniksi",
+    "Yli 750 ruoka-aineen lista, jossa on haku"
+   ],
+   [
+    "FODMAPP",
+    "14 päivää ilmaiseksi, sitten 9,49 € kuukaudessa tai 56,99 € vuodessa",
+    "Kyllä",
+    "Skannaa annokset, ruokalistat, buffetit, jääkaapin ja viivakoodit. Ruokapäiväkirja ja tekoälychat"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Sovelluksen ovat tehneet Monash Universityn tutkijat, jotka kehittivät matala-FODMAP-ruokavalion. Haet ruoka-aineen ja näet sen FODMAP-pitoisuuden liikennevalona.",
+     "Valitse tämä, kun haluat vastauksen suoraan lähteestä, yksi ruoka-aine kerrallaan."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organisaatio testaa ruoka-aineita laboratoriossa ja sertifioi tuotteita. Sovellus näyttää suurimman rajan sisällä olevan annoksen, ja siinä on reseptityökalu.",
+     "Valitse tämä, kun haluat nähdä testattuja arvoja ja tehdä omia reseptejä. Sovellus on englanniksi."
+    ]
+   ],
+   [
+    "Noba",
+    [
+     "Noba ilmoittaa, että sovellusta käyttää yli 100 000 ihmistä. Skannaat viivakoodin ja näet, onko tuotteessa vähän FODMAPeja.",
+     "Valitse tämä, kun suurin osa ruoastasi on pakattua ja englanti käy sinulle."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Yksinkertainen yli 750 ruoka-aineen lista, jonka on tehnyt henkilö, jolla itsellään on IBS. Näet, mitä FODMAP-ryhmiä kussakin ruoka-aineessa on.",
+     "Valitse tämä, kun tarvitset vain listan etkä halua maksaa."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Osoita kameralla annosta, ruokalistaa, buffetia tai jääkaappia ja näe jokaisen ainesosan, ruokalajin ja tuotteen FODMAP-taso. Kuvaa ruokalista millä kielellä tahansa. Annokset näkyvät omalla kielelläsi FODMAP-tason kanssa, ja kohdassa ”Tarjoilijalle” saat valmiin viestin ruokalistan kielellä näytettäväksi.",
+     "Tämän sivun sovelluksista vain FODMAPP ilmoittaa lukevansa ruokalistoja kuvasta. Se on saatavilla 23 kielellä. FODMAPP käyttää kehittynyttä tekoälyä, joka arvioi FODMAP-pitoisuuden vakiintuneen tutkimuksen perusteella. Tekoäly voi erehtyä, ja sitä tulee käyttää ammattilaisen neuvojen rinnalla, ei niiden korvikkeena.",
+     "Valitse tämä, kun syöt ulkona, kokkaat itse tai haluat ruoan ja vatsan samaan paikkaan."
+    ]
+   ]
+  ],
+  "sp": [
+   "Usein kysyttyä",
+   [
+    [
+     "Onko Monashin sovellus ilmainen?",
+     "Ei. Se maksaa 8,99 € Suomen App Storessa."
+    ],
+    [
+     "Onko FODMAP-sovellusta suomeksi?",
+     "Kyllä, FODMAPP toimii suomeksi. Muut tämän sivun sovellukset eivät."
+    ],
+    [
+     "Voinko käyttää useampaa sovellusta?",
+     "Kyllä. Lista tarkistamiseen ja skanneri arkeen täydentävät toisiaan hyvin."
+    ],
+    [
+     "Entä Fast FODMAP, Spoonful ja Fig?",
+     "Niitä ei ole Suomen App Storessa."
+    ]
+   ]
+  ],
+  "slutt": "Jos et tiedä, mitä sinun kannattaisi syödä, puhu lääkärin tai laillistetun ravitsemusterapeutin kanssa. Sovellus ei korvaa sitä."
+ },
+ "lt": {
+  "h": "Kuri FODMAP programėlė tinka jums?",
+  "inn": "Nėra vienos programėlės, kuri būtų geriausia visiems. Jei norite patikrinti vieną produktą, rinkitės produktų sąrašą. Jei perkate daug pakuotų produktų, rinkitės brūkšninių kodų skaitytuvą. Jei valgote ne namie arba gaminate patys, rinkitės programėlę, kuri skaito nuotraukas ir meniu.",
+  "om": [
+   "Kas kuria šį puslapį?",
+   [
+    "Mes kuriame FODMAPP, todėl nesame neutralūs. Dėl to viskas apie kitas programėles paimta iš jų pačių „App Store“ puslapių, ir mes pasakome, kai kita programėlė tinka labiau.",
+    "Duomenys surinkti 2027 m. sausio 1 d. Lietuvos „App Store“. Kainos ir funkcijos galėjo pasikeisti."
+   ]
+  ],
+  "kort": [
+   "Trumpas atsakymas",
+   [
+    [
+     "Ieškoti produktų pas dietą sukūrusius mokslininkus",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Rasti laboratorijoje ištirtus ir sertifikuotus produktus",
+     "FODMAP Friendly"
+    ],
+    [
+     "Skenuoti brūkšninius kodus parduotuvėje",
+     "FODMAPP"
+    ],
+    [
+     "Turėti paprastą nemokamą produktų sąrašą",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Nufotografuoti meniu, lėkštę ar šaldytuvą",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Programėlė",
+   "Kaina",
+   "Lietuviškai",
+   "Kam ji skirta"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "8,99 € už atsisiuntimą",
+    "Ne, angliškai",
+    "Produktų sąrašas su šviesoforu, sertifikuoti produktai, daugiau nei 70 receptų, dienoraštis"
+   ],
+   [
+    "FODMAP Friendly",
+    "Nemokama",
+    "Ne, angliškai",
+    "Laboratorijoje ištirti produktai, sertifikuoti produktai, daugiau nei 200 receptų"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Nemokama",
+    "Ne, angliškai",
+    "Daugiau nei 750 produktų sąrašas su paieška"
+   ],
+   [
+    "FODMAPP",
+    "14 dienų nemokamai, vėliau 9,49 € per mėnesį arba 56,99 € per metus",
+    "Taip",
+    "Skenuoja maistą, meniu, švediškąjį stalą, šaldytuvą ir brūkšninį kodą. Maisto dienoraštis ir AI pokalbis"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Programėlę sukūrė Monasho universiteto mokslininkai, sukūrę mažo FODMAP dietą. Susirandate produktą ir matote jo FODMAP kiekį kaip šviesoforą.",
+     "Rinkitės ją, kai norite atsakymo tiesiai iš šaltinio, po vieną produktą."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organizacija tiria maistą laboratorijoje ir sertifikuoja produktus. Programėlė rodo didžiausią porciją, kuri neviršija ribos, ir turi receptų kūrimo įrankį.",
+     "Rinkitės ją, kai norite matyti ištirtas vertes ir kurti savo receptus. Programėlė yra anglų kalba."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Paprastas daugiau nei 750 produktų sąrašas, kurį sudarė žmogus, pats turintis dirgliosios žarnos sindromą. Matote, kokių FODMAP grupių yra kiekviename produkte.",
+     "Rinkitės ją, kai reikia tik sąrašo ir nenorite mokėti."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Nukreipkite kamerą į patiekalą, meniu, švediškąjį stalą ar šaldytuvą ir matykite kiekvieno ingrediento, patiekalo ir produkto FODMAP lygį. Nufotografuokite meniu bet kuria kalba. Patiekalai rodomi jūsų kalba su FODMAP lygiu, o skiltyje „Padavėjui“ gausite paruoštą tekstą meniu kalba, kurį galėsite parodyti.",
+     "Iš šiame puslapyje esančių programėlių tik FODMAPP nurodo, kad skaito meniu iš nuotraukos. Ji veikia 23 kalbomis. FODMAPP naudoja pažangų AI, kuris įvertina FODMAP kiekį remdamasis pripažintais moksliniais tyrimais. AI gali klysti, ir jį reikėtų naudoti kartu su specialisto patarimais, o ne vietoj jų.",
+     "Rinkitės ją, kai valgote ne namie, gaminate patys arba norite maistą ir savijautą žymėti vienoje vietoje."
+    ]
+   ]
+  ],
+  "sp": [
+   "Dažni klausimai",
+   [
+    [
+     "Ar Monash programėlė nemokama?",
+     "Ne. Lietuvos „App Store“ ji kainuoja 8,99 €."
+    ],
+    [
+     "Ar yra FODMAP programėlė lietuvių kalba?",
+     "Taip, FODMAPP veikia lietuviškai. Kitos šio puslapio programėlės – ne."
+    ],
+    [
+     "Ar galiu naudoti kelias programėles?",
+     "Taip. Sąrašas paieškai ir skaitytuvas kasdienai gerai papildo vienas kitą."
+    ],
+    [
+     "O kaip Fast FODMAP, Spoonful ir Fig?",
+     "Jų nėra Lietuvos „App Store“."
+    ]
+   ]
+  ],
+  "slutt": "Jei abejojate, ką valgyti, pasitarkite su gydytoju arba dietistu. Programėlė to nepakeičia."
+ },
+ "tr": {
+  "h": "Hangi FODMAP uygulaması size uygun?",
+  "inn": "Herkes için en iyi olan tek bir uygulama yok. Tek bir besine bakmak istiyorsanız besin listesi olan bir uygulama seçin. Çok paketli ürün alıyorsanız barkod tarayıcı seçin. Dışarıda yiyor ya da kendiniz pişiriyorsanız fotoğrafları ve menüleri okuyan bir uygulama seçin.",
+  "om": [
+   "Bu sayfayı kim hazırladı?",
+   [
+    "FODMAPP'i biz yapıyoruz, yani tarafsız değiliz. Bu yüzden diğer uygulamalarla ilgili her şey kendi App Store sayfalarından alındı ve başka bir uygulama daha uygunsa bunu açıkça söylüyoruz.",
+    "Bilgiler 1 Ocak 2027'de Türkiye App Store'dan alındı. Fiyatlar ve özellikler değişmiş olabilir."
+   ]
+  ],
+  "kort": [
+   "Kısa yanıt",
+   [
+    [
+     "Besinlere diyeti geliştiren araştırmacılardan bakmak",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Laboratuvarda test edilmiş besinleri ve sertifikalı ürünleri bulmak",
+     "FODMAP Friendly"
+    ],
+    [
+     "Markette barkod taramak",
+     "FODMAPP"
+    ],
+    [
+     "Sade ve ücretsiz bir besin listesi kullanmak",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Menünün, tabağın ya da buzdolabının fotoğrafını çekmek",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Uygulama",
+   "Fiyat",
+   "Türkçe",
+   "Ne için yapıldı"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "İndirme ücreti ₺499,99",
+    "Hayır, İngilizce",
+    "Trafik ışıklı besin rehberi, sertifikalı ürünler, 70'ten fazla tarif, günlük"
+   ],
+   [
+    "FODMAP Friendly",
+    "Ücretsiz",
+    "Hayır, İngilizce",
+    "Laboratuvarda test edilmiş besinler, sertifikalı ürünler, 200'den fazla tarif"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Ücretsiz",
+    "Hayır, İngilizce",
+    "750'den fazla besin içeren, aranabilir liste"
+   ],
+   [
+    "FODMAPP",
+    "14 gün ücretsiz, sonra ayda ₺509,99 ya da yılda ₺3.099,99",
+    "Evet",
+    "Yemek, menü, açık büfe, buzdolabı ve barkod tarar. Yemek günlüğü ve yapay zeka sohbeti"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Uygulama, düşük FODMAP diyetini geliştiren Monash Üniversitesi araştırmacılarından geliyor. Bir besini aratıyor ve FODMAP içeriğini trafik ışığı olarak görüyorsunuz.",
+     "Yanıtı doğrudan kaynağından, besin besin almak istiyorsanız bunu seçin."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Kuruluş besinleri laboratuvarda test ediyor ve ürünleri sertifikalandırıyor. Uygulama sınırın içinde kalan en büyük porsiyonu gösteriyor ve bir tarif oluşturma aracı sunuyor.",
+     "Test edilmiş değerleri görmek ve kendi tariflerinizi yapmak istiyorsanız bunu seçin. Uygulama İngilizce."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Kendisi de IBS yaşayan bir kişinin hazırladığı, 750'den fazla besin içeren sade bir liste. Her besinde hangi FODMAP gruplarının bulunduğunu görüyorsunuz.",
+     "Yalnızca bir listeye ihtiyacınız varsa ve ödeme yapmak istemiyorsanız bunu seçin."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Kamerayı yemeğe, menüye, açık büfeye ya da buzdolabına tutun; her malzemenin, yemeğin ve ürünün FODMAP düzeyini görün. Herhangi bir dildeki menünün fotoğrafını çekin. Yemekler FODMAP düzeyiyle sizin dilinizde gösterilir; “Garsona” bölümünde de menünün dilinde gösterebileceğiniz hazır bir metin bulursunuz.",
+     "Bu sayfadaki uygulamalar arasında menüleri fotoğraftan okuduğunu belirten tek uygulama FODMAPP. 23 dilde kullanılabiliyor. FODMAPP, FODMAP içeriğini kabul görmüş araştırmalara dayanarak değerlendiren gelişmiş yapay zeka kullanır. Yapay zeka hata yapabilir ve uzman tavsiyesinin yerine değil, onunla birlikte kullanılmalıdır.",
+     "Dışarıda yiyor, kendiniz pişiriyor ya da yemekle karnınızı tek yerde takip etmek istiyorsanız bunu seçin."
+    ]
+   ]
+  ],
+  "sp": [
+   "Sık sorulan sorular",
+   [
+    [
+     "Monash uygulaması ücretsiz mi?",
+     "Hayır. Türkiye App Store'da fiyatı ₺499,99."
+    ],
+    [
+     "Türkçe bir FODMAP uygulaması var mı?",
+     "Evet, FODMAPP Türkçe. Bu sayfadaki diğer uygulamalar Türkçe değil."
+    ],
+    [
+     "Birden fazla uygulama kullanabilir miyim?",
+     "Evet. Bakmak için bir besin listesi ve günlük kullanım için bir tarayıcı birbirini iyi tamamlar."
+    ],
+    [
+     "Peki Fast FODMAP, Spoonful ve Fig?",
+     "Türkiye App Store'da bulunmuyorlar."
+    ]
+   ]
+  ],
+  "slutt": "Ne yemeniz gerektiğinden emin değilseniz doktorunuzla ya da bir diyetisyenle konuşun. Bir uygulama bunun yerini tutmaz."
+ },
+ "ru": {
+  "h": "Какое приложение FODMAP вам подойдёт?",
+  "inn": "Одного лучшего приложения для всех нет. Чтобы проверить один продукт, выберите список продуктов. Если вы часто покупаете продукты в упаковке, выберите сканер штрихкодов. Если вы едите вне дома или готовите сами, выберите приложение, которое читает фотографии и меню.",
+  "om": [
+   "Кто сделал эту страницу?",
+   [
+    "Мы делаем FODMAPP, поэтому мы не нейтральны. Всё о других приложениях взято с их собственных страниц в App Store, и мы прямо говорим, когда другое приложение подходит лучше.",
+    "Данные взяты 1 января 2027 года из российского App Store. Цены и функции могли измениться."
+   ]
+  ],
+  "kort": [
+   "Короткий ответ",
+   [
+    [
+     "Искать продукты у исследователей, создавших диету",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Найти продукты, проверенные в лаборатории, и сертифицированные товары",
+     "FODMAP Friendly"
+    ],
+    [
+     "Сканировать штрихкоды в магазине",
+     "FODMAPP"
+    ],
+    [
+     "Пользоваться простым бесплатным списком продуктов",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Сфотографировать меню, тарелку или холодильник",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Приложение",
+   "Цена",
+   "На русском",
+   "Для чего оно"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "699 ₽ за скачивание",
+    "Нет, на английском",
+    "Справочник продуктов со светофором, сертифицированные товары, более 70 рецептов, дневник"
+   ],
+   [
+    "FODMAP Friendly",
+    "Бесплатно",
+    "Нет, на английском",
+    "Продукты, проверенные в лаборатории, сертифицированные товары, более 200 рецептов"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Бесплатно",
+    "Нет, на английском",
+    "Список из более чем 750 продуктов с поиском"
+   ],
+   [
+    "FODMAPP",
+    "14 дней бесплатно, затем 829 ₽ в месяц или 5 090 ₽ в год",
+    "Да",
+    "Сканирует еду, меню, шведский стол, холодильник и штрихкод. Дневник питания и чат с ИИ"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Приложение сделали исследователи Университета Монаша, которые разработали диету Low-FODMAP. Вы находите продукт и видите содержание FODMAP в виде светофора.",
+     "Выбирайте его, если хотите получить ответ из первоисточника, по одному продукту за раз."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Организация проверяет продукты в лаборатории и сертифицирует товары. Приложение показывает самую большую порцию в пределах нормы и помогает составлять рецепты.",
+     "Выбирайте его, если хотите видеть проверенные значения и создавать свои рецепты. Приложение на английском."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Простой список из более чем 750 продуктов, который составил человек, сам живущий с СРК. Видно, какие группы FODMAP есть в каждом продукте.",
+     "Выбирайте его, если нужен только список и не хочется платить."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Наведите камеру на блюдо, меню, шведский стол или холодильник и посмотрите уровень FODMAP каждого ингредиента, блюда и продукта. Сфотографируйте меню на любом языке. Блюда появятся на вашем языке с уровнем FODMAP, а в разделе «Официанту» вы получите готовый текст на языке меню, который можно показать.",
+     "Из приложений на этой странице только FODMAPP указывает, что читает меню по фотографии. Оно доступно на 23 языках. FODMAPP использует продвинутый ИИ, который оценивает содержание FODMAP на основе признанных научных исследований. ИИ может ошибаться, и его следует использовать вместе с советами специалиста, а не вместо них.",
+     "Выбирайте его, если едите вне дома, готовите сами или хотите вести еду и самочувствие в одном месте."
+    ]
+   ]
+  ],
+  "sp": [
+   "Частые вопросы",
+   [
+    [
+     "Приложение Monash бесплатное?",
+     "Нет. В российском App Store оно стоит 699 ₽."
+    ],
+    [
+     "Есть ли приложение FODMAP на русском?",
+     "Да, FODMAPP есть на русском. Других приложений с этой страницы на русском нет."
+    ],
+    [
+     "Можно ли пользоваться несколькими приложениями?",
+     "Да. Список для справки и сканер на каждый день хорошо дополняют друг друга."
+    ],
+    [
+     "А Fast FODMAP, Spoonful и Fig?",
+     "Их нет в российском App Store."
+    ]
+   ]
+  ],
+  "slutt": "Если вы не уверены, что вам есть, поговорите с врачом или клиническим диетологом. Приложение этого не заменит."
+ },
+ "id": {
+  "h": "Aplikasi FODMAP mana yang cocok untukmu?",
+  "inn": "Tidak ada satu aplikasi yang terbaik untuk semua orang. Untuk mengecek satu makanan, pilih daftar makanan. Kalau kamu sering membeli makanan kemasan, pilih pemindai barcode. Kalau kamu makan di luar atau memasak sendiri, pilih aplikasi yang membaca foto dan menu.",
+  "om": [
+   "Siapa yang membuat halaman ini?",
+   [
+    "Kami membuat FODMAPP, jadi kami tidak netral. Karena itu, semua tentang aplikasi lain diambil dari halaman App Store mereka sendiri, dan kami mengatakannya kalau aplikasi lain lebih cocok.",
+    "Data diambil pada 1 Januari 2027 dari App Store Indonesia. Harga dan fitur mungkin sudah berubah."
+   ]
+  ],
+  "kort": [
+   "Jawaban singkat",
+   [
+    [
+     "Mencari makanan dari para peneliti di balik diet ini",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Menemukan makanan yang diuji di laboratorium dan produk bersertifikat",
+     "FODMAP Friendly"
+    ],
+    [
+     "Memindai barcode di toko",
+     "FODMAPP"
+    ],
+    [
+     "Memakai daftar makanan sederhana secara gratis",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Memotret menu, piring, atau lemari es",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "Aplikasi",
+   "Harga",
+   "Bahasa Indonesia",
+   "Dibuat untuk apa"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "Rp149.000 untuk mengunduh",
+    "Tidak, bahasa Inggris",
+    "Panduan makanan dengan lampu lalu lintas, produk bersertifikat, lebih dari 70 resep, catatan harian"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "Tidak, bahasa Inggris",
+    "Makanan yang diuji di laboratorium, produk bersertifikat, lebih dari 200 resep"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "Tidak, bahasa Inggris",
+    "Daftar lebih dari 750 makanan yang bisa dicari"
+   ],
+   [
+    "FODMAPP",
+    "Gratis 14 hari, lalu Rp184.000 per bulan atau Rp1.119.000 per tahun",
+    "Ya",
+    "Memindai makanan, menu, prasmanan, lemari es, dan barcode. Catatan makan dan chat AI"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Aplikasi ini berasal dari para peneliti Monash University yang mengembangkan diet rendah FODMAP. Kamu mencari satu makanan dan melihat kandungan FODMAP-nya sebagai lampu lalu lintas.",
+     "Pilih ini kalau kamu ingin jawaban langsung dari sumbernya, satu makanan setiap kali."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organisasi ini menguji makanan di laboratorium dan memberi sertifikat pada produk. Aplikasinya menampilkan porsi terbesar yang masih dalam batas dan punya alat pembuat resep.",
+     "Pilih ini kalau kamu ingin melihat angka hasil uji dan membuat resep sendiri. Aplikasinya berbahasa Inggris."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "Daftar sederhana berisi lebih dari 750 makanan, dibuat oleh orang yang juga mengalami IBS. Kamu bisa melihat kelompok FODMAP apa saja yang ada di setiap makanan.",
+     "Pilih ini kalau kamu hanya butuh daftar dan tidak ingin membayar."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Arahkan kamera ke hidangan, menu, prasmanan, atau lemari es, dan lihat tingkat FODMAP setiap bahan, hidangan, dan produk. Foto menu dalam bahasa apa pun. Hidangannya tampil dalam bahasamu dengan tingkat FODMAP, dan di bagian “Kepada pelayan” kamu mendapat teks siap pakai dalam bahasa menu untuk ditunjukkan.",
+     "Dari aplikasi di halaman ini, hanya FODMAPP yang menyebutkan bisa membaca menu dari foto. Tersedia dalam 23 bahasa. FODMAPP menggunakan AI canggih yang menilai kandungan FODMAP berdasarkan penelitian yang sudah mapan. AI bisa keliru dan sebaiknya digunakan bersama saran profesional, bukan sebagai penggantinya.",
+     "Pilih ini kalau kamu makan di luar, memasak sendiri, atau ingin mencatat makanan dan kondisi perut di satu tempat."
+    ]
+   ]
+  ],
+  "sp": [
+   "Pertanyaan umum",
+   [
+    [
+     "Apakah aplikasi Monash gratis?",
+     "Tidak. Harganya Rp149.000 di App Store Indonesia."
+    ],
+    [
+     "Apakah ada aplikasi FODMAP dalam bahasa Indonesia?",
+     "Ya, FODMAPP tersedia dalam bahasa Indonesia. Aplikasi lain di halaman ini tidak."
+    ],
+    [
+     "Bolehkah saya memakai beberapa aplikasi?",
+     "Boleh. Daftar makanan untuk mengecek dan pemindai untuk sehari-hari saling melengkapi."
+    ],
+    [
+     "Bagaimana dengan Fast FODMAP, Spoonful, dan Fig?",
+     "Ketiganya tidak ada di App Store Indonesia."
+    ]
+   ]
+  ],
+  "slutt": "Kalau kamu ragu harus makan apa, bicaralah dengan dokter atau ahli gizi klinis. Aplikasi tidak bisa menggantikannya."
+ },
+ "ar": {
+  "h": "أي تطبيق FODMAP يناسبك؟",
+  "inn": "لا يوجد تطبيق واحد هو الأفضل للجميع. للبحث عن طعام واحد، اختر تطبيقًا فيه قائمة أطعمة. إذا كنت تشتري الكثير من المنتجات المغلّفة، فاختر ماسح باركود. وإذا كنت تأكل خارج المنزل أو تطبخ بنفسك، فاختر تطبيقًا يقرأ الصور وقوائم الطعام.",
+  "om": [
+   "من يقف وراء هذه الصفحة؟",
+   [
+    "نحن من يطوّر FODMAPP، لذلك لسنا محايدين. ولهذا أخذنا كل ما نذكره عن التطبيقات الأخرى من صفحاتها في App Store، ونقول ذلك بوضوح عندما يكون تطبيق آخر أنسب.",
+    "جُمعت المعلومات في 1 يناير 2027 من App Store في السعودية. قد تكون الأسعار والميزات قد تغيّرت."
+   ]
+  ],
+  "kort": [
+   "الإجابة باختصار",
+   [
+    [
+     "البحث عن الأطعمة لدى الباحثين الذين طوّروا النظام الغذائي",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "العثور على أطعمة مختبرة في المعمل ومنتجات معتمدة",
+     "FODMAP Friendly"
+    ],
+    [
+     "مسح الباركود في المتجر",
+     "FODMAPP"
+    ],
+    [
+     "استخدام قائمة أطعمة بسيطة مجانًا",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "تصوير قائمة الطعام أو الطبق أو الثلاجة",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "التطبيق",
+   "السعر",
+   "بالعربية",
+   "الغرض منه"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "34.99 ريالًا للتنزيل",
+    "لا، بالإنجليزية",
+    "دليل أطعمة بنظام إشارة المرور، ومنتجات معتمدة، وأكثر من 70 وصفة، ويوميات"
+   ],
+   [
+    "FODMAP Friendly",
+    "مجاني",
+    "لا، بالإنجليزية",
+    "أطعمة مختبرة في المعمل، ومنتجات معتمدة، وأكثر من 200 وصفة"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "مجاني",
+    "لا، بالإنجليزية",
+    "قائمة قابلة للبحث فيها أكثر من 750 طعامًا"
+   ],
+   [
+    "FODMAPP",
+    "14 يومًا مجانًا، ثم 37.99 ريالًا شهريًا أو 229.99 ريالًا سنويًا",
+    "نعم",
+    "يمسح الطعام وقوائم المطاعم والبوفيه والثلاجة والباركود. يوميات طعام ومحادثة بالذكاء الاصطناعي"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "يأتي التطبيق من باحثي جامعة موناش الذين طوّروا نظام FODMAP المنخفض. تبحث عن طعام وترى محتواه من FODMAP على شكل إشارة مرور.",
+     "اختره إذا أردت الإجابة من المصدر مباشرة، طعامًا واحدًا في كل مرة."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "تختبر المنظمة الأطعمة في المعمل وتمنح المنتجات شهادات اعتماد. يعرض التطبيق أكبر حصة ضمن الحد، وفيه أداة لإعداد الوصفات.",
+     "اختره إذا أردت رؤية قيم مختبرة وإعداد وصفاتك الخاصة. التطبيق باللغة الإنجليزية."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "قائمة بسيطة فيها أكثر من 750 طعامًا، أعدّها شخص لديه متلازمة القولون العصبي. ترى مجموعات FODMAP الموجودة في كل طعام.",
+     "اختره إذا كنت تحتاج إلى قائمة فقط ولا تريد الدفع."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "وجّه الكاميرا نحو الطبق أو قائمة الطعام أو البوفيه أو الثلاجة، واطّلع على مستوى FODMAP لكل مكوّن وطبق ومنتج. صوّر قائمة طعام بأي لغة. تظهر الأطباق بلغتك مع مستوى FODMAP، وفي «إلى النادل» تحصل على نص جاهز بلغة القائمة يمكنك عرضه.",
+     "من بين التطبيقات في هذه الصفحة، FODMAPP هو الوحيد الذي يذكر أنه يقرأ قوائم الطعام من صورة. وهو متوفر بـ23 لغة. يستخدم FODMAPP ذكاءً اصطناعيًا متقدمًا يقيّم محتوى FODMAP استنادًا إلى أبحاث راسخة. قد يخطئ الذكاء الاصطناعي، وينبغي استخدامه إلى جانب المشورة المهنية، لا بديلًا عنها.",
+     "اختره إذا كنت تأكل خارج المنزل أو تطبخ بنفسك أو تريد تسجيل الطعام وحالة بطنك في مكان واحد."
+    ]
+   ]
+  ],
+  "sp": [
+   "أسئلة شائعة",
+   [
+    [
+     "هل تطبيق موناش مجاني؟",
+     "لا. سعره 34.99 ريالًا في App Store في السعودية."
+    ],
+    [
+     "هل يوجد تطبيق FODMAP بالعربية؟",
+     "نعم، FODMAPP متوفر بالعربية. أما التطبيقات الأخرى في هذه الصفحة فلا."
+    ],
+    [
+     "هل يمكنني استخدام أكثر من تطبيق؟",
+     "نعم. قائمة للبحث وماسح للاستخدام اليومي يكمّل كل منهما الآخر."
+    ],
+    [
+     "وماذا عن Fast FODMAP وSpoonful وFig؟",
+     "ليست متوفرة في App Store في السعودية."
+    ]
+   ]
+  ],
+  "slutt": "إذا لم تكن متأكدًا مما ينبغي أن تأكله، فتحدّث إلى طبيبك أو إلى اختصاصي تغذية علاجية. لا يمكن لتطبيق أن يحل محل ذلك."
+ },
+ "hi": {
+  "h": "आपके लिए कौन-सा FODMAP ऐप सही है?",
+  "inn": "कोई एक ऐप सबके लिए सबसे अच्छा नहीं है। किसी एक खाद्य पदार्थ को देखना हो, तो खाद्य सूची वाला ऐप चुनें। अगर आप ज़्यादा पैकेट वाला खाना खरीदते हैं, तो बारकोड स्कैनर चुनें। अगर आप बाहर खाते हैं या खुद पकाते हैं, तो ऐसा ऐप चुनें जो फ़ोटो और मेनू पढ़ता हो।",
+  "om": [
+   "यह पेज किसने बनाया है?",
+   [
+    "FODMAPP हम बनाते हैं, इसलिए हम निष्पक्ष नहीं हैं। इसीलिए दूसरे ऐप के बारे में सारी जानकारी उनके अपने App Store पेज से ली गई है, और जब कोई दूसरा ऐप बेहतर हो, तो हम साफ़ बताते हैं।",
+    "जानकारी 1 जनवरी 2027 को भारत के App Store से ली गई है। कीमतें और सुविधाएँ बदल सकती हैं।"
+   ]
+  ],
+  "kort": [
+   "संक्षेप में जवाब",
+   [
+    [
+     "आहार विकसित करने वाले शोधकर्ताओं से खाद्य पदार्थ देखना",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "लैब में जाँचे गए खाद्य पदार्थ और प्रमाणित उत्पाद ढूँढना",
+     "FODMAP Friendly"
+    ],
+    [
+     "दुकान में बारकोड स्कैन करना",
+     "FODMAPP"
+    ],
+    [
+     "मुफ़्त में एक आसान खाद्य सूची रखना",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "मेनू, प्लेट या फ़्रिज की फ़ोटो लेना",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "ऐप",
+   "कीमत",
+   "हिन्दी में",
+   "किस काम के लिए है"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "डाउनलोड के लिए ₹799",
+    "नहीं, अंग्रेज़ी में",
+    "ट्रैफ़िक लाइट वाली खाद्य गाइड, प्रमाणित उत्पाद, 70 से ज़्यादा रेसिपी, डायरी"
+   ],
+   [
+    "FODMAP Friendly",
+    "मुफ़्त",
+    "नहीं, अंग्रेज़ी में",
+    "लैब में जाँचे गए खाद्य पदार्थ, प्रमाणित उत्पाद, 200 से ज़्यादा रेसिपी"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "मुफ़्त",
+    "नहीं, अंग्रेज़ी में",
+    "750 से ज़्यादा खाद्य पदार्थों की सूची, खोज के साथ"
+   ],
+   [
+    "FODMAPP",
+    "14 दिन मुफ़्त, फिर ₹919 प्रति माह या ₹5,599 प्रति वर्ष",
+    "हाँ",
+    "खाना, मेनू, बुफ़े, फ़्रिज और बारकोड स्कैन करता है। फ़ूड डायरी और AI चैट"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "यह ऐप Monash University के शोधकर्ताओं का है, जिन्होंने कम-FODMAP आहार विकसित किया। आप कोई खाद्य पदार्थ खोजते हैं और उसकी FODMAP मात्रा ट्रैफ़िक लाइट के रूप में देखते हैं।",
+     "इसे तब चुनें जब आपको जवाब सीधे स्रोत से चाहिए, एक बार में एक खाद्य पदार्थ।"
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "यह संगठन लैब में खाद्य पदार्थों की जाँच करता है और उत्पादों को प्रमाणित करता है। ऐप सीमा के भीतर की सबसे बड़ी मात्रा दिखाता है और इसमें रेसिपी बनाने का टूल है।",
+     "इसे तब चुनें जब आप जाँचे गए आँकड़े देखना और अपनी रेसिपी बनाना चाहें। ऐप अंग्रेज़ी में है।"
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "750 से ज़्यादा खाद्य पदार्थों की एक आसान सूची, जिसे ऐसे व्यक्ति ने बनाया है जिन्हें खुद IBS है। आप देख सकते हैं कि हर खाद्य पदार्थ में कौन-से FODMAP समूह हैं।",
+     "इसे तब चुनें जब आपको सिर्फ़ सूची चाहिए और आप पैसे नहीं देना चाहते।"
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "कैमरा डिश, मेनू, बुफ़े या फ़्रिज की ओर करें, और हर सामग्री, व्यंजन और उत्पाद का FODMAP स्तर देखें। किसी भी भाषा के मेनू की फ़ोटो लें। व्यंजन FODMAP स्तर के साथ आपकी भाषा में दिखते हैं, और “वेटर को” में आपको मेनू की भाषा में तैयार संदेश मिलता है, जिसे आप दिखा सकते हैं।",
+     "इस पेज के ऐप में से सिर्फ़ FODMAPP बताता है कि वह फ़ोटो से मेनू पढ़ता है। यह 23 भाषाओं में उपलब्ध है। FODMAPP उन्नत AI का उपयोग करता है, जो स्थापित शोध के आधार पर FODMAP सामग्री का आकलन करता है। AI से गलतियाँ हो सकती हैं, इसलिए इसका उपयोग पेशेवर सलाह के साथ किया जाना चाहिए, उसके स्थान पर नहीं।",
+     "इसे तब चुनें जब आप बाहर खाते हों, खुद पकाते हों या खाने और पेट का हाल एक ही जगह रखना चाहते हों।"
+    ]
+   ]
+  ],
+  "sp": [
+   "आम सवाल",
+   [
+    [
+     "क्या Monash ऐप मुफ़्त है?",
+     "नहीं। भारत के App Store में इसकी कीमत ₹799 है।"
+    ],
+    [
+     "क्या हिन्दी में कोई FODMAP ऐप है?",
+     "हाँ, FODMAPP हिन्दी में है। इस पेज के दूसरे ऐप हिन्दी में नहीं हैं।"
+    ],
+    [
+     "क्या मैं एक से ज़्यादा ऐप इस्तेमाल कर सकता/सकती हूँ?",
+     "हाँ। देखने के लिए एक सूची और रोज़मर्रा के लिए एक स्कैनर साथ में अच्छे रहते हैं।"
+    ],
+    [
+     "Fast FODMAP, Spoonful और Fig का क्या?",
+     "ये भारत के App Store में नहीं हैं।"
+    ]
+   ]
+  ],
+  "slutt": "अगर आप तय नहीं कर पा रहे कि क्या खाएँ, तो अपने डॉक्टर या पंजीकृत आहार विशेषज्ञ से बात करें। कोई ऐप इनकी जगह नहीं ले सकता।"
+ },
+ "th": {
+  "h": "แอป FODMAP ไหนเหมาะกับคุณ?",
+  "inn": "ไม่มีแอปเดียวที่ดีที่สุดสำหรับทุกคน ถ้าอยากเช็กอาหารทีละอย่าง ให้เลือกแอปรายการอาหาร ถ้าซื้ออาหารบรรจุห่อบ่อย ให้เลือกแอปสแกนบาร์โค้ด ถ้ากินข้าวนอกบ้านหรือทำอาหารเอง ให้เลือกแอปที่อ่านรูปถ่ายและเมนูได้",
+  "om": [
+   "ใครเป็นคนทำหน้านี้?",
+   [
+    "เราเป็นผู้ทำ FODMAPP จึงไม่ได้เป็นกลาง ข้อมูลทั้งหมดของแอปอื่นจึงมาจากหน้า App Store ของแอปนั้นเอง และเราจะบอกตรง ๆ เมื่อแอปอื่นเหมาะกว่า",
+    "ข้อมูลนี้มาจาก App Store ประเทศไทย ณ วันที่ 1 มกราคม 2027 ราคาและฟีเจอร์อาจเปลี่ยนไปแล้ว"
+   ]
+  ],
+  "kort": [
+   "คำตอบสั้น ๆ",
+   [
+    [
+     "ค้นหาอาหารจากนักวิจัยผู้พัฒนาแนวทางการกินนี้",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "หาอาหารที่ทดสอบในห้องแล็บและสินค้าที่ได้รับการรับรอง",
+     "FODMAP Friendly"
+    ],
+    [
+     "สแกนบาร์โค้ดในร้าน",
+     "FODMAPP"
+    ],
+    [
+     "ใช้รายการอาหารแบบง่ายฟรี",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "ถ่ายรูปเมนู จานอาหาร หรือตู้เย็น",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "แอป",
+   "ราคา",
+   "ภาษาไทย",
+   "ทำมาเพื่ออะไร"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "ค่าดาวน์โหลด ฿299",
+    "ไม่มี เป็นภาษาอังกฤษ",
+    "คู่มืออาหารแบบสัญญาณไฟจราจร สินค้าที่ได้รับการรับรอง สูตรอาหารกว่า 70 สูตร บันทึกประจำวัน"
+   ],
+   [
+    "FODMAP Friendly",
+    "ฟรี",
+    "ไม่มี เป็นภาษาอังกฤษ",
+    "อาหารที่ทดสอบในห้องแล็บ สินค้าที่ได้รับการรับรอง สูตรอาหารกว่า 200 สูตร"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "ฟรี",
+    "ไม่มี เป็นภาษาอังกฤษ",
+    "รายการอาหารกว่า 750 อย่างที่ค้นหาได้"
+   ],
+   [
+    "FODMAPP",
+    "ฟรี 14 วัน จากนั้น ฿340 ต่อเดือน หรือ ฿2,090 ต่อปี",
+    "มี",
+    "สแกนอาหาร เมนู บุฟเฟ่ต์ ตู้เย็น และบาร์โค้ด มีบันทึกอาหารและแชต AI"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "แอปนี้มาจากนักวิจัยของมหาวิทยาลัย Monash ผู้พัฒนาอาหาร FODMAP ต่ำ คุณค้นหาอาหารแล้วดูปริมาณ FODMAP เป็นสัญญาณไฟจราจร",
+     "เลือกแอปนี้เมื่ออยากได้คำตอบจากต้นทางโดยตรง ทีละอย่าง"
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "องค์กรนี้ทดสอบอาหารในห้องแล็บและรับรองสินค้า แอปแสดงปริมาณสูงสุดที่ยังอยู่ในเกณฑ์ และมีเครื่องมือสร้างสูตรอาหาร",
+     "เลือกแอปนี้เมื่ออยากดูค่าที่ผ่านการทดสอบและสร้างสูตรของตัวเอง แอปเป็นภาษาอังกฤษ"
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "รายการอาหารกว่า 750 อย่างที่ใช้ง่าย จัดทำโดยคนที่เป็น IBS เอง คุณจะเห็นว่าอาหารแต่ละอย่างมี FODMAP กลุ่มใดบ้าง",
+     "เลือกแอปนี้เมื่อต้องการแค่รายการอาหารและไม่อยากจ่ายเงิน"
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "หันกล้องไปที่จานอาหาร เมนู บุฟเฟ่ต์ หรือตู้เย็น แล้วดูระดับ FODMAP ของส่วนผสม อาหาร และสินค้าทุกอย่าง ถ่ายรูปเมนูภาษาอะไรก็ได้ รายการอาหารจะแสดงเป็นภาษาของคุณพร้อมระดับ FODMAP และในส่วน “ถึงพนักงานเสิร์ฟ” คุณจะได้ข้อความสำเร็จรูปเป็นภาษาของเมนูไว้เปิดให้ดู",
+     "ในบรรดาแอปในหน้านี้ มีเพียง FODMAPP ที่ระบุว่าอ่านเมนูจากรูปถ่ายได้ ใช้ได้ 23 ภาษา FODMAPP ใช้ AI ขั้นสูงที่ประเมินปริมาณ FODMAP โดยอ้างอิงจากงานวิจัยที่ได้รับการยอมรับ AI อาจผิดพลาดได้ และควรใช้ควบคู่กับคำแนะนำจากผู้เชี่ยวชาญ ไม่ใช่ใช้แทน",
+     "เลือกแอปนี้เมื่อกินข้าวนอกบ้าน ทำอาหารเอง หรืออยากเก็บเรื่องอาหารและท้องไว้ในที่เดียว"
+    ]
+   ]
+  ],
+  "sp": [
+   "คำถามที่พบบ่อย",
+   [
+    [
+     "แอปของ Monash ฟรีไหม?",
+     "ไม่ฟรี ราคา ฿299 ใน App Store ประเทศไทย"
+    ],
+    [
+     "มีแอป FODMAP ภาษาไทยไหม?",
+     "มี FODMAPP ใช้ภาษาไทยได้ ส่วนแอปอื่นในหน้านี้ไม่มีภาษาไทย"
+    ],
+    [
+     "ใช้หลายแอปพร้อมกันได้ไหม?",
+     "ได้ รายการอาหารไว้ค้นหาและแอปสแกนไว้ใช้ทุกวันช่วยเสริมกันได้ดี"
+    ],
+    [
+     "แล้ว Fast FODMAP, Spoonful และ Fig ล่ะ?",
+     "ไม่มีใน App Store ประเทศไทย"
+    ]
+   ]
+  ],
+  "slutt": "ถ้าไม่แน่ใจว่าควรกินอะไร ให้ปรึกษาแพทย์หรือนักกำหนดอาหาร แอปใช้แทนกันไม่ได้"
+ },
+ "zh-Hans": {
+  "h": "哪款 FODMAP 应用适合你？",
+  "inn": "没有一款应用对所有人都是最好的。想查某一种食物，选食物清单类应用。常买包装食品，选条形码扫描应用。常在外就餐或自己做饭，选能识别照片和菜单的应用。",
+  "om": [
+   "这个页面是谁做的？",
+   [
+    "FODMAPP 是我们开发的，所以我们并不中立。因此，其他应用的信息都来自它们自己的 App Store 页面；如果别的应用更合适，我们也会直说。",
+    "信息于 2027 年 1 月 1 日取自新加坡 App Store。FODMAPP 目前未在中国大陆的 App Store 上架。价格和功能可能已有变化。"
+   ]
+  ],
+  "kort": [
+   "简短回答",
+   [
+    [
+     "向提出这种饮食法的研究人员查询食物",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "查找经实验室检测的食物和认证产品",
+     "FODMAP Friendly"
+    ],
+    [
+     "在商店扫描条形码",
+     "FODMAPP"
+    ],
+    [
+     "免费使用简单的食物清单",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "拍下菜单、餐盘或冰箱",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "应用",
+   "价格",
+   "中文",
+   "用途"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "下载价格 S$9.98",
+    "没有，英文",
+    "红绿灯式食物指南、认证产品、70 多道食谱、日记"
+   ],
+   [
+    "FODMAP Friendly",
+    "免费",
+    "没有，英文",
+    "经实验室检测的食物、认证产品、200 多道食谱"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "免费",
+    "没有，英文",
+    "可搜索的清单，收录 750 多种食物"
+   ],
+   [
+    "FODMAPP",
+    "免费 14 天，之后每月 S$12.95 或每年 S$79.99",
+    "有",
+    "扫描食物、菜单、自助餐、冰箱和条形码。饮食日记和 AI 聊天"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "这款应用来自提出低FODMAP饮食的莫纳什大学研究团队。查一种食物，就能以红绿灯的形式看到 FODMAP 含量。",
+     "想直接从源头获得答案、一次查一种食物时，选它。"
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "该机构在实验室检测食物并为产品认证。应用会显示限量之内的最大份量，还带有食谱制作工具。",
+     "想看检测数值、自己设计食谱时，选它。应用为英文。"
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "一份收录 750 多种食物的简单清单，由一位自己也有肠易激综合征的人制作。你可以看到每种食物含有哪些 FODMAP 类别。",
+     "只需要一份清单、又不想付费时，选它。"
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "把镜头对准菜品、菜单、自助餐或冰箱，查看每种配料、每道菜和每件商品的 FODMAP 水平。拍下任何语言的菜单。菜品会以你的语言显示并标注 FODMAP 水平。在“给服务员”部分，你还会得到一段用菜单语言写好的文字，可以直接拿给对方看。",
+     "在本页的应用中，只有 FODMAPP 说明可以从照片读取菜单。它支持 23 种语言。FODMAPP使用先进的AI，依据已确立的研究评估FODMAP含量。AI可能会出错，应与专业建议结合使用，而不是替代专业建议。",
+     "常在外就餐、自己做饭，或想把饮食和肠胃情况记在一处时，选它。"
+    ]
+   ]
+  ],
+  "sp": [
+   "常见问题",
+   [
+    [
+     "Monash 应用免费吗？",
+     "不免费。在新加坡 App Store 售价 S$9.98。"
+    ],
+    [
+     "有中文的 FODMAP 应用吗？",
+     "有，FODMAPP 支持中文。本页的其他应用不支持。"
+    ],
+    [
+     "可以同时用几款应用吗？",
+     "可以。查询用的清单和日常用的扫描应用可以很好地互补。"
+    ],
+    [
+     "Fast FODMAP、Spoonful 和 Fig 呢？",
+     "它们没有在新加坡 App Store 上架。"
+    ]
+   ]
+  ],
+  "slutt": "如果不确定该吃什么，请咨询医生或注册营养师。应用无法代替他们。"
+ },
+ "zh-Hant": {
+  "h": "哪款 FODMAP App 適合你？",
+  "inn": "沒有一款 App 對所有人都是最好的。想查某一種食物，選食物清單類 App。常買包裝食品，選條碼掃描 App。常外食或自己下廚，選能辨識照片和菜單的 App。",
+  "om": [
+   "這個頁面是誰做的？",
+   [
+    "FODMAPP 是我們開發的，所以我們並不中立。因此，其他 App 的資訊都來自它們自己的 App Store 頁面；如果別的 App 更適合，我們也會直說。",
+    "資訊於 2027 年 1 月 1 日取自台灣 App Store。價格和功能可能已有變動。"
+   ]
+  ],
+  "kort": [
+   "簡短回答",
+   [
+    [
+     "向提出這種飲食法的研究人員查詢食物",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "尋找經實驗室檢測的食物和認證產品",
+     "FODMAP Friendly"
+    ],
+    [
+     "在商店掃描條碼",
+     "FODMAPP"
+    ],
+    [
+     "免費使用簡單的食物清單",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "拍下菜單、餐盤或冰箱",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "價格",
+   "中文",
+   "用途"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "下載價格 NT$290",
+    "沒有，英文",
+    "紅綠燈式食物指南、認證產品、70 多道食譜、日記"
+   ],
+   [
+    "FODMAP Friendly",
+    "免費",
+    "沒有，英文",
+    "經實驗室檢測的食物、認證產品、200 多道食譜"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "免費",
+    "沒有，英文",
+    "可搜尋的清單，收錄 750 多種食物"
+   ],
+   [
+    "FODMAPP",
+    "免費 14 天，之後每月 NT$330 或每年 NT$1,999",
+    "有",
+    "掃描食物、菜單、自助餐、冰箱和條碼。飲食日記和 AI 聊天"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "這款 App 來自提出低FODMAP飲食的蒙納許大學研究團隊。查一種食物，就能以紅綠燈的形式看到 FODMAP 含量。",
+     "想直接從源頭得到答案、一次查一種食物時，選它。"
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "該機構在實驗室檢測食物並為產品認證。App 會顯示限量之內的最大份量，還有食譜製作工具。",
+     "想看檢測數值、自己設計食譜時，選它。App 為英文。"
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "一份收錄 750 多種食物的簡單清單，由一位自己也有腸躁症的人製作。你可以看到每種食物含有哪些 FODMAP 類別。",
+     "只需要一份清單、又不想付費時，選它。"
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "把鏡頭對準菜餚、菜單、自助餐或冰箱，查看每項成分、每道菜和每件商品的 FODMAP 等級。拍下任何語言的菜單。菜餚會以你的語言顯示並標示 FODMAP 等級。在「給服務生」部分，你還會拿到一段用菜單語言寫好的文字，可以直接拿給對方看。",
+     "在本頁的 App 中，只有 FODMAPP 說明可以從照片讀取菜單。它支援 23 種語言。FODMAPP使用先進的AI，依據已確立的研究評估FODMAP含量。AI可能會出錯，應與專業建議搭配使用，而非取代專業建議。",
+     "常外食、自己下廚，或想把飲食和腸胃狀況記在一處時，選它。"
+    ]
+   ]
+  ],
+  "sp": [
+   "常見問題",
+   [
+    [
+     "Monash App 免費嗎？",
+     "不免費。在台灣 App Store 售價 NT$290。"
+    ],
+    [
+     "有中文的 FODMAP App 嗎？",
+     "有，FODMAPP 支援中文。本頁的其他 App 不支援。"
+    ],
+    [
+     "可以同時用幾款 App 嗎？",
+     "可以。查詢用的清單和日常用的掃描 App 可以很好地互補。"
+    ],
+    [
+     "Fast FODMAP、Spoonful 和 Fig 呢？",
+     "它們沒有在台灣 App Store 上架。"
+    ]
+   ]
+  ],
+  "slutt": "如果不確定該吃什麼，請諮詢醫師或營養師。App 無法取代他們。"
+ },
+ "ja": {
+  "h": "あなたに合うFODMAPアプリはどれ？",
+  "inn": "すべての人に一番合うアプリはありません。食品を1つずつ調べたいなら、食品リストのアプリを。包装された食品をよく買うなら、バーコードスキャナーを。外食や自炊が多いなら、写真やメニューを読み取るアプリを選びましょう。",
+  "om": [
+   "このページを作っているのは？",
+   [
+    "私たちはFODMAPPの開発元なので、中立ではありません。そのため、ほかのアプリの情報はすべて各アプリ自身のApp Storeページに基づいています。ほかのアプリのほうが合う場合は、はっきりそう書いています。",
+    "情報は2027年1月1日に日本のApp Storeで確認しました。価格や機能は変わっている可能性があります。"
+   ]
+  ],
+  "kort": [
+   "まとめ",
+   [
+    [
+     "この食事法を開発した研究者の情報で食品を調べる",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "検査機関で測定された食品と認証製品を探す",
+     "FODMAP Friendly"
+    ],
+    [
+     "お店でバーコードをスキャンする",
+     "FODMAPP"
+    ],
+    [
+     "シンプルな食品リストを無料で使う",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "メニュー、お皿、冷蔵庫を撮影する",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "アプリ",
+   "価格",
+   "日本語",
+   "できること"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "ダウンロード ¥1,300",
+    "あり",
+    "信号の色で示す食品ガイド、認証製品、70以上のレシピ、日記"
+   ],
+   [
+    "FODMAP Friendly",
+    "無料",
+    "なし（英語）",
+    "検査機関で測定された食品、認証製品、200以上のレシピ"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "無料",
+    "なし（英語）",
+    "750以上の食品を検索できるリスト"
+   ],
+   [
+    "FODMAPP",
+    "14日間無料、その後は月額¥1,690または年額¥9,790",
+    "あり",
+    "料理、メニュー、ビュッフェ、冷蔵庫、バーコードをスキャン。食事日記とAIチャット"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "低FODMAP食を開発したモナッシュ大学の研究者によるアプリです。食品を調べると、FODMAP含有量が信号の色で表示されます。",
+     "食品を1つずつ、情報の出どころで直接確かめたいときに。"
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "この団体は食品を検査機関で測定し、製品を認証しています。アプリには基準内に収まる最大量が表示され、レシピ作成ツールもあります。",
+     "測定された数値を見ながら、自分でレシピを作りたいときに。アプリは英語です。"
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "750以上の食品を載せたシンプルなリストで、自身もIBSのある人が作りました。食品ごとに、どのFODMAPグループが含まれるかがわかります。",
+     "リストだけあればよく、お金をかけたくないときに。"
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "料理、メニュー、ビュッフェ、冷蔵庫にカメラを向けて、材料・料理・商品ごとのFODMAPレベルを確認しましょう。どの言語のメニューでも撮影できます。料理がFODMAPレベルとともにあなたの言語で表示され、「ウェイターへ」ではメニューの言語で書かれた、そのまま見せられる文章が届きます。",
+     "このページのアプリの中で、写真からメニューを読み取ると明記しているのはFODMAPPだけです。23の言語に対応しています。FODMAPPは、確立された研究に基づいてFODMAP含有量を評価する高度なAIを使用しています。AIは間違えることがあるため、専門家のアドバイスの代わりではなく、併せてご利用ください。",
+     "外食や自炊が多いとき、食事とお腹の記録を1か所にまとめたいときに。"
+    ]
+   ]
+  ],
+  "sp": [
+   "よくある質問",
+   [
+    [
+     "Monashのアプリは無料ですか？",
+     "いいえ。日本のApp Storeでは¥1,300です。"
+    ],
+    [
+     "日本語のFODMAPアプリはありますか？",
+     "はい。Monash FODMAP DietとFODMAPPが日本語に対応しています。"
+    ],
+    [
+     "複数のアプリを使ってもいいですか？",
+     "はい。調べるためのリストと、毎日使うスキャナーは相性のよい組み合わせです。"
+    ],
+    [
+     "Fast FODMAP、Spoonful、Figは？",
+     "日本のApp Storeにはありません。"
+    ]
+   ]
+  ],
+  "slutt": "何を食べればよいか迷うときは、医師や管理栄養士に相談してください。アプリはその代わりにはなりません。"
+ },
+ "ko": {
+  "h": "나에게 맞는 FODMAP 앱은 무엇일까요?",
+  "inn": "모두에게 가장 좋은 앱은 없어요. 식품을 하나씩 찾아보고 싶다면 식품 목록 앱을 고르세요. 포장 식품을 많이 산다면 바코드 스캐너를 고르세요. 외식을 하거나 직접 요리한다면 사진과 메뉴를 읽는 앱을 고르세요.",
+  "om": [
+   "이 페이지는 누가 만들었나요?",
+   [
+    "저희는 FODMAPP을 만드는 팀이라 중립적이지 않아요. 그래서 다른 앱에 대한 내용은 모두 각 앱의 App Store 페이지에서 가져왔고, 다른 앱이 더 잘 맞을 때는 그렇다고 말해요.",
+    "2027년 1월 1일 한국 App Store에서 확인한 정보예요. 가격과 기능은 바뀌었을 수 있어요."
+   ]
+  ],
+  "kort": [
+   "짧은 답변",
+   [
+    [
+     "이 식단을 개발한 연구진의 정보로 식품 찾아보기",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "실험실에서 검사한 식품과 인증 제품 찾기",
+     "FODMAP Friendly"
+    ],
+    [
+     "매장에서 바코드 스캔하기",
+     "FODMAPP"
+    ],
+    [
+     "간단한 식품 목록을 무료로 쓰기",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "메뉴, 접시, 냉장고 사진 찍기",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "앱",
+   "가격",
+   "한국어",
+   "용도"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "다운로드 ₩12,000",
+    "미지원, 영어",
+    "신호등 방식 식품 가이드, 인증 제품, 70개 이상의 레시피, 일기"
+   ],
+   [
+    "FODMAP Friendly",
+    "무료",
+    "미지원, 영어",
+    "실험실에서 검사한 식품, 인증 제품, 200개 이상의 레시피"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "무료",
+    "미지원, 영어",
+    "750개 이상의 식품을 검색할 수 있는 목록"
+   ],
+   [
+    "FODMAPP",
+    "14일 무료, 이후 월 ₩13,300 또는 연 ₩79,900",
+    "지원",
+    "음식, 메뉴, 뷔페, 냉장고, 바코드 스캔. 음식 일기와 AI 채팅"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "저FODMAP 식단을 개발한 모나시 대학교 연구진의 앱이에요. 식품을 찾으면 FODMAP 함량이 신호등으로 표시돼요.",
+     "식품을 하나씩, 출처에서 바로 확인하고 싶을 때 고르세요."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "이 기관은 실험실에서 식품을 검사하고 제품을 인증해요. 앱은 기준 안에 드는 최대 1회 제공량을 보여 주고, 레시피를 만드는 도구도 있어요.",
+     "검사된 수치를 보면서 나만의 레시피를 만들고 싶을 때 고르세요. 앱은 영어로 되어 있어요."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "750개 이상의 식품을 담은 간단한 목록으로, 본인도 IBS가 있는 사람이 만들었어요. 식품마다 어떤 FODMAP 그룹이 들어 있는지 볼 수 있어요.",
+     "목록만 필요하고 돈을 쓰고 싶지 않을 때 고르세요."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "요리, 메뉴, 뷔페, 냉장고에 카메라를 대고 재료, 요리, 제품마다 FODMAP 수준을 확인하세요. 어떤 언어로 된 메뉴든 찍으세요. 요리가 FODMAP 수준과 함께 내 언어로 표시되고, ‘웨이터에게’에서는 메뉴 언어로 된 완성 문구를 받아 바로 보여 줄 수 있어요.",
+     "이 페이지의 앱 중 사진으로 메뉴를 읽는다고 밝힌 앱은 FODMAPP뿐이에요. 23개 언어를 지원해요. FODMAPP은 확립된 연구를 바탕으로 FODMAP 함량을 평가하는 고급 AI를 사용합니다. AI는 틀릴 수 있으므로 전문가의 조언을 대신하는 것이 아니라 함께 사용해야 합니다.",
+     "외식을 하거나 직접 요리할 때, 음식과 배 상태를 한곳에 기록하고 싶을 때 고르세요."
+    ]
+   ]
+  ],
+  "sp": [
+   "자주 묻는 질문",
+   [
+    [
+     "Monash 앱은 무료인가요?",
+     "아니요. 한국 App Store에서 ₩12,000이에요."
+    ],
+    [
+     "한국어 FODMAP 앱이 있나요?",
+     "네, FODMAPP은 한국어를 지원해요. 이 페이지의 다른 앱은 지원하지 않아요."
+    ],
+    [
+     "여러 앱을 함께 써도 되나요?",
+     "네. 찾아보는 목록과 매일 쓰는 스캐너는 서로 잘 보완해요."
+    ],
+    [
+     "Fast FODMAP, Spoonful, Fig는요?",
+     "한국 App Store에는 없어요."
+    ]
+   ]
+  ],
+  "slutt": "무엇을 먹어야 할지 잘 모르겠다면 의사나 임상영양사와 상담하세요. 앱이 이를 대신할 수는 없어요."
+ },
+ "nb": {
+  "h": "Hvilken FODMAP-app passer for deg?",
+  "inn": "Det finnes ikke én app som er best for alle. Vil du slå opp én matvare, velg en matliste. Handler du mye ferdigmat, velg en strekkodeskanner. Spiser du ute eller lager mat selv, velg en app som leser bilder og menyer.",
+  "om": [
+   "Hvem står bak denne siden?",
+   [
+    "Vi lager FODMAPP, så vi er ikke nøytrale. Derfor bygger alt om de andre appene på det de selv skriver i App Store, og vi sier rett ut når en annen app passer bedre.",
+    "Opplysningene er hentet 1. januar 2027 fra den norske App Store. Priser og funksjoner kan ha endret seg."
+   ]
+  ],
+  "kort": [
+   "Kort svar",
+   [
+    [
+     "Slå opp matvarer hos forskerne bak dietten",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Finne varer og matvarer som er testet i laboratorium",
+     "FODMAP Friendly"
+    ],
+    [
+     "Skanne strekkoder i butikken",
+     "Noba eller FODMAPP"
+    ],
+    [
+     "Ha en enkel matliste gratis",
+     "Low FODMAP diet A to Z"
+    ],
+    [
+     "Ta bilde av menyen, tallerkenen eller kjøleskapet",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Pris",
+   "Norsk",
+   "Det den er laget for"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "99 kr å laste ned",
+    "Ja",
+    "Matliste med trafikklys, sertifiserte varer, over 70 oppskrifter, dagbok"
+   ],
+   [
+    "FODMAP Friendly",
+    "Gratis",
+    "Nei, engelsk",
+    "Laboratorietestede matvarer, sertifiserte varer, over 200 oppskrifter"
+   ],
+   [
+    "Noba",
+    "Gratis å laste ned. Premium fra 99 kr per måned",
+    "Nei, engelsk",
+    "Strekkodeskanner, matvurderinger, symptomlogg"
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    "Gratis",
+    "Nei, engelsk",
+    "Søkbar liste med over 750 matvarer"
+   ],
+   [
+    "FODMAPP",
+    "14 dager gratis, deretter 99 kr per måned eller 599 kr per år",
+    "Ja",
+    "Skanner mat, meny, buffet, kjøleskap og strekkode. Matdagbok og AI-chat"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "Appen kommer fra forskerne ved Monash University, som utviklet lavFODMAP-dietten. Du slår opp en matvare og ser FODMAP-innholdet som et trafikklys.",
+     "Velg den når du vil ha svaret rett fra kilden, for én matvare om gangen."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "Organisasjonen tester matvarer i laboratorium og sertifiserer produkter. Appen viser hvor stor porsjon som er innenfor, og har en egen oppskriftsbygger.",
+     "Velg den når du vil se testede tall og lage egne oppskrifter. Appen er på engelsk."
+    ]
+   ],
+   [
+    "Noba",
+    [
+     "Noba oppgir at over 100 000 bruker appen. Du skanner strekkoden og ser om varen har lite FODMAP.",
+     "Velg den når det meste av maten din kommer i pakke, og du er fornøyd med engelsk."
+    ]
+   ],
+   [
+    "Low FODMAP diet A to Z",
+    [
+     "En enkel liste med over 750 matvarer, laget av en som selv har IBS. Du ser hvilke FODMAP-grupper som finnes i hver matvare.",
+     "Velg den når du bare trenger en liste og ikke vil betale."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Ta bilde av tallerkenen, menyen, buffeten eller kjøleskapet, og se FODMAP-nivået for hver ingrediens, rett og vare. Menyen kan være på hvilket som helst språk, og du får en ferdig tekst du kan vise kelneren.",
+     "Av appene på denne siden er FODMAPP den eneste som oppgir at den leser menyer fra bilde. Appen finnes på 23 språk. Nivåene vurderes av AI, som kan ta feil, så bruk svaret sammen med faglig råd.",
+     "Velg den når du spiser ute, lager mat selv eller vil samle mat og mage på ett sted."
+    ]
+   ]
+  ],
+  "sp": [
+   "Vanlige spørsmål",
+   [
+    [
+     "Er Monash-appen gratis?",
+     "Nei. Den koster 99 kr i den norske App Store."
+    ],
+    [
+     "Finnes det en FODMAP-app på norsk?",
+     "Ja. Både Monash FODMAP Diet og FODMAPP har norsk."
+    ],
+    [
+     "Kan jeg bruke flere apper?",
+     "Ja. Mange kan ha nytte av en matliste til oppslag og en skanner til hverdagen."
+    ],
+    [
+     "Hva med Fast FODMAP, Spoonful og Fig?",
+     "De ligger ikke i den norske App Store."
+    ]
+   ]
+  ],
+  "slutt": "Er du usikker på hva du bør spise, snakk med lege eller klinisk ernæringsfysiolog. En app erstatter ikke det."
+ },
+ "en": {
+  "h": "Which FODMAP app is right for you?",
+  "inn": "No single app is best for everyone. To look up one food, pick a food list. If you buy a lot of packaged food, pick a barcode scanner. If you eat out or cook from scratch, pick an app that reads photos and menus.",
+  "om": [
+   "Who is behind this page?",
+   [
+    "We make FODMAPP, so we are not neutral. That is why everything about the other apps comes from their own App Store pages, and why we say so when another app is the better fit.",
+    "The details were checked on January 1, 2027 in the US App Store. Prices and features may have changed."
+   ]
+  ],
+  "kort": [
+   "Short answer",
+   [
+    [
+     "Look up foods from the researchers behind the diet",
+     "Monash FODMAP Diet"
+    ],
+    [
+     "Find lab-tested foods and certified products",
+     "FODMAP Friendly"
+    ],
+    [
+     "Look up foods quickly for free",
+     "Fast FODMAP"
+    ],
+    [
+     "Scan barcodes at the grocery store",
+     "Spoonful, Fig or FODMAPP"
+    ],
+    [
+     "Shop with several allergies at once",
+     "Fig"
+    ],
+    [
+     "Snap a menu, a plate or your fridge",
+     "FODMAPP"
+    ]
+   ]
+  ],
+  "kol": [
+   "App",
+   "Price",
+   "Languages",
+   "What it is made for"
+  ],
+  "rad": [
+   [
+    "Monash FODMAP Diet",
+    "$7.99 to download",
+    "7",
+    "Traffic-light food guide, certified products, over 70 recipes, diary"
+   ],
+   [
+    "FODMAP Friendly",
+    "Free",
+    "English",
+    "Lab-tested foods, certified products, over 200 recipes"
+   ],
+   [
+    "Fast FODMAP",
+    "Free",
+    "4",
+    "Quick food search that works offline, diary, meal planner"
+   ],
+   [
+    "Spoonful",
+    "Free to download, with subscriptions",
+    "English",
+    "Barcode and label scanner for low FODMAP, gluten-free and other diets"
+   ],
+   [
+    "Fig",
+    "Free to download, with Fig+ subscription",
+    "English",
+    "Grocery scanner for over 2,800 diets and allergies"
+   ],
+   [
+    "FODMAPP",
+    "14 days free, then $9.99 a month or $69.99 a year",
+    "23",
+    "Scans food, menus, buffets, fridges and barcodes. Food diary and AI chat"
+   ]
+  ],
+  "app": [
+   [
+    "Monash FODMAP Diet",
+    [
+     "It comes from the Monash University researchers who developed the low-FODMAP diet. You look up a food and see its FODMAP content as a traffic light.",
+     "Choose it when you want the answer straight from the source, one food at a time."
+    ]
+   ],
+   [
+    "FODMAP Friendly",
+    [
+     "The organization tests foods in a laboratory and certifies products. The app shows the maximum serving and includes a recipe builder.",
+     "Choose it when you want tested numbers and like making your own recipes."
+    ]
+   ],
+   [
+    "Fast FODMAP",
+    [
+     "A quick search that starts as you type and works offline.",
+     "Choose it when you want a fast, free lookup."
+    ]
+   ],
+   [
+    "Spoonful",
+    [
+     "Scan a barcode or an ingredient label and get a green, yellow or red result. The low-FODMAP ratings are reviewed by dietitians.",
+     "Choose it when most of your food comes in a package."
+    ]
+   ],
+   [
+    "Fig",
+    [
+     "Fig covers more than 2,800 diets and allergies, and you can make a profile for each person in the family.",
+     "Choose it when low FODMAP is only one of several things you need to avoid."
+    ]
+   ],
+   [
+    "FODMAPP",
+    [
+     "Snap your plate, a menu, a buffet or your fridge and see the FODMAP level of every ingredient, dish and product. The menu can be in any language, and you get a ready-made note to show the waiter.",
+     "Of the apps on this page, FODMAPP is the only one whose App Store page says it reads menus from a photo. It comes in 23 languages. The levels are assessed by AI, which can make mistakes, so use the answer alongside professional advice.",
+     "Choose it when you eat out, cook from scratch, or want food and gut in one place."
+    ]
+   ]
+  ],
+  "sp": [
+   "Common questions",
+   [
+    [
+     "Is the Monash FODMAP app free?",
+     "No. It costs $7.99 in the US App Store."
+    ],
+    [
+     "Is there an app that scans food for FODMAPs?",
+     "Yes. Spoonful and Fig scan packaged products. FODMAPP scans packaged products, plates and menus."
+    ],
+    [
+     "Can I use more than one app?",
+     "Yes. A food list for lookups and a scanner for everyday meals work well together."
+    ]
+   ]
+  ],
+  "slutt": "If you are unsure what to eat, talk to your doctor or a registered dietitian. An app does not replace that."
+ }
+}

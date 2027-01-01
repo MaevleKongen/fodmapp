@@ -30,6 +30,8 @@ main{padding:1.2rem 0 3rem}
 .cta h2{color:#fff;font-size:1.6rem}.cta p{margin-top:.6rem;color:#DDEBE1;max-width:62ch}
 .vid{margin-top:2.6rem}.vid ul{list-style:none;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .vid a{display:block;height:100%;padding:1.1rem 1.2rem;background:#fff;border:1px solid #ECE6DB;border-radius:1rem;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(31,66,48,.06)}
-.vid a:hover{border-color:#4D7C5B}a:focus-visible{outline:3px solid #C8855C;outline-offset:3px;border-radius:6px}
+.vid a:hover{border-color:#4D7C5B}a:focus-visible,.tab:focus-visible{outline:3px solid #C8855C;outline-offset:3px;border-radius:6px}
+.tab{overflow-x:auto}.tab table{width:100%;border-collapse:collapse;font-size:.98rem;min-width:640px;line-height:1.5}.tab th,.tab td{text-align:start;padding:.75rem .7rem;border-top:1px solid #EFEAE0;vertical-align:top}.tab thead th{border-top:0;color:#5F6B7A;font-size:.88rem}.tab tbody th{color:#2D5A3D}
+.svar{list-style:none}.svar li{display:flex;flex-wrap:wrap;gap:.2rem 1rem;justify-content:space-between;padding:.7rem 0;border-top:1px solid #EFEAE0}.svar li:first-child{border-top:0}.svar b{color:#2D5A3D}
 footer{background:#1F4230;color:#C9D8CE;padding:2.2rem 0;font-size:.94rem}footer a{color:#fff;display:inline-block;padding:.4rem 0;margin-inline-end:1.1rem}
 .spraak{margin:.8rem 0}.spraak a{color:#C9D8CE;font-size:.9rem}
