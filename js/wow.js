@@ -133,7 +133,7 @@
     var st = skann.style;
     st.setProperty('--z', S.z.toFixed(4)); st.setProperty('--sk', S.sk.toFixed(4)); st.setProperty('--m', S.m.toFixed(4));
     funn.forEach(function (f) { f.classList.toggle('er-paa', S.z > .97 && S.sk * 100 >= +f.getAttribute('data-y')); });
-    skann.classList.toggle('er-zoomet', S.z > .5); skann.classList.toggle('er-ferdig', S.m > .55);
+    skann.classList.toggle('er-rullet', S.z > .24); skann.classList.toggle('er-zoomet', S.z > .5); skann.classList.toggle('er-ferdig', S.m > .55);
     // Toppen er hvit så lenge bildet når opp bak den
     var s0 = +skann.style.getPropertyValue('--s0') || 3;
     rot.classList.toggle('over-foto', R * (s0 - (s0 - 1) * S.z) / 2 > H / 2 - 24);
@@ -217,7 +217,8 @@
       else hopp = { fra: { x: pose.x, y: pose.y, s: pose.s, v: pose.v, id: pose.id }, t0: na, tid: 950, retning: m.x >= pose.x ? 1 : -1 };
       nokkel = ny;
     }
-    mk.classList.toggle('hopper', !!hopp);
+    mk.classList.toggle('hopper', !!hopp || (iTur && !iSkann && hopperTur));
+    if (r.top <= 0) rot.classList.add('forbi-skann');
     if (!m) return;
     if (hopp) {
       var e = glatt(klem((na - hopp.t0) / hopp.tid)), bue = Math.sin(Math.PI * e), f = hopp.fra;
@@ -237,6 +238,30 @@
       if (k === aktiv) return; var r = tur.getBoundingClientRect();
       W.scrollTo(0, (W.pageYOffset || 0) + r.top + (k + .5) / N * (r.height - H));
     });
+  });
+  // Et trykk på rulletegnet spiller av skanningen. Stopper med en gang brukeren ruller selv.
+  var rullTil = 0;
+  function stoppRull() { rullTil = 0; }
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (n) { W.addEventListener(n, stoppRull, { passive: true }); });
+  skann.querySelector('.skann-rull').addEventListener('click', function () {
+    var fra = W.pageYOffset || 0, til = skann.getBoundingClientRect().top + fra + (skann.offsetHeight - 2 * H) * .96, t0 = 0, nr = rullTil = Math.random();
+    requestAnimationFrame(function steg(na) {
+      if (rullTil !== nr) return; if (!t0) t0 = na;
+      var t = klem((na - t0) / 5600);
+      W.scrollTo({ top: fra + (til - fra) * (t < .12 ? t * t / .24 * 1.064 : (t - .06) * 1.064), behavior: 'instant' });
+      if (t < 1) requestAnimationFrame(steg);
+    });
+  });
+  // Lerretet rundt figuren er større enn figuren: et trykk uten å dra går videre til knappen som ligger under
+  var ned = null;
+  lerret.addEventListener('pointerdown', function (e) { ned = [e.clientX, e.clientY]; });
+  lerret.addEventListener('click', function (e) {
+    if (ned && Math.abs(e.clientX - ned[0]) + Math.abs(e.clientY - ned[1]) > 10) return;
+    var l = d.elementsFromPoint(e.clientX, e.clientY);
+    for (var i = 0; i < l.length; i++) {
+      var t = mk.contains(l[i]) ? null : l[i].closest('a,button,summary,input,textarea,.faq-question,.stlf');
+      if (t) { if (/^(INPUT|TEXTAREA)$/.test(t.tagName)) t.focus(); else t.click(); return; }
+    }
   });
   requestAnimationFrame(slag);
 
